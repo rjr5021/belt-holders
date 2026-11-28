@@ -1,6 +1,5 @@
 {
  "log": [
-  "2026-11-11 15:00 preview nba|New York Knicks|Cleveland Cavaliers|2026-11-11 https://www.instagram.com/p/DfnSmf2j6bq/",
   "2026-11-11 15:00 preview nhl|Vegas Golden Knights|Utah Mammoth|2026-11-11 https://www.instagram.com/p/DfnSqIlD5ut/",
   "2026-11-11 23:29 result nba|New York Knicks|Cleveland Cavaliers|2026-11-11 https://www.instagram.com/p/DfoM4MJDqNf/",
   "2026-11-12 08:05 result nhl|Vegas Golden Knights|Utah Mammoth|2026-11-11 https://www.instagram.com/p/DfpH72cliaL/",
@@ -59,24 +58,10 @@
   "2026-11-27 22:43 result nba|Philadelphia 76ers|Indiana Pacers|2026-11-27 https://www.instagram.com/p/DgRUTMPjbpZ/",
   "2026-11-27 22:43 result nhl|Chicago Blackhawks|New York Rangers|2026-11-27 https://www.instagram.com/p/DgRUWTYjZdx/",
   "2026-11-28 15:45 preview nba|Philadelphia 76ers|Houston Rockets|2026-11-28 https://www.instagram.com/p/DgTJRulnVJS/",
-  "2026-11-28 15:45 preview mls|FC Cincinnati|Nashville SC|2026-11-28 https://www.instagram.com/p/DgTJU62nZtR/"
+  "2026-11-28 15:45 preview mls|FC Cincinnati|Nashville SC|2026-11-28 https://www.instagram.com/p/DgTJU62nZtR/",
+  "2026-11-28 15:45 result bundesliga|Bayern Munich|Hamburger SV|2026-11-28 https://www.instagram.com/p/DgTJX74nZn7/"
  ],
  "pending": {
-  "bundesliga|Bayern Munich|Hamburger SV|2026-11-28": {
-   "belt_name": "The Bundesliga Belt",
-   "date": "2026-11-28",
-   "defenses": 14,
-   "espn_id": "401884722",
-   "espn_path": "soccer/ger.1",
-   "game_no": 2135,
-   "holder": "Bayern Munich",
-   "holder_short": "Bayern",
-   "lg": "bundesliga",
-   "opponent": "Hamburger SV",
-   "opponent_short": "Hamburg",
-   "reign_no": 57,
-   "since": "2026-02-28"
-  },
   "mls|FC Cincinnati|Nashville SC|2026-11-28": {
    "belt_name": "The MLS Belt",
    "date": "2026-11-28",
@@ -201,7 +186,6 @@
   "mls|FC Cincinnati|Nashville SC|2026-11-28"
  ],
  "results": [
-  "ligamx|Tijuana|Monterrey|2026-10-31",
   "ligue1|Paris FC|AS Monaco|2026-11-01",
   "nwsl|Kansas City Current|Racing Louisville FC|2026-11-01",
   "laliga|Athletic Bilbao|Real Sociedad|2026-11-01",
@@ -260,6 +244,7 @@
   "nhl|Chicago Blackhawks|Seattle Kraken|2026-11-25",
   "ligue1|Paris FC|Stade Brest|2026-11-27",
   "nba|Philadelphia 76ers|Indiana Pacers|2026-11-27",
-  "nhl|Chicago Blackhawks|New York Rangers|2026-11-27"
+  "nhl|Chicago Blackhawks|New York Rangers|2026-11-27",
+  "bundesliga|Bayern Munich|Hamburger SV|2026-11-28"
  ]
 }
