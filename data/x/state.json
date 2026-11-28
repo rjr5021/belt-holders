@@ -36,6 +36,9 @@
   "epl|2026-11-07|manchestercity|nottinghamforest": {
    "danger": "2026-11-07T13:18-05:00"
   },
+  "epl|2026-11-28|manchestercity|arsenal": {
+   "end": "not-on-espn"
+  },
   "eredivisie|2026-10-10|azalkmaar|feyenoord": {
    "danger": "2026-10-10T13:33-04:00",
    "end": "2026-10-10T14:42-04:00"
@@ -143,6 +146,7 @@
   },
   "mls|2026-11-07|nashville|cincinnati": {},
   "mls|2026-11-22|nashville|cincinnati": {},
+  "mls|2026-11-28|cincinnati|nashville": {},
   "nba|2026-10-20|newyorkknicks|philadelphia76ers": {
    "danger": "2026-10-20T21:42-04:00",
    "end": "2026-10-20T22:00-04:00"
@@ -182,6 +186,7 @@
    "end": "2026-11-06T22:13-05:00"
   },
   "nba|2026-11-07|clevelandcavaliers|newyorkknicks": {},
+  "nba|2026-11-28|philadelphia76ers|houstonrockets": {},
   "ncaah|2026-10-16|denver|michigan": {
    "danger": "2026-10-16T23:22-04:00",
    "end": "2026-10-17T00:13-04:00"
@@ -718,145 +723,99 @@
   ]
  ],
  "today": {
-  "day": "2026-11-22",
+  "day": "2026-11-28",
   "games": [
    {
-    "belt": "NHL",
+    "belt": "NBA",
     "colors": [
-     "#00205b",
-     "#00843d"
+     "#006bb6",
+     "#ed174c"
     ],
-    "defenses": 0,
-    "holder": "Vancouver Canucks",
-    "holder_short": "Canucks",
-    "home": true,
-    "lg": "nhl",
-    "name": "The NHL Belt",
+    "defenses": 1,
+    "holder": "Philadelphia 76ers",
+    "holder_short": "76ers",
+    "home": false,
+    "lg": "nba",
+    "name": "The NBA Belt",
     "neutral": false,
-    "next_url": "https://beltholders.com/nhl/next/",
-    "opponent": "Chicago Blackhawks",
-    "opponent_short": "Blackhawks",
-    "reign_no": 70,
-    "since": "2026-11-21",
-    "time_et": "20:00",
-    "tv": "ESPN+ \u00b7 CHSN",
-    "url": "https://beltholders.com/nhl/",
-    "win_prob": 0.539
+    "next_url": "https://beltholders.com/nba/next/",
+    "opponent": "Houston Rockets",
+    "opponent_short": "Rockets",
+    "reign_no": 203,
+    "since": "2026-11-25",
+    "time_et": "20:30",
+    "tv": "NBA TV",
+    "url": "https://beltholders.com/nba/",
+    "win_prob": 0.379
    },
    {
     "belt": "MLS",
     "colors": [
-     "#ece83a",
-     "#1f1646"
+     "#f05323",
+     "#263b80"
     ],
-    "defenses": 6,
-    "holder": "Nashville SC",
-    "holder_short": "Nashville",
+    "defenses": 0,
+    "holder": "FC Cincinnati",
+    "holder_short": "Cincinnati",
     "home": true,
     "lg": "mls",
     "name": "The MLS Belt",
     "neutral": false,
     "next_url": "https://beltholders.com/mls/next/",
-    "opponent": "FC Cincinnati",
-    "opponent_short": "Cincinnati",
+    "opponent": "Nashville SC",
+    "opponent_short": "Nashville",
     "reign_no": 3,
-    "since": "2026-10-10",
-    "time_et": "16:00",
-    "tv": "FS1 \u00b7 Apple TV",
+    "since": "2026-11-22",
+    "time_et": "18:30",
+    "tv": "Apple TV",
     "url": "https://beltholders.com/mls/",
-    "win_prob": 0.704
+    "win_prob": 0.469
    },
    {
-    "belt": "La Liga",
+    "belt": "Premier League",
     "colors": [
-     "#ee2523",
-     "#ffffff"
+     "#6cabdd",
+     "#1c2c5b"
     ],
-    "defenses": 2,
-    "holder": "Athletic Bilbao",
-    "holder_short": "Athletic",
-    "home": true,
-    "lg": "laliga",
-    "name": "The La Liga Belt",
-    "neutral": false,
-    "next_url": "https://beltholders.com/laliga/next/",
-    "opponent": "Espanyol",
-    "opponent_short": "Espanyol",
-    "reign_no": 76,
-    "since": "2026-09-05",
-    "time_et": null,
-    "tv": null,
-    "url": "https://beltholders.com/laliga/",
-    "win_prob": 0.627
-   },
-   {
-    "belt": "Ligue 1",
-    "colors": [
-     "#1d2f5c",
-     "#ffffff"
-    ],
-    "defenses": 0,
-    "holder": "Paris FC",
-    "holder_short": "Paris",
-    "home": true,
-    "lg": "ligue1",
-    "name": "The Ligue 1 Belt",
-    "neutral": false,
-    "next_url": "https://beltholders.com/ligue1/next/",
-    "opponent": "Angers SCO",
-    "opponent_short": "Angers",
-    "reign_no": 2,
-    "since": "2026-09-19",
-    "time_et": "09:00",
-    "tv": null,
-    "url": "https://beltholders.com/ligue1/",
-    "win_prob": 0.685
-   },
-   {
-    "belt": "Eredivisie",
-    "colors": [
-     "#e30613",
-     "#ffffff"
-    ],
-    "defenses": 11,
-    "holder": "AZ Alkmaar",
-    "holder_short": "AZ",
+    "defenses": 4,
+    "holder": "Manchester City",
+    "holder_short": "Man City",
     "home": false,
-    "lg": "eredivisie",
-    "name": "The Eredivisie Belt",
+    "lg": "epl",
+    "name": "The English Football Belt",
     "neutral": false,
-    "next_url": "https://beltholders.com/eredivisie/next/",
-    "opponent": "Sparta Rotterdam",
-    "opponent_short": "Sparta",
-    "reign_no": 19,
-    "since": "2026-04-12",
-    "time_et": "08:30",
+    "next_url": "https://beltholders.com/epl/next/",
+    "opponent": "Arsenal",
+    "opponent_short": "Arsenal",
+    "reign_no": 62,
+    "since": "2026-08-23",
+    "time_et": "10:00",
     "tv": null,
-    "url": "https://beltholders.com/eredivisie/",
-    "win_prob": 0.61
+    "url": "https://beltholders.com/epl/",
+    "win_prob": 0.433
    },
    {
-    "belt": "Liga MX",
+    "belt": "Bundesliga",
     "colors": [
-     "#c8102e",
-     "#ffffff"
+     "#dc052d",
+     "#0066b2"
     ],
-    "defenses": 0,
-    "holder": "Necaxa",
-    "holder_short": "Necaxa",
+    "defenses": 14,
+    "holder": "Bayern Munich",
+    "holder_short": "Bayern",
     "home": false,
-    "lg": "ligamx",
-    "name": "The Liga MX Belt",
+    "lg": "bundesliga",
+    "name": "The Bundesliga Belt",
     "neutral": false,
-    "next_url": "https://beltholders.com/ligamx/next/",
-    "opponent": "Quer\u00e9taro",
-    "opponent_short": "Quer\u00e9taro",
-    "reign_no": 3,
-    "since": "2026-11-06",
-    "time_et": "20:10",
+    "next_url": "https://beltholders.com/bundesliga/next/",
+    "opponent": "Hamburger SV",
+    "opponent_short": "Hamburg",
+    "reign_no": 57,
+    "since": "2026-02-28",
+    "time_et": "09:30",
     "tv": null,
-    "url": "https://beltholders.com/ligamx/",
-    "win_prob": 0.377
+    "url": "https://beltholders.com/bundesliga/",
+    "win_prob": 0.729
    }
   ]
  }
