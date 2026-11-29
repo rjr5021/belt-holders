@@ -62,6 +62,21 @@
   "2026-11-28 22:43 result mls|FC Cincinnati|Nashville SC|2026-11-28 https://www.instagram.com/p/DgT5HCQESNN/"
  ],
  "pending": {
+  "eredivisie|AZ Alkmaar|PEC Zwolle|2026-11-29": {
+   "belt_name": "The Eredivisie Belt",
+   "date": "2026-11-29",
+   "defenses": 11,
+   "espn_id": "401875532",
+   "espn_path": "soccer/ned.1",
+   "game_no": 2263,
+   "holder": "AZ Alkmaar",
+   "holder_short": "AZ",
+   "lg": "eredivisie",
+   "opponent": "PEC Zwolle",
+   "opponent_short": "Zwolle",
+   "reign_no": 19,
+   "since": "2026-04-12"
+  },
   "ncaah|Michigan|Michigan State|2026-11-21": {
    "belt_name": "The College Hockey Belt",
    "date": "2026-11-21",
