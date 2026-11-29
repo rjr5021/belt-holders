@@ -1,6 +1,5 @@
 {
  "log": [
-  "2026-11-11 23:29 result nba|New York Knicks|Cleveland Cavaliers|2026-11-11 https://www.instagram.com/p/DfoM4MJDqNf/",
   "2026-11-12 08:05 result nhl|Vegas Golden Knights|Utah Mammoth|2026-11-11 https://www.instagram.com/p/DfpH72cliaL/",
   "2026-11-12 17:45 preview nfl|New York Giants|Washington Commanders|2026-11-12 https://www.instagram.com/p/DfqKRaolsZI/",
   "2026-11-12 23:20 result nfl|New York Giants|Washington Commanders|2026-11-12 https://www.instagram.com/p/DfqwqrIFiAU/",
@@ -59,24 +58,10 @@
   "2026-11-28 15:45 preview nba|Philadelphia 76ers|Houston Rockets|2026-11-28 https://www.instagram.com/p/DgTJRulnVJS/",
   "2026-11-28 15:45 preview mls|FC Cincinnati|Nashville SC|2026-11-28 https://www.instagram.com/p/DgTJU62nZtR/",
   "2026-11-28 15:45 result bundesliga|Bayern Munich|Hamburger SV|2026-11-28 https://www.instagram.com/p/DgTJX74nZn7/",
-  "2026-11-28 22:43 result nba|Philadelphia 76ers|Houston Rockets|2026-11-28 https://www.instagram.com/p/DgT5EMXEctR/"
+  "2026-11-28 22:43 result nba|Philadelphia 76ers|Houston Rockets|2026-11-28 https://www.instagram.com/p/DgT5EMXEctR/",
+  "2026-11-28 22:43 result mls|FC Cincinnati|Nashville SC|2026-11-28 https://www.instagram.com/p/DgT5HCQESNN/"
  ],
  "pending": {
-  "mls|FC Cincinnati|Nashville SC|2026-11-28": {
-   "belt_name": "The MLS Belt",
-   "date": "2026-11-28",
-   "defenses": 0,
-   "espn_id": "401933722",
-   "espn_path": "soccer/usa.1",
-   "game_no": 1131,
-   "holder": "FC Cincinnati",
-   "holder_short": "Cincinnati",
-   "lg": "mls",
-   "opponent": "Nashville SC",
-   "opponent_short": "Nashville",
-   "reign_no": 3,
-   "since": "2026-11-22"
-  },
   "ncaah|Michigan|Michigan State|2026-11-21": {
    "belt_name": "The College Hockey Belt",
    "date": "2026-11-21",
@@ -171,7 +156,6 @@
   "mls|FC Cincinnati|Nashville SC|2026-11-28"
  ],
  "results": [
-  "nwsl|Kansas City Current|Racing Louisville FC|2026-11-01",
   "laliga|Athletic Bilbao|Real Sociedad|2026-11-01",
   "ncaah|Michigan|Ohio State|2026-11-01",
   "ncaah|Ohio State|Michigan|2026-11-01",
@@ -230,6 +214,7 @@
   "nba|Philadelphia 76ers|Indiana Pacers|2026-11-27",
   "nhl|Chicago Blackhawks|New York Rangers|2026-11-27",
   "bundesliga|Bayern Munich|Hamburger SV|2026-11-28",
-  "nba|Philadelphia 76ers|Houston Rockets|2026-11-28"
+  "nba|Philadelphia 76ers|Houston Rockets|2026-11-28",
+  "mls|FC Cincinnati|Nashville SC|2026-11-28"
  ]
 }
