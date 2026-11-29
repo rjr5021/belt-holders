@@ -23,7 +23,7 @@
   "source": "espn",
   "start_et": "16:00",
   "venue": "FedExForum",
-  "spread": -3.5
+  "spread": -4.5
  },
  {
   "id": "espn-401910052",
@@ -75,7 +75,7 @@
   "source": "espn",
   "start_et": "18:00",
   "venue": "Madison Square Garden",
-  "spread": 6.5
+  "spread": 5.5
  },
  {
   "id": "espn-401910057",
@@ -88,7 +88,7 @@
   "source": "espn",
   "start_et": "18:00",
   "venue": "Scotiabank Arena",
-  "spread": -3.5
+  "spread": -2.5
  },
  {
   "id": "espn-401910058",
@@ -127,7 +127,7 @@
   "source": "espn",
   "start_et": "21:00",
   "venue": "Golden 1 Center",
-  "spread": -7.5
+  "spread": -8.5
  },
  {
   "id": "espn-401910061",
