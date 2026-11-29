@@ -1,50 +1,5 @@
 [
  {
-  "id": "of-2026-100",
-  "date": "2026-11-28",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "Angers SCO",
-  "away": "RC Lens",
-  "start_et": "11:15"
- },
- {
-  "id": "of-2026-101",
-  "date": "2026-11-28",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "Le Mans UC 72",
-  "away": "Lille OSC",
-  "start_et": "14:45"
- },
- {
-  "id": "of-2026-102",
-  "date": "2026-11-28",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "OGC Nice",
-  "away": "ESTAC Troyes",
-  "start_et": "14:45"
- },
- {
-  "id": "of-2026-103",
-  "date": "2026-11-28",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "Le Havre AC",
-  "away": "RC Strasbourg",
-  "start_et": "14:45"
- },
- {
-  "id": "of-2026-104",
-  "date": "2026-11-28",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "Paris Saint-Germain",
-  "away": "FC Lorient",
-  "start_et": "14:45"
- },
- {
   "id": "of-2026-105",
   "date": "2026-11-29",
   "season": 2026,

@@ -1,50 +1,5 @@
 [
  {
-  "id": "of-2026-91",
-  "date": "2026-11-28",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "1. FC Koln",
-  "away": "SV Elversberg",
-  "start_et": "09:30"
- },
- {
-  "id": "of-2026-92",
-  "date": "2026-11-28",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "1. FSV Mainz 05",
-  "away": "1. FC Union Berlin",
-  "start_et": "09:30"
- },
- {
-  "id": "of-2026-93",
-  "date": "2026-11-28",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "SC Paderborn 07",
-  "away": "FC Schalke 04",
-  "start_et": "09:30"
- },
- {
-  "id": "of-2026-94",
-  "date": "2026-11-28",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "Hamburger SV",
-  "away": "Bayern Munchen",
-  "start_et": "09:30"
- },
- {
-  "id": "of-2026-95",
-  "date": "2026-11-28",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "VfB Stuttgart",
-  "away": "Eintracht Frankfurt",
-  "start_et": "12:30"
- },
- {
   "id": "of-2026-96",
   "date": "2026-11-29",
   "season": 2026,
