@@ -92,5 +92,19 @@
   "score": "Manchester City 1, Arsenal 2",
   "made": "2026-11-22",
   "line": null
+ },
+ {
+  "key": "Manchester City|Leeds United|2026-12-02",
+  "date": "2026-12-02",
+  "holder": "Manchester City",
+  "challenger": "Leeds United",
+  "pick": "Manchester City",
+  "score": "Manchester City 2, Leeds United 1",
+  "made": "2026-11-29",
+  "line": {
+   "details": "MNC -155",
+   "over_under": 2.5,
+   "provider": "DraftKings"
+  }
  }
 ]

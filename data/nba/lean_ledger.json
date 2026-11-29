@@ -336,5 +336,15 @@
    "over_under": 219.5,
    "provider": "Draft Kings"
   }
+ },
+ {
+  "key": "HOU|LAL|2026-11-30",
+  "date": "2026-11-30",
+  "holder": "HOU",
+  "challenger": "LAL",
+  "pick": "HOU",
+  "score": "Houston Rockets 114, Los Angeles Lakers 108",
+  "made": "2026-11-29",
+  "line": null
  }
 ]

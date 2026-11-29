@@ -1,31 +1,27 @@
 {
- "key": "PHI|HOU|2026-11-28",
- "updated": "2026-11-28T07:52Z",
- "start_utc": "2026-11-29T01:30Z",
+ "key": "HOU|LAL|2026-11-30",
+ "updated": "2026-11-29T07:31Z",
+ "start_utc": "2026-12-01T00:30Z",
  "espn": {
-  "event_id": "401910050",
-  "start_utc": "2026-11-29T01:30Z",
+  "event_id": "401910064",
+  "start_utc": "2026-12-01T00:30Z",
   "state": "pre",
   "tv": [
-   "NBA TV"
+   "NBCSN"
   ],
-  "odds": {
-   "details": "HOU -12.5",
-   "over_under": 219.5,
-   "provider": "Draft Kings"
-  },
+  "odds": null,
   "teams": {
    "HOU": {
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
     "abbr": "HOU",
-    "record": "14-5",
+    "record": "15-5",
     "rank": null,
     "home_away": "home"
    },
-   "PHI": {
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phi.png",
-    "abbr": "PHI",
-    "record": "16-4",
+   "LAL": {
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
+    "abbr": "LAL",
+    "record": "15-4",
     "rank": null,
     "home_away": "away"
    }
@@ -39,23 +35,21 @@
  },
  "weather": null,
  "ai": {
-  "overview": "The Rockets, with 107 previous belt holdings, will look to reclaim the title in a matchup between two teams riding momentum with identical two-game winning streaks.",
+  "overview": "The Houston Rockets put their lineal championship belt on the line for the first time in this reign when they host the Los Angeles Lakers on November 30th, 2026. The belt passes to whoever beats the holder, game by game, with no committee involved\u2014just pure on-court results stretching back through league history.",
   "key_matchups": [
-   "Philadelphia's 16-4 record against Houston's 14-5 mark in a clash of conference contenders",
-   "Both teams enter hot, each winning their last 2 games with identical 116-104 victories in their most recent outings",
-   "The 76ers hold an 83-80 edge in the all-time series, but Houston won the most recent meeting 113-102 in April 2026"
+   "Houston's three-game winning streak including a dominant 131\u201393 victory over Philadelphia meets a Lakers team coming off a 96\u201399 loss at San Antonio",
+   "Two elite teams separated by just one game in the standings: Houston at 15-5 versus Los Angeles at 15-4",
+   "The Lakers hold a commanding 180-109 all-time series edge and have held the belt 242 times previously, while Houston defends for the first time"
   ],
-  "betting_angles": "Philadelphia carries a superior 16-4 record compared to Houston's 14-5, and both teams have won their last 2 games. However, the Elo model favors Houston despite the 76ers' better record and the fact they're bringing the belt on the road. The head-to-head history is nearly even at 83-80 for Philadelphia across 163 games, though Houston took the most recent meeting 113-102.",
+  "betting_angles": "Houston enters on a three-game winning streak with their most recent performance a 131\u201393 blowout, while the Lakers stumbled 96\u201399 in their last outing. The Elo model favors the Rockets at home despite Los Angeles holding a 180-109 historical advantage in the all-time series. Both teams sport elite records this season at 15-5 and 15-4 respectively, suggesting a competitive matchup.",
   "predicted_winner": "Houston Rockets",
-  "predicted_score": "Philadelphia 76ers 108, Houston Rockets 116",
-  "prediction_writeup": "The Elo model making Houston the favorite at home carries significant weight here, especially given the Rockets' 107 previous belt holdings showing their historical pedigree. While Philadelphia boasts the better record at 16-4, Houston has been equally hot recently with two straight wins and that decisive 113-102 victory in their last meeting in April. The 76ers are on the road where they recently won 111-87 at Indiana, but the Elo edge combined with home court suggests Houston reclaims the belt. This should be a competitive game between two teams in strong form, but the Rockets have the ingredients to end Philadelphia's reign at one successful defense.",
-  "written": "2026-11-28",
+  "predicted_score": "Houston Rockets 114, Los Angeles Lakers 108",
+  "prediction_writeup": "The Rockets have the momentum with three straight wins, capped by a 131\u201393 demolition of Philadelphia in their most recent game. While the Lakers own the historical edge at 180-109 all-time and have held the belt 242 times before, they're coming off a 96\u201399 loss at San Antonio. The Elo model gives Houston the edge at home, and their 15-5 record matches up well against the Lakers' 15-4 mark. The Rockets defend their first belt in this reign and keep it in Houston.",
+  "written": "2026-11-29",
   "model": "claude-sonnet-4-5",
   "factcheck": {
    "attempts": 2,
-   "dropped": [
-    "28"
-   ]
+   "dropped": []
   }
  }
 }
