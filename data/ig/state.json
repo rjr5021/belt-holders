@@ -92,6 +92,21 @@
    "reign_no": 28,
    "since": "2026-11-12"
   },
+  "nhl|Chicago Blackhawks|Minnesota Wild|2026-11-29": {
+   "belt_name": "The NHL Belt",
+   "date": "2026-11-29",
+   "defenses": 2,
+   "espn_id": "401892823",
+   "espn_path": "hockey/nhl",
+   "game_no": 8462,
+   "holder": "Chicago Blackhawks",
+   "holder_short": "Blackhawks",
+   "lg": "nhl",
+   "opponent": "Minnesota Wild",
+   "opponent_short": "Wild",
+   "reign_no": 242,
+   "since": "2026-11-22"
+  },
   "nwsl|Kansas City Current|Washington Spirit|2026-11-21": {
    "belt_name": "The NWSL Belt",
    "date": "2026-11-21",
