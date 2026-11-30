@@ -1,109 +1,5 @@
 [
  {
-  "id": "espn-401910054",
-  "date": "2026-11-29",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "CLE",
-  "away": "MIA",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "15:30",
-  "venue": "Rocket Arena",
-  "spread": -1.5
- },
- {
-  "id": "espn-401910051",
-  "date": "2026-11-29",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "MEM",
-  "away": "LAL",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "16:00",
-  "venue": "FedExForum",
-  "spread": -4.5
- },
- {
-  "id": "espn-401910052",
-  "date": "2026-11-29",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "SA",
-  "away": "BOS",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "16:00",
-  "venue": "Frost Bank Center",
-  "spread": 4.5
- },
- {
-  "id": "espn-401910053",
-  "date": "2026-11-29",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "UTAH",
-  "away": "PHX",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "17:00",
-  "venue": "Delta Center",
-  "spread": -4.5
- },
- {
-  "id": "espn-401910055",
-  "date": "2026-11-29",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "DET",
-  "away": "ORL",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "18:00",
-  "venue": "Little Caesars Arena",
-  "spread": 4.5
- },
- {
-  "id": "espn-401910056",
-  "date": "2026-11-29",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "NY",
-  "away": "ATL",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "18:00",
-  "venue": "Madison Square Garden",
-  "spread": 5.5
- },
- {
-  "id": "espn-401910057",
-  "date": "2026-11-29",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "TOR",
-  "away": "DEN",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "18:00",
-  "venue": "Scotiabank Arena",
-  "spread": -2.5
- },
- {
-  "id": "espn-401910058",
-  "date": "2026-11-29",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "POR",
-  "away": "NO",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "18:00",
-  "venue": "Moda Center",
-  "spread": 10.5
- },
- {
   "id": "espn-401910059",
   "date": "2026-11-29",
   "season": 2026,
@@ -114,7 +10,7 @@
   "source": "espn",
   "start_et": "20:30",
   "venue": "Chase Center",
-  "spread": 2.5
+  "spread": 3.5
  },
  {
   "id": "espn-401910060",
@@ -127,7 +23,7 @@
   "source": "espn",
   "start_et": "21:00",
   "venue": "Golden 1 Center",
-  "spread": -8.5
+  "spread": -9.5
  },
  {
   "id": "espn-401910061",
@@ -325,19 +221,6 @@
   "spread": null
  },
  {
-  "id": "espn-401910077",
-  "date": "2026-12-02",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "PHI",
-  "away": "DEN",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "19:00",
-  "venue": "Xfinity Mobile Arena",
-  "spread": null
- },
- {
   "id": "espn-401910076",
   "date": "2026-12-02",
   "season": 2026,
@@ -351,6 +234,19 @@
   "spread": null
  },
  {
+  "id": "espn-401910077",
+  "date": "2026-12-02",
+  "season": 2026,
+  "season_type": "regular",
+  "home": "PHI",
+  "away": "DEN",
+  "neutral": "",
+  "source": "espn",
+  "start_et": "19:00",
+  "venue": "Xfinity Mobile Arena",
+  "spread": null
+ },
+ {
   "id": "espn-401910078",
   "date": "2026-12-02",
   "season": 2026,
@@ -361,32 +257,6 @@
   "source": "espn",
   "start_et": "19:30",
   "venue": "TD Garden",
-  "spread": null
- },
- {
-  "id": "espn-401910085",
-  "date": "2026-12-02",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "ATL",
-  "away": "IND",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "20:00",
-  "venue": "State Farm Arena",
-  "spread": null
- },
- {
-  "id": "espn-401910081",
-  "date": "2026-12-02",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "NO",
-  "away": "LAL",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "20:00",
-  "venue": "Smoothie King Center",
   "spread": null
  },
  {
@@ -416,6 +286,19 @@
   "spread": null
  },
  {
+  "id": "espn-401910081",
+  "date": "2026-12-02",
+  "season": 2026,
+  "season_type": "regular",
+  "home": "NO",
+  "away": "LAL",
+  "neutral": "",
+  "source": "espn",
+  "start_et": "20:00",
+  "venue": "Smoothie King Center",
+  "spread": null
+ },
+ {
   "id": "espn-401910082",
   "date": "2026-12-02",
   "season": 2026,
@@ -426,6 +309,19 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "Paycom Center",
+  "spread": null
+ },
+ {
+  "id": "espn-401910085",
+  "date": "2026-12-02",
+  "season": 2026,
+  "season_type": "regular",
+  "home": "ATL",
+  "away": "IND",
+  "neutral": "",
+  "source": "espn",
+  "start_et": "20:00",
+  "venue": "State Farm Arena",
   "spread": null
  },
  {
