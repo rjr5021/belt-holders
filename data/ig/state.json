@@ -92,6 +92,21 @@
    "reign_no": 6,
    "since": "2026-11-01"
   },
+  "nhl|Chicago Blackhawks|Winnipeg Jets|2026-11-30": {
+   "belt_name": "The NHL Belt",
+   "date": "2026-11-30",
+   "defenses": 3,
+   "espn_id": "401892829",
+   "espn_path": "hockey/nhl",
+   "game_no": 8463,
+   "holder": "Chicago Blackhawks",
+   "holder_short": "Blackhawks",
+   "lg": "nhl",
+   "opponent": "Winnipeg Jets",
+   "opponent_short": "Jets",
+   "reign_no": 242,
+   "since": "2026-11-22"
+  },
   "nwsl|Kansas City Current|Washington Spirit|2026-11-21": {
    "belt_name": "The NWSL Belt",
    "date": "2026-11-21",
