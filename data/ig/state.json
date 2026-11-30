@@ -1,6 +1,5 @@
 {
  "log": [
-  "2026-11-12 23:20 result nfl|New York Giants|Washington Commanders|2026-11-12 https://www.instagram.com/p/DfqwqrIFiAU/",
   "2026-11-13 15:21 preview nba|Cleveland Cavaliers|Miami Heat|2026-11-13 https://www.instagram.com/p/DfseiyHFKtR/",
   "2026-11-13 15:21 preview nhl|Vegas Golden Knights|Nashville Predators|2026-11-13 https://www.instagram.com/p/DfselKpFHWT/",
   "2026-11-13 15:21 preview ncaah|Michigan|Penn State|2026-11-13 https://www.instagram.com/p/DfsenuNFD8C/",
@@ -59,7 +58,8 @@
   "2026-11-28 22:43 result nba|Philadelphia 76ers|Houston Rockets|2026-11-28 https://www.instagram.com/p/DgT5EMXEctR/",
   "2026-11-28 22:43 result mls|FC Cincinnati|Nashville SC|2026-11-28 https://www.instagram.com/p/DgT5HCQESNN/",
   "2026-11-29 21:39 result nfl|Washington Commanders|Arizona Cardinals|2026-11-29 https://www.instagram.com/p/DgWWmTJFJnO/",
-  "2026-11-29 21:39 result nhl|Chicago Blackhawks|Minnesota Wild|2026-11-29 https://www.instagram.com/p/DgWWpSnlET0/"
+  "2026-11-29 21:39 result nhl|Chicago Blackhawks|Minnesota Wild|2026-11-29 https://www.instagram.com/p/DgWWpSnlET0/",
+  "2026-11-29 21:39 result seriea|AS Roma|AC Monza|2026-11-29 https://www.instagram.com/p/DgWWr3_FBmN/"
  ],
  "pending": {
   "eredivisie|AZ Alkmaar|PEC Zwolle|2026-11-29": {
@@ -106,21 +106,6 @@
    "opponent_short": "Spirit",
    "reign_no": 4,
    "since": "2026-09-26"
-  },
-  "seriea|AS Roma|AC Monza|2026-11-29": {
-   "belt_name": "The Serie A Belt",
-   "date": "2026-11-29",
-   "defenses": 8,
-   "espn_id": "401874769",
-   "espn_path": "soccer/ita.1",
-   "game_no": 3217,
-   "holder": "AS Roma",
-   "holder_short": "Roma",
-   "lg": "seriea",
-   "opponent": "AC Monza",
-   "opponent_short": "Monza",
-   "reign_no": 66,
-   "since": "2026-05-04"
   }
  },
  "previews": [
@@ -186,7 +171,6 @@
   "mls|FC Cincinnati|Nashville SC|2026-11-28"
  ],
  "results": [
-  "ncaah|Ohio State|Michigan|2026-11-01",
   "nba|Philadelphia 76ers|Chicago Bulls|2026-11-02",
   "nhl|Colorado Avalanche|Chicago Blackhawks|2026-11-02",
   "nhl|Colorado Avalanche|Columbus Blue Jackets|2026-11-03",
@@ -245,6 +229,7 @@
   "nba|Philadelphia 76ers|Houston Rockets|2026-11-28",
   "mls|FC Cincinnati|Nashville SC|2026-11-28",
   "nfl|Washington Commanders|Arizona Cardinals|2026-11-29",
-  "nhl|Chicago Blackhawks|Minnesota Wild|2026-11-29"
+  "nhl|Chicago Blackhawks|Minnesota Wild|2026-11-29",
+  "seriea|AS Roma|AC Monza|2026-11-29"
  ]
 }
