@@ -1,6 +1,5 @@
 {
  "log": [
-  "2026-11-12 17:45 preview nfl|New York Giants|Washington Commanders|2026-11-12 https://www.instagram.com/p/DfqKRaolsZI/",
   "2026-11-12 23:20 result nfl|New York Giants|Washington Commanders|2026-11-12 https://www.instagram.com/p/DfqwqrIFiAU/",
   "2026-11-13 15:21 preview nba|Cleveland Cavaliers|Miami Heat|2026-11-13 https://www.instagram.com/p/DfseiyHFKtR/",
   "2026-11-13 15:21 preview nhl|Vegas Golden Knights|Nashville Predators|2026-11-13 https://www.instagram.com/p/DfselKpFHWT/",
@@ -59,7 +58,8 @@
   "2026-11-28 15:45 result bundesliga|Bayern Munich|Hamburger SV|2026-11-28 https://www.instagram.com/p/DgTJX74nZn7/",
   "2026-11-28 22:43 result nba|Philadelphia 76ers|Houston Rockets|2026-11-28 https://www.instagram.com/p/DgT5EMXEctR/",
   "2026-11-28 22:43 result mls|FC Cincinnati|Nashville SC|2026-11-28 https://www.instagram.com/p/DgT5HCQESNN/",
-  "2026-11-29 21:39 result nfl|Washington Commanders|Arizona Cardinals|2026-11-29 https://www.instagram.com/p/DgWWmTJFJnO/"
+  "2026-11-29 21:39 result nfl|Washington Commanders|Arizona Cardinals|2026-11-29 https://www.instagram.com/p/DgWWmTJFJnO/",
+  "2026-11-29 21:39 result nhl|Chicago Blackhawks|Minnesota Wild|2026-11-29 https://www.instagram.com/p/DgWWpSnlET0/"
  ],
  "pending": {
   "eredivisie|AZ Alkmaar|PEC Zwolle|2026-11-29": {
@@ -91,21 +91,6 @@
    "opponent_short": "Michigan State",
    "reign_no": 6,
    "since": "2026-11-01"
-  },
-  "nhl|Chicago Blackhawks|Minnesota Wild|2026-11-29": {
-   "belt_name": "The NHL Belt",
-   "date": "2026-11-29",
-   "defenses": 2,
-   "espn_id": "401892823",
-   "espn_path": "hockey/nhl",
-   "game_no": 8462,
-   "holder": "Chicago Blackhawks",
-   "holder_short": "Blackhawks",
-   "lg": "nhl",
-   "opponent": "Minnesota Wild",
-   "opponent_short": "Wild",
-   "reign_no": 242,
-   "since": "2026-11-22"
   },
   "nwsl|Kansas City Current|Washington Spirit|2026-11-21": {
    "belt_name": "The NWSL Belt",
@@ -201,7 +186,6 @@
   "mls|FC Cincinnati|Nashville SC|2026-11-28"
  ],
  "results": [
-  "ncaah|Michigan|Ohio State|2026-11-01",
   "ncaah|Ohio State|Michigan|2026-11-01",
   "nba|Philadelphia 76ers|Chicago Bulls|2026-11-02",
   "nhl|Colorado Avalanche|Chicago Blackhawks|2026-11-02",
@@ -260,6 +244,7 @@
   "bundesliga|Bayern Munich|Hamburger SV|2026-11-28",
   "nba|Philadelphia 76ers|Houston Rockets|2026-11-28",
   "mls|FC Cincinnati|Nashville SC|2026-11-28",
-  "nfl|Washington Commanders|Arizona Cardinals|2026-11-29"
+  "nfl|Washington Commanders|Arizona Cardinals|2026-11-29",
+  "nhl|Chicago Blackhawks|Minnesota Wild|2026-11-29"
  ]
 }
