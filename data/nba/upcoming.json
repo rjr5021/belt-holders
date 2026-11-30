@@ -1,31 +1,5 @@
 [
  {
-  "id": "espn-401910059",
-  "date": "2026-11-29",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "GS",
-  "away": "LAC",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "20:30",
-  "venue": "Chase Center",
-  "spread": 3.5
- },
- {
-  "id": "espn-401910060",
-  "date": "2026-11-29",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "SAC",
-  "away": "MIN",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "21:00",
-  "venue": "Golden 1 Center",
-  "spread": -9.5
- },
- {
   "id": "espn-401910061",
   "date": "2026-11-30",
   "season": 2026,
@@ -36,7 +10,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Spectrum Center",
-  "spread": null
+  "spread": 3.5
  },
  {
   "id": "espn-401910062",
@@ -49,7 +23,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Little Caesars Arena",
-  "spread": null
+  "spread": 1.5
  },
  {
   "id": "espn-401910063",
@@ -62,7 +36,7 @@
   "source": "espn",
   "start_et": "19:30",
   "venue": "Barclays Center",
-  "spread": null
+  "spread": -8.5
  },
  {
   "id": "espn-401910064",
@@ -75,7 +49,7 @@
   "source": "espn",
   "start_et": "19:30",
   "venue": "Toyota Center (Houston)",
-  "spread": null
+  "spread": 6.5
  },
  {
   "id": "espn-401910065",
@@ -88,7 +62,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "American Airlines Center",
-  "spread": null
+  "spread": -3.5
  },
  {
   "id": "espn-401910066",
@@ -101,7 +75,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "Fiserv Forum",
-  "spread": null
+  "spread": -13.5
  },
  {
   "id": "espn-401910067",
@@ -114,7 +88,7 @@
   "source": "espn",
   "start_et": "22:00",
   "venue": "Golden 1 Center",
-  "spread": null
+  "spread": -2.5
  },
  {
   "id": "espn-401910068",
