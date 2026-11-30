@@ -1,53 +1,56 @@
 {
- "key": "CHI|MIN|2026-11-29",
- "updated": "2026-11-28T07:53Z",
- "start_utc": "2026-11-29T19:00Z",
+ "key": "CHI|WPG|2026-11-30",
+ "updated": "2026-11-30T00:20Z",
+ "start_utc": "2026-12-01T00:30Z",
  "espn": {
-  "event_id": "401892823",
-  "start_utc": "2026-11-29T19:00Z",
+  "event_id": "401892829",
+  "start_utc": "2026-12-01T00:30Z",
   "state": "pre",
   "tv": [
-   "NHL Net",
-   "CHSN",
-   "MINNHL"
+   "ESPN+",
+   "CHSN"
   ],
-  "odds": null,
+  "odds": {
+   "details": "WPG -285",
+   "over_under": 6.5,
+   "provider": "DraftKings"
+  },
   "teams": {
-   "CHI": {
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
-    "abbr": "CHI",
-    "record": "10-14-2",
+   "WPG": {
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
+    "abbr": "WPG",
+    "record": "14-10-4",
     "rank": null,
     "home_away": "home"
    },
-   "MIN": {
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/min.png",
-    "abbr": "MIN",
-    "record": "18-4-6",
+   "CHI": {
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
+    "abbr": "CHI",
+    "record": "11-14-2",
     "rank": null,
     "home_away": "away"
    }
   },
   "venue": {
-   "name": "United Center",
-   "city": "Chicago",
-   "state": "IL",
+   "name": "Canada Life Centre",
+   "city": "Winnipeg",
+   "state": "MB",
    "indoor": true
   }
  },
  "weather": null,
  "ai": {
-  "overview": "The Chicago Blackhawks put their Belt Holders lineal championship on the line when they host the Minnesota Wild on November 29th, 2026. Chicago has defended the belt 2 times in this reign and enters riding a 4-game winning streak, while Minnesota arrives having dropped their last 2 games. The belt passes to whoever wins this game, with no committees involved\u2014just pure on-ice results dating back to the league's origins.",
+  "overview": "The Chicago Blackhawks bring the lineal championship belt into hostile territory as they visit the Winnipeg Jets on November 30th, 2026. Chicago has defended the belt 3 times in this reign and rides a 5-game winning streak, while Winnipeg looks to reclaim the belt they've held 30 times previously. The Jets hold a 37-28 all-time edge in the series but dropped their most recent meeting 4-5 to the Blackhawks on November 14th.",
   "key_matchups": [
-   "Chicago's 4-game win streak versus Minnesota's 2-game skid\u2014momentum heavily favors the home side",
-   "Wild's superior 18-10 record against Chicago's 10-16 mark suggests overall quality advantage for the visitors",
-   "Minnesota holds the all-time edge 63-47-1 and has won 4 of the last 5 meetings between these clubs"
+   "Chicago's 5-game win streak versus Winnipeg's recent stumble after a 1-2 loss at New Jersey",
+   "Home ice advantage for a Jets team that's 14-14 against a Blackhawks squad sitting at 11-16",
+   "Winnipeg's historical belt success (30 previous reigns) versus Chicago's current 3-defense streak"
   ],
-  "betting_angles": "The Blackhawks have won their last 4 games including a tight 2\u20131 victory over the Rangers, but carry a poor 10-16 record that explains why the Elo model favors Minnesota despite Chicago's hot streak. The Wild's 18-10 record and 63-47-1 all-time advantage suggest they're the better team, though recent losses to Colorado and Utah by identical 3\u20134 scores show some vulnerability. Chicago has only defended the belt twice in this reign, while Minnesota has held it 38 times previously, indicating the visitors are more accustomed to belt pressure.",
-  "predicted_winner": "Minnesota Wild",
-  "predicted_score": "Chicago Blackhawks 2, Minnesota Wild 3",
-  "prediction_writeup": "While Chicago's 4-game winning streak is impressive, Minnesota's overall body of work is superior with an 18-10 record compared to Chicago's 10-16 mark. The Wild dominate the all-time series 63-47-1 and have won 4 of the last 5 head-to-head meetings, including three of those by a single goal. The Elo model favoring Minnesota despite their recent 2-game slide suggests the underlying metrics point toward the visitors. Chicago's recent wins have been increasingly tight\u20142\u20131 and 3\u20131 in their last two\u2014which may indicate regression coming, allowing Minnesota to reclaim the belt they've held 38 times before.",
-  "written": "2026-11-28",
+  "betting_angles": "Chicago enters with momentum from 5 consecutive victories, including tight wins of 3-2 and 2-1 in their last two outings, while Winnipeg just suffered a low-scoring 1-2 road loss. The Elo model favors the Jets despite Chicago's hot streak, likely accounting for Winnipeg's better overall record (14-14 versus 11-16) and home ice. The recent head-to-head history is split, with the teams alternating wins over their last 5 meetings.",
+  "predicted_winner": "Winnipeg Jets",
+  "predicted_score": "Chicago Blackhawks 2, Winnipeg Jets 3",
+  "prediction_writeup": "While Chicago's 5-game winning streak is impressive, the Blackhawks' 11-16 record suggests they've been punching above their weight lately. Winnipeg returns home after a brief road trip and boasts the better overall record at 14-14. The Elo model's preference for the Jets, combined with their home ice advantage and historical success with the belt (30 previous reigns), tips the scales. Chicago has shown they can play tight games recently with multiple one-goal victories, but Winnipeg should edge them in a close contest to reclaim the lineal championship.",
+  "written": "2026-11-30",
   "model": "claude-sonnet-4-5",
   "factcheck": {
    "attempts": 1,

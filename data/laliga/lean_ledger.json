@@ -98,5 +98,19 @@
   "score": "Athletic Bilbao 1, M\u00e1laga CF 0",
   "made": "2026-11-23",
   "line": null
+ },
+ {
+  "key": "Athletic Bilbao|Real Madrid|2026-12-06",
+  "date": "2026-12-06",
+  "holder": "Athletic Bilbao",
+  "challenger": "Real Madrid",
+  "pick": "Real Madrid",
+  "score": "Athletic Bilbao 1, Real Madrid 2",
+  "made": "2026-11-30",
+  "line": {
+   "details": "RMA -155",
+   "over_under": 3.5,
+   "provider": "DraftKings"
+  }
  }
 ]

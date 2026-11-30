@@ -1,20 +1,24 @@
 {
- "key": "WSH|ARI|2026-11-29",
- "updated": "2026-11-24T04:50Z",
- "start_utc": "2026-11-29T21:25Z",
+ "key": "WSH|TEN|2026-12-06",
+ "updated": "2026-11-30T00:19Z",
+ "start_utc": "2026-12-06T18:00Z",
  "espn": {
-  "event_id": "401873092",
-  "start_utc": "2026-11-29T21:25Z",
+  "event_id": "401873102",
+  "start_utc": "2026-12-06T18:00Z",
   "state": "pre",
   "tv": [
-   "Fox"
+   "CBS"
   ],
-  "odds": null,
+  "odds": {
+   "details": "WSH -5.5",
+   "over_under": 49.5,
+   "provider": "DraftKings"
+  },
   "teams": {
-   "ARI": {
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
-    "abbr": "ARI",
-    "record": "3-8",
+   "TEN": {
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
+    "abbr": "TEN",
+    "record": "1-10",
     "rank": null,
     "home_away": "home"
    },
@@ -27,31 +31,37 @@
    }
   },
   "venue": {
-   "name": "State Farm Stadium",
-   "city": "Glendale",
-   "state": "AZ",
-   "indoor": true
+   "name": "Nissan Stadium",
+   "city": "Nashville",
+   "state": "TN",
+   "indoor": false
   }
  },
- "weather": null,
+ "weather": {
+  "temp_f": 61,
+  "feels_like_f": 60,
+  "precip_chance": 16,
+  "wind_mph": 2,
+  "condition": "Overcast",
+  "as_of": "2026-11-30",
+  "venue": "Nissan Stadium"
+ },
  "ai": {
-  "overview": "The Washington Commanders bring the Belt Holders lineal championship to Arizona on November 29, 2026, having defended it once in their current reign. The Cardinals, struggling through a three-game losing streak, will look to claim the belt for the 25th time in franchise history when they host Washington at home.",
+  "overview": "The Washington Commanders bring the Belt Holders lineal championship to Nashville, where they'll face the struggling Tennessee Titans on December 6th, 2026. Washington has defended the belt once in their current reign and enters on a two-game winning streak, while Tennessee limps in having dropped five straight. These franchises have never met with the belt on the line in their 15 all-time meetings.",
   "key_matchups": [
-   "Washington's recent form: winners of their last 2 games including a 22\u201320 squeaker over Cincinnati versus Arizona's freefall with 3 straight losses",
-   "Recent history heavily favors Washington: the Commanders won 42-14 in their last meeting in 2024 and have won 3 of the last 5 head-to-head contests",
-   "Arizona's offensive struggles: the Cardinals scored just 7, 6, and 3 points in their last three games respectively"
+   "Washington's momentum versus Tennessee's five-game skid: The Commanders have won two straight while the Titans have been blown out in four of their last five losses",
+   "Recent history favors Washington: The Commanders won the last meeting 42-19 in 2024 and lead the all-time series 7-8",
+   "Can Tennessee defend home turf with a 1-10 record against a road team that just won 24-21 at the Giants?"
   ],
-  "betting_angles": "The Commanders hold a commanding 78-47-2 all-time edge in this series and dominated the most recent meeting 42-14. Arizona's recent offensive output of 7, 6, and 3 points across their three-game skid stands in stark contrast to Washington's ability to win close games.",
+  "betting_angles": "Washington's recent form looks significantly stronger, having won two straight including a narrow 22-20 victory over Cincinnati, while Tennessee has been hemorrhaging points with losses of 37-20, 51-30, and 40-23 in their last five. The Commanders dominated the most recent meeting 42-19 in 2024, suggesting they match up well against the Titans. The Elo model favoring Washington aligns with both the season records (4-5-1 versus 1-10) and current momentum.",
   "predicted_winner": "Washington Commanders",
-  "predicted_score": "Washington Commanders 24, Arizona Cardinals 13",
-  "prediction_writeup": "The Commanders have found a way to win tight games, taking their last two by margins of 2 and 3 points, while Arizona has been overwhelmed in recent weeks. Washington's 4-5-1 record is deceptive given their recent form, and they crushed these same Cardinals 42-14 in 2024. Arizona's inability to score\u2014managing just 7, 6, and 3 points in their last three outings\u2014suggests the offensive struggles will continue against a Washington side that our Elo model favors. The Commanders retain the belt on the road.",
-  "written": "2026-11-24",
+  "predicted_score": "Washington Commanders 28, Tennessee Titans 17",
+  "prediction_writeup": "Washington should retain the belt given their current form and Tennessee's complete collapse. The Commanders have found a rhythm with back-to-back wins and their 4-5-1 record suggests a competitive team fighting for playoff contention. Tennessee's 1-10 mark and five-game losing streak tell the story of a team that's been outscored badly, allowing 37, 51, 40, 43, and 27 points in those defeats. The 42-19 shellacking Washington delivered in their last meeting in 2024 provides a recent blueprint, and while this shouldn't be quite that lopsided, the Commanders have too many advantages to expect an upset.",
+  "written": "2026-11-30",
   "model": "claude-sonnet-4-5",
   "factcheck": {
-   "attempts": 2,
-   "dropped": [
-    "28"
-   ]
+   "attempts": 1,
+   "dropped": []
   }
  }
 }

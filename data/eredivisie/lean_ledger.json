@@ -96,5 +96,19 @@
    "over_under": 3.5,
    "provider": "DraftKings"
   }
+ },
+ {
+  "key": "AZ Alkmaar|PSV Eindhoven|2026-12-05",
+  "date": "2026-12-05",
+  "holder": "AZ Alkmaar",
+  "challenger": "PSV Eindhoven",
+  "pick": "PSV Eindhoven",
+  "score": "AZ Alkmaar 1, PSV Eindhoven 3",
+  "made": "2026-11-30",
+  "line": {
+   "details": "PSV +120",
+   "over_under": 3.5,
+   "provider": "DraftKings"
+  }
  }
 ]

@@ -1,21 +1,56 @@
 {
- "key": "Athletic Bilbao|Malaga CF|2026-11-29",
- "updated": "2026-11-23T07:44Z",
- "start_utc": null,
- "espn": null,
+ "key": "Athletic Bilbao|Real Madrid|2026-12-06",
+ "updated": "2026-11-30T00:21Z",
+ "start_utc": "2026-12-06T15:15Z",
+ "espn": {
+  "event_id": "401882785",
+  "start_utc": "2026-12-06T15:15Z",
+  "state": "pre",
+  "tv": [
+   "ESPN Deportes",
+   "ESPN+"
+  ],
+  "odds": {
+   "details": "RMA -155",
+   "over_under": 3.5,
+   "provider": "DraftKings"
+  },
+  "teams": {
+   "Athletic Bilbao": {
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+    "abbr": "ATH",
+    "record": "5-4-4",
+    "rank": null,
+    "home_away": "home"
+   },
+   "Real Madrid": {
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+    "abbr": "RMA",
+    "record": "11-0-3",
+    "rank": null,
+    "home_away": "away"
+   }
+  },
+  "venue": {
+   "name": "San Mam\u00e9s",
+   "city": "Bilbao",
+   "state": null,
+   "indoor": null
+  }
+ },
  "weather": null,
  "ai": {
-  "overview": "Athletic Bilbao bring the lineal championship belt to M\u00e1laga CF on November 29th, with the title passing to whoever wins this La Liga clash. The Basque side have defended the belt 2 times in this reign and look to extend their hold, while M\u00e1laga CF, who have held the belt 4 times previously, will aim to reclaim it on home soil. This marks the fourth meeting between these sides with the belt on the line.",
+  "overview": "Athletic Bilbao puts the lineal championship belt on the line when they host Real Madrid on December 6, 2026. The belt has changed hands through on-field results alone since the league's inception, and Bilbao will be making their third defense of this reign. Real Madrid, historically dominant with 90 previous belt reigns, come in as favorites according to the Elo model.",
   "key_matchups": [
-   "Athletic Bilbao's recent defensive solidity (two straight scoreless draws) versus M\u00e1laga CF's struggling attack (just 2 goals in their last 5 games)",
-   "The all-time head-to-head stands nearly even at 12-11-11 across 34 meetings, with Athletic holding a slim edge",
-   "M\u00e1laga CF's winless streak (0-4-3 this season) against a belt holder that has gone unbeaten in their last 4 games"
+   "Bilbao's recent defensive solidity (two consecutive shutouts before back-to-back draws) faces a Madrid attack that scored 3 or more goals in three of their last five",
+   "Real Madrid's shaky away form (losses of 0-1 at Real Betis and 1-2 at Atl\u00e9tico Madrid recently) meets a Bilbao side unbeaten at home in their last three shown results",
+   "Head-to-head history heavily favors Madrid (101-52-37 all-time), including three straight wins in their last meetings before this season"
   ],
-  "betting_angles": "Athletic Bilbao arrive with superior form despite back-to-back draws, having gone unbeaten in four straight with wins over Atl\u00e9tico Madrid (3-0) and Celta Vigo (2-0) in that stretch. M\u00e1laga CF have lost their last 2 games and remain winless this season at 0-4-3, though the all-time series is remarkably balanced. The Elo model calls this a toss-up, suggesting the numbers see more competitive balance than recent form would indicate.",
-  "predicted_winner": "Athletic Bilbao",
-  "predicted_score": "Athletic Bilbao 1, M\u00e1laga CF 0",
-  "prediction_writeup": "Athletic Bilbao have shown they can defend, keeping clean sheets in three of their last four games including that 3-0 win over Atl\u00e9tico Madrid. M\u00e1laga CF meanwhile have scored just twice in their last five outings and carry an 0-4-3 record into this belt defense. While the Elo model sees a toss-up and the all-time head-to-head is nearly dead even at 12-11-11, current form points decisively toward the visitors. Athletic's recent defensive organization should be enough to grind out a narrow result and retain the belt, even if their own attack has cooled with consecutive scoreless draws.",
-  "written": "2026-11-23",
+  "betting_angles": "Real Madrid hold a commanding 101-52 all-time edge with 37 ties across 190 meetings, and they've won the last three encounters by scores of 4-2, 3-0, and 1-0. However, Athletic Bilbao enter on a two-game draw streak that includes back-to-back clean sheets defensively (0-0 and 1-1), while Madrid stumble in having just lost 1-2 at Atl\u00e9tico Madrid. The Elo model favors the visitors despite Bilbao's solid 2-2-2 record at home and Madrid's 5-2 mark showing some vulnerability.",
+  "predicted_winner": "Real Madrid",
+  "predicted_score": "Athletic Bilbao 1, Real Madrid 2",
+  "prediction_writeup": "Real Madrid's historical dominance in this fixture is hard to ignore, with 101 wins compared to Bilbao's 52 and three consecutive victories in recent meetings. While Athletic Bilbao have been defensively sturdy with consecutive clean sheets in their draws, Madrid's attacking quality showed through with 4-1 and 3-2 wins before their most recent 1-2 loss. The Elo model backs the visitors, and despite some away struggles, Madrid's 5-2 record suggests they have the quality to claim the belt. Expect a tight contest at San Mam\u00e9s, but Real Madrid should edge it and begin their 91st belt reign.",
+  "written": "2026-11-30",
   "model": "claude-sonnet-4-5",
   "factcheck": {
    "attempts": 1,

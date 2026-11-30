@@ -1,61 +1,25 @@
 {
- "key": "AS Roma|AC Monza|2026-11-29",
- "updated": "2026-11-22T02:19Z",
- "start_utc": "2026-11-29T17:00Z",
- "espn": {
-  "event_id": "401874769",
-  "start_utc": "2026-11-29T17:00Z",
-  "state": "pre",
-  "tv": [
-   "Paramount+"
-  ],
-  "odds": {
-   "details": "ROMA -550",
-   "over_under": 3.5,
-   "provider": "DraftKings"
-  },
-  "teams": {
-   "AS Roma": {
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-    "abbr": "ROMA",
-    "record": "9-3-0",
-    "rank": null,
-    "home_away": "home"
-   },
-   "AC Monza": {
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-    "abbr": "MON",
-    "record": "2-1-8",
-    "rank": null,
-    "home_away": "away"
-   }
-  },
-  "venue": {
-   "name": "Olimpico",
-   "city": "Roma",
-   "state": null,
-   "indoor": null
-  }
- },
+ "key": "AS Roma|Bologna FC|2026-12-06",
+ "updated": "2026-11-30T00:22Z",
+ "start_utc": null,
+ "espn": null,
  "weather": null,
  "ai": {
-  "overview": "Roma bring the belt home after defending it 8 times in this reign, while Monza have held the belt 1 times before in their history. The Giallorossi are unbeaten in their all-time series against Monza, posting 4 wins and 2 ties across 6 meetings.",
+  "overview": "AS Roma bring the lineal championship belt to Bologna on December 6, 2026, having already defended it 8 times in their current reign. The belt has been on the line 14 times in this historic rivalry, which stands virtually even at 56-54-46 all-time in Roma's favor across 156 meetings. Bologna have held the belt 39 times previously and will look to reclaim it on home turf.",
   "key_matchups": [
-   "Roma's strong 4-0-1 season record versus Monza's struggling 1-3-1 campaign",
-   "Roma's perfect 4-0 all-time head-to-head record against Monza, including a 4-0 win in their last meeting on 2025-02-24",
-   "Monza looking to break through after winning their last 1 game following three consecutive losses"
+   "Roma's strong recent form (4-0-1 record this season) against Bologna's winless stretch (0-3-2)",
+   "Bologna's recent success in this matchup, winning 3-1 and 2-3 in their last two home meetings with Roma",
+   "Roma's attack clicking with wins of 4-0, 4-0, and 2-0 in three of their last five against Bologna's defensive struggles in losing 0-1 three times in their last five"
   ],
-  "betting_angles": "Roma enter as a clear Elo favorite with superior form across the board, holding a 4-0-1 record compared to Monza's 1-3-1 mark. The head-to-head history heavily favors the hosts, who are undefeated in 6 all-time meetings with 4 wins. Roma's recent form shows four wins in their last five, while Monza have just one win in that span.",
+  "betting_angles": "Roma enter as Elo favorites with a 4-0-1 record this season compared to Bologna's winless 0-3-2 mark. The visitors have won four of their last five games overall, including a 2-0 victory in the most recent meeting in April 2026. However, Bologna won both home fixtures against Roma in 2024, showing they can compete at home despite their current form suggesting otherwise.",
   "predicted_winner": "AS Roma",
-  "predicted_score": "AS Roma 2, AC Monza 0",
-  "prediction_writeup": "Roma's dominance in this matchup is hard to ignore, with 4 wins and 0 losses all-time against Monza, including that emphatic 4-0 result in their most recent meeting on 2025-02-24. The home side's 4-0-1 record this season reflects solid form, with wins by 2-0, 2-1, 4-0, and 4-0 in four of their last five. Meanwhile, Monza's 1-3-1 record and recent struggles, including losses by 2-3, 2-3, and 1-4 in three of their last five, suggest they'll struggle to break through. The Elo model's clear preference for Roma aligns with both the season records and historical dominance, making the hosts strong favorites to retain the belt.",
-  "written": "2026-11-22",
+  "predicted_score": "AS Roma 2, Bologna FC 1",
+  "prediction_writeup": "Roma's superior form and 4-0-1 record make them the rightful Elo favorites, especially coming off four wins in their last five games. They've already beaten Bologna 2-0 and 1-0 this calendar year. Bologna's 0-3-2 record and three consecutive 0-1 losses in their last five games suggest they're struggling to find the net. While Bologna did win their last two home meetings against Roma in 2024, that feels like a different era given the current form disparity. Roma should defend the belt again, though Bologna's home history keeps it competitive.",
+  "written": "2026-11-30",
   "model": "claude-sonnet-4-5",
   "factcheck": {
    "attempts": 2,
-   "dropped": [
-    "29"
-   ]
+   "dropped": []
   }
  }
 }

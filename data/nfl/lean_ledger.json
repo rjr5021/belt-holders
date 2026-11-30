@@ -104,5 +104,19 @@
   "score": "Washington Commanders 24, Arizona Cardinals 13",
   "made": "2026-11-24",
   "line": null
+ },
+ {
+  "key": "WSH|TEN|2026-12-06",
+  "date": "2026-12-06",
+  "holder": "WSH",
+  "challenger": "TEN",
+  "pick": "WSH",
+  "score": "Washington Commanders 28, Tennessee Titans 17",
+  "made": "2026-11-30",
+  "line": {
+   "details": "WSH -5.5",
+   "over_under": 49.5,
+   "provider": "DraftKings"
+  }
  }
 ]

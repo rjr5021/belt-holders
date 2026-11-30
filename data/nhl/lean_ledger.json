@@ -430,5 +430,19 @@
   "score": "Chicago Blackhawks 2, Minnesota Wild 3",
   "made": "2026-11-28",
   "line": null
+ },
+ {
+  "key": "CHI|WPG|2026-11-30",
+  "date": "2026-11-30",
+  "holder": "CHI",
+  "challenger": "WPG",
+  "pick": "WPG",
+  "score": "Chicago Blackhawks 2, Winnipeg Jets 3",
+  "made": "2026-11-30",
+  "line": {
+   "details": "WPG -285",
+   "over_under": 6.5,
+   "provider": "DraftKings"
+  }
  }
 ]

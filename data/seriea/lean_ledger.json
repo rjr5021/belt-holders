@@ -106,5 +106,15 @@
    "over_under": 3.5,
    "provider": "DraftKings"
   }
+ },
+ {
+  "key": "AS Roma|Bologna FC|2026-12-06",
+  "date": "2026-12-06",
+  "holder": "AS Roma",
+  "challenger": "Bologna FC",
+  "pick": "AS Roma",
+  "score": "AS Roma 2, Bologna FC 1",
+  "made": "2026-11-30",
+  "line": null
  }
 ]
