@@ -19,25 +19,6 @@
   "season": 2026
  },
  {
-  "id": "espn-401933716",
-  "date": "2026-12-02",
-  "season_type": "regular",
-  "home": "FC Dallas",
-  "away": "Portland Timbers",
-  "home_id": "185",
-  "away_id": "9723",
-  "home_abbr": "DAL",
-  "away_abbr": "POR",
-  "home_loc": "FC Dallas",
-  "away_loc": "Portland Timbers",
-  "neutral": "",
-  "source": "espn",
-  "season_year": 2026,
-  "stype": 13838,
-  "start_et": "20:00",
-  "season": 2026
- },
- {
   "id": "espn-401933735",
   "date": "2026-12-02",
   "season_type": "regular",
@@ -53,7 +34,7 @@
   "source": "espn",
   "season_year": 2026,
   "stype": 13837,
-  "start_et": "20:00",
+  "start_et": "20:30",
   "season": 2026
  },
  {
