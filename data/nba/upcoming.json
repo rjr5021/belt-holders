@@ -1,18 +1,5 @@
 [
  {
-  "id": "espn-401910067",
-  "date": "2026-11-30",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "SAC",
-  "away": "NO",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "22:00",
-  "venue": "Golden 1 Center",
-  "spread": -1.5
- },
- {
   "id": "espn-401910068",
   "date": "2026-12-01",
   "season": 2026,
@@ -36,7 +23,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Xfinity Mobile Arena",
-  "spread": 5.5
+  "spread": 3.5
  },
  {
   "id": "espn-401910070",
@@ -62,7 +49,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "United Center",
-  "spread": -7.5
+  "spread": -8.5
  },
  {
   "id": "espn-401910072",
@@ -75,7 +62,7 @@
   "source": "espn",
   "start_et": "20:30",
   "venue": "Toyota Center (Houston)",
-  "spread": null
+  "spread": 5.5
  },
  {
   "id": "espn-401910073",
@@ -114,7 +101,7 @@
   "source": "espn",
   "start_et": "23:00",
   "venue": "Moda Center",
-  "spread": 3.5
+  "spread": 2.5
  },
  {
   "id": "espn-401910076",
