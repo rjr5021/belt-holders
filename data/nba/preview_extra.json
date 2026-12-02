@@ -1,25 +1,28 @@
 {
- "key": "HOU|TOR|2026-12-01",
- "updated": "2026-12-01T02:06Z",
- "start_utc": "2026-12-02T01:30Z",
+ "key": "HOU|PHX|2026-12-06",
+ "updated": "2026-12-02T16:10Z",
+ "start_utc": "2026-12-06T20:30Z",
  "espn": {
-  "event_id": "401910072",
-  "start_utc": "2026-12-02T01:30Z",
+  "event_id": "401937096",
+  "start_utc": "2026-12-06T20:30Z",
   "state": "pre",
-  "tv": [],
+  "tv": [
+   "Arizona's Family 3TV",
+   "Suns Live"
+  ],
   "odds": null,
   "teams": {
    "HOU": {
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
     "abbr": "HOU",
-    "record": "15-5",
+    "record": "17-5",
     "rank": null,
     "home_away": "home"
    },
-   "TOR": {
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-    "abbr": "TOR",
-    "record": "8-11",
+   "PHX": {
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+    "abbr": "PHX",
+    "record": "9-11",
     "rank": null,
     "home_away": "away"
    }
