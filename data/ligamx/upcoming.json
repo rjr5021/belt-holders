@@ -1,26 +1,5 @@
 [
  {
-  "id": "espn-401931984",
-  "date": "2026-12-02",
-  "season_type": "regular",
-  "home": "Toluca",
-  "away": "Cruz Azul",
-  "home_id": "223",
-  "away_id": "218",
-  "home_abbr": "TOL",
-  "away_abbr": "CAZ",
-  "home_loc": "Toluca",
-  "away_loc": "Cruz Azul",
-  "neutral": "",
-  "source": "espn",
-  "season_year": 2026,
-  "stype": 14272,
-  "start_et": "21:00",
-  "season": 2026,
-  "home_name": "Toluca",
-  "away_name": "Cruz Azul"
- },
- {
   "id": "espn-401931999",
   "date": "2026-12-03",
   "season_type": "regular",
