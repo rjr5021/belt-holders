@@ -107,6 +107,21 @@
    "reign_no": 6,
    "since": "2026-11-01"
   },
+  "nhl|Chicago Blackhawks|Nashville Predators|2026-12-03": {
+   "belt_name": "The NHL Belt",
+   "date": "2026-12-03",
+   "defenses": 4,
+   "espn_id": "401892849",
+   "espn_path": "hockey/nhl",
+   "game_no": 8464,
+   "holder": "Chicago Blackhawks",
+   "holder_short": "Blackhawks",
+   "lg": "nhl",
+   "opponent": "Nashville Predators",
+   "opponent_short": "Predators",
+   "reign_no": 242,
+   "since": "2026-11-22"
+  },
   "nhl|Chicago Blackhawks|Winnipeg Jets|2026-11-30": {
    "belt_name": "The NHL Belt",
    "date": "2026-11-30",
