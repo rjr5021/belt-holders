@@ -1,26 +1,5 @@
 [
  {
-  "id": "espn-401931999",
-  "date": "2026-12-03",
-  "season_type": "regular",
-  "home": "Monterrey",
-  "away": "Guadalajara",
-  "home_id": "220",
-  "away_id": "219",
-  "home_abbr": "MTY",
-  "away_abbr": "GDL",
-  "home_loc": "Monterrey",
-  "away_loc": "Guadalajara",
-  "neutral": "",
-  "source": "espn",
-  "season_year": 2026,
-  "stype": 14272,
-  "start_et": "22:00",
-  "season": 2026,
-  "home_name": "Monterrey",
-  "away_name": "Guadalajara"
- },
- {
   "id": "espn-401931985",
   "date": "2026-12-05",
   "season_type": "regular",

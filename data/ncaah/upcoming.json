@@ -1,26 +1,5 @@
 [
  {
-  "id": "espn-401923165",
-  "date": "2026-12-03",
-  "season_type": "regular",
-  "home": "OSU",
-  "away": "MSU",
-  "home_id": "194",
-  "away_id": "127",
-  "home_abbr": "OSU",
-  "away_abbr": "MSU",
-  "home_loc": "Ohio State",
-  "away_loc": "Michigan State",
-  "neutral": "",
-  "source": "espn",
-  "season_year": 2027,
-  "stype": 2,
-  "start_et": "20:00",
-  "season": 2026,
-  "home_name": "Ohio State",
-  "away_name": "Michigan State"
- },
- {
   "id": "espn-401923168",
   "date": "2026-12-04",
   "season_type": "regular",
