@@ -1,44 +1,5 @@
 [
  {
-  "id": "espn-401910086",
-  "date": "2026-12-03",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "MIA",
-  "away": "WSH",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "19:30",
-  "venue": "Kaseya Center",
-  "spread": 10.5
- },
- {
-  "id": "espn-401910087",
-  "date": "2026-12-03",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "CHI",
-  "away": "CLE",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "20:00",
-  "venue": "United Center",
-  "spread": -3.5
- },
- {
-  "id": "espn-401910089",
-  "date": "2026-12-03",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "POR",
-  "away": "UTAH",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "22:00",
-  "venue": "Moda Center",
-  "spread": 10.5
- },
- {
   "id": "espn-401909450",
   "date": "2026-12-04",
   "season": 2026,
@@ -49,7 +10,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "State Farm Arena",
-  "spread": -2.5
+  "spread": -1.5
  },
  {
   "id": "espn-401909451",
