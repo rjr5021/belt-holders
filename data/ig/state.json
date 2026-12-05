@@ -62,6 +62,21 @@
   "2026-11-29 21:39 result eredivisie|AZ Alkmaar|PEC Zwolle|2026-11-29 https://www.instagram.com/p/DgWWueJFHVD/"
  ],
  "pending": {
+  "epl|Manchester City|Brentford|2026-12-05": {
+   "belt_name": "The English Football Belt",
+   "date": "2026-12-05",
+   "defenses": 4,
+   "espn_id": "401879214",
+   "espn_path": "soccer/eng.1",
+   "game_no": 4918,
+   "holder": "Manchester City",
+   "holder_short": "Man City",
+   "lg": "epl",
+   "opponent": "Brentford",
+   "opponent_short": "Brentford",
+   "reign_no": 62,
+   "since": "2026-08-23"
+  },
   "epl|Manchester City|Leeds United|2026-12-02": {
    "belt_name": "The English Football Belt",
    "date": "2026-12-02",
