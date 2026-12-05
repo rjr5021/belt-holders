@@ -77,6 +77,21 @@
    "reign_no": 62,
    "since": "2026-08-23"
   },
+  "ligue1|Paris FC|Le Mans|2026-12-05": {
+   "belt_name": "The Ligue 1 Belt",
+   "date": "2026-12-05",
+   "defenses": 0,
+   "espn_id": "401876381",
+   "espn_path": "soccer/fra.1",
+   "game_no": 2961,
+   "holder": "Paris FC",
+   "holder_short": "Paris",
+   "lg": "ligue1",
+   "opponent": "Le Mans",
+   "opponent_short": "Le Mans",
+   "reign_no": 2,
+   "since": "2026-09-19"
+  },
   "ncaah|Michigan State|Ohio State|2026-12-03": {
    "belt_name": "The College Hockey Belt",
    "date": "2026-12-03",
