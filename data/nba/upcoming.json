@@ -1,18 +1,5 @@
 [
  {
-  "id": "espn-401909450",
-  "date": "2026-12-04",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "ATL",
-  "away": "PHI",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "19:00",
-  "venue": "State Farm Arena",
-  "spread": -1.5
- },
- {
   "id": "espn-401909451",
   "date": "2026-12-04",
   "season": 2026,
@@ -36,7 +23,7 @@
   "source": "espn",
   "start_et": "19:30",
   "venue": "Little Caesars Arena",
-  "spread": -2.5
+  "spread": -4.5
  },
  {
   "id": "espn-401909453",
@@ -49,7 +36,7 @@
   "source": "espn",
   "start_et": "22:00",
   "venue": "Moda Center",
-  "spread": 5.5
+  "spread": 3.5
  },
  {
   "id": "espn-401937096",
@@ -62,7 +49,7 @@
   "source": "espn",
   "start_et": "15:30",
   "venue": "Toyota Center (Houston)",
-  "spread": null
+  "spread": 8.5
  },
  {
   "id": "espn-401937097",
@@ -127,7 +114,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Paycom Center",
-  "spread": null
+  "spread": -2.5
  },
  {
   "id": "espn-401937102",
@@ -195,6 +182,45 @@
   "spread": null
  },
  {
+  "id": "espn-401937079",
+  "date": "2026-12-08",
+  "season": 2026,
+  "season_type": "regular",
+  "home": "TBD",
+  "away": "TBD",
+  "neutral": "",
+  "source": "espn",
+  "start_et": "00:00",
+  "venue": null,
+  "spread": null
+ },
+ {
+  "id": "espn-401937080",
+  "date": "2026-12-08",
+  "season": 2026,
+  "season_type": "regular",
+  "home": "TBD",
+  "away": "TBD",
+  "neutral": "",
+  "source": "espn",
+  "start_et": "00:00",
+  "venue": null,
+  "spread": null
+ },
+ {
+  "id": "espn-401937107",
+  "date": "2026-12-10",
+  "season": 2026,
+  "season_type": "regular",
+  "home": "CHA",
+  "away": "NY",
+  "neutral": "",
+  "source": "espn",
+  "start_et": "19:00",
+  "venue": "Spectrum Center",
+  "spread": null
+ },
+ {
   "id": "espn-401937108",
   "date": "2026-12-10",
   "season": 2026,
@@ -218,19 +244,6 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Capital One Arena",
-  "spread": null
- },
- {
-  "id": "espn-401937107",
-  "date": "2026-12-10",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "CHA",
-  "away": "NY",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "19:00",
-  "venue": "Spectrum Center",
   "spread": null
  },
  {
@@ -335,6 +348,19 @@
   "source": "espn",
   "start_et": "22:30",
   "venue": "Intuit Dome",
+  "spread": null
+ },
+ {
+  "id": "espn-401909456",
+  "date": "2026-12-11",
+  "season": 2026,
+  "season_type": "regular",
+  "home": "TBD",
+  "away": "TBD",
+  "neutral": "1",
+  "source": "espn",
+  "start_et": "20:00",
+  "venue": "Hinkle Fieldhouse",
   "spread": null
  },
  {
