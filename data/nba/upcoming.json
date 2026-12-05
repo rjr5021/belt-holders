@@ -1,18 +1,5 @@
 [
  {
-  "id": "espn-401909451",
-  "date": "2026-12-04",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "DAL",
-  "away": "SA",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "21:30",
-  "venue": "American Airlines Center",
-  "spread": -8.5
- },
- {
   "id": "espn-401909452",
   "date": "2026-12-05",
   "season": 2026,
@@ -23,7 +10,7 @@
   "source": "espn",
   "start_et": "19:30",
   "venue": "Little Caesars Arena",
-  "spread": -4.5
+  "spread": -5.5
  },
  {
   "id": "espn-401909453",
@@ -49,7 +36,7 @@
   "source": "espn",
   "start_et": "15:30",
   "venue": "Toyota Center (Houston)",
-  "spread": 8.5
+  "spread": 9.5
  },
  {
   "id": "espn-401937097",
@@ -62,7 +49,7 @@
   "source": "espn",
   "start_et": "17:00",
   "venue": "Delta Center",
-  "spread": null
+  "spread": 3.5
  },
  {
   "id": "espn-401937098",
@@ -75,7 +62,7 @@
   "source": "espn",
   "start_et": "18:00",
   "venue": "Rocket Arena",
-  "spread": null
+  "spread": 3.5
  },
  {
   "id": "espn-401937099",
@@ -88,7 +75,7 @@
   "source": "espn",
   "start_et": "18:00",
   "venue": "Madison Square Garden",
-  "spread": null
+  "spread": 12.5
  },
  {
   "id": "espn-401937100",
@@ -101,7 +88,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Target Center",
-  "spread": null
+  "spread": 7.5
  },
  {
   "id": "espn-401937101",
@@ -127,7 +114,7 @@
   "source": "espn",
   "start_et": "21:00",
   "venue": "Ball Arena",
-  "spread": null
+  "spread": 14.5
  },
  {
   "id": "espn-401937103",
