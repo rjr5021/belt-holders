@@ -77,6 +77,21 @@
    "reign_no": 62,
    "since": "2026-08-23"
   },
+  "eredivisie|AZ Alkmaar|PSV Eindhoven|2026-12-05": {
+   "belt_name": "The Eredivisie Belt",
+   "date": "2026-12-05",
+   "defenses": 11,
+   "espn_id": "401875527",
+   "espn_path": "soccer/ned.1",
+   "game_no": 2263,
+   "holder": "AZ Alkmaar",
+   "holder_short": "AZ",
+   "lg": "eredivisie",
+   "opponent": "PSV Eindhoven",
+   "opponent_short": "PSV",
+   "reign_no": 19,
+   "since": "2026-04-12"
+  },
   "ligue1|Paris FC|Le Mans|2026-12-05": {
    "belt_name": "The Ligue 1 Belt",
    "date": "2026-12-05",
