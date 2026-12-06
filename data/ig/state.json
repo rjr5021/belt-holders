@@ -152,6 +152,21 @@
    "reign_no": 6,
    "since": "2026-11-01"
   },
+  "nfl|Washington Commanders|Tennessee Titans|2026-12-06": {
+   "belt_name": "The NFL Belt",
+   "date": "2026-12-06",
+   "defenses": 2,
+   "espn_id": "401873102",
+   "espn_path": "football/nfl",
+   "game_no": 1654,
+   "holder": "Washington Commanders",
+   "holder_short": "Commanders",
+   "lg": "nfl",
+   "opponent": "Tennessee Titans",
+   "opponent_short": "Titans",
+   "reign_no": 28,
+   "since": "2026-11-12"
+  },
   "nhl|Chicago Blackhawks|Nashville Predators|2026-12-03": {
    "belt_name": "The NHL Belt",
    "date": "2026-12-03",
