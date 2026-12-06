@@ -107,6 +107,21 @@
    "reign_no": 2,
    "since": "2026-09-19"
   },
+  "mls|FC Cincinnati|Charlotte FC|2026-12-06": {
+   "belt_name": "The MLS Belt",
+   "date": "2026-12-06",
+   "defenses": 1,
+   "espn_id": "401937455",
+   "espn_path": "soccer/usa.1",
+   "game_no": 1132,
+   "holder": "FC Cincinnati",
+   "holder_short": "Cincinnati",
+   "lg": "mls",
+   "opponent": "Charlotte FC",
+   "opponent_short": "Charlotte",
+   "reign_no": 3,
+   "since": "2026-11-22"
+  },
   "nba|Houston Rockets|Phoenix Suns|2026-12-06": {
    "belt_name": "The NBA Belt",
    "date": "2026-12-06",
