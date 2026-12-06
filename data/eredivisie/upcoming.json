@@ -1,41 +1,5 @@
 [
  {
-  "id": "of-2026-127",
-  "date": "2026-12-05",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "Willem II",
-  "away": "Feyenoord",
-  "start_et": "10:30"
- },
- {
-  "id": "of-2026-128",
-  "date": "2026-12-05",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "Sparta Rotterdam",
-  "away": "NEC Nijmegen",
-  "start_et": "12:45"
- },
- {
-  "id": "of-2026-129",
-  "date": "2026-12-05",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "AZ Alkmaar",
-  "away": "PSV Eindhoven",
-  "start_et": "14:00"
- },
- {
-  "id": "of-2026-130",
-  "date": "2026-12-05",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "Fortuna Sittard",
-  "away": "PEC Zwolle",
-  "start_et": "15:00"
- },
- {
   "id": "of-2026-131",
   "date": "2026-12-06",
   "season": 2026,

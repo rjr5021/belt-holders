@@ -1,24 +1,5 @@
 [
  {
-  "id": "espn-401937601",
-  "date": "2026-12-05",
-  "season_type": "regular",
-  "home": "New England Revolution",
-  "away": "Columbus Crew",
-  "home_id": "189",
-  "away_id": "183",
-  "home_abbr": "NE",
-  "away_abbr": "CLB",
-  "home_loc": "New England Revolution",
-  "away_loc": "Columbus Crew",
-  "neutral": "",
-  "source": "espn",
-  "season_year": 2026,
-  "stype": 13834,
-  "start_et": "19:30",
-  "season": 2026
- },
- {
   "id": "espn-401937455",
   "date": "2026-12-06",
   "season_type": "regular",
