@@ -107,6 +107,21 @@
    "reign_no": 2,
    "since": "2026-09-19"
   },
+  "nba|Houston Rockets|Phoenix Suns|2026-12-06": {
+   "belt_name": "The NBA Belt",
+   "date": "2026-12-06",
+   "defenses": 2,
+   "espn_id": "401937096",
+   "espn_path": "basketball/nba",
+   "game_no": 7554,
+   "holder": "Houston Rockets",
+   "holder_short": "Rockets",
+   "lg": "nba",
+   "opponent": "Phoenix Suns",
+   "opponent_short": "Suns",
+   "reign_no": 108,
+   "since": "2026-11-28"
+  },
   "ncaah|Michigan State|Ohio State|2026-12-03": {
    "belt_name": "The College Hockey Belt",
    "date": "2026-12-03",
