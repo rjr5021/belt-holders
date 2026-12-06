@@ -1,25 +1,8 @@
 {
- "key": "Bayern Munchen|SC Paderborn 07|2026-12-05",
- "updated": "2026-11-29T07:33Z",
+ "key": "Bayern Munchen|1899 Hoffenheim|2026-12-12",
+ "updated": "2026-12-06T03:16Z",
  "start_utc": null,
  "espn": null,
  "weather": null,
- "ai": {
-  "overview": "Bayern Munich put their lineal championship belt on the line when they host SC Paderborn 07 on December 5, 2026. The Bavarians have defended the belt 14 times in their current reign and face a Paderborn side that has never held it. With Bayern unbeaten in all four historical meetings between these clubs, the visitors face a steep climb to claim their first-ever belt.",
-  "key_matchups": [
-   "Bayern's explosive attack coming off a 7\u20130 demolition of Union Berlin against a Paderborn defense that conceded three at Dortmund",
-   "SC Paderborn 07 seeking their first-ever win against Bayern Munich after four straight defeats in the all-time series",
-   "Bayern Munich's 14-defense reign on the line as they look to extend their dominance with a 3-0-1 season record"
-  ],
-  "betting_angles": "Bayern Munich enter in strong form with back-to-back wins, including their commanding 7\u20130 victory last time out, while Paderborn's 1-2-1 record reflects inconsistency despite their recent 3\u20131 win over Hoffenheim. The historical head-to-head heavily favors Bayern with four wins in four meetings, including a 3-2 result in their most recent 2020 clash. Our Elo model reinforces Bayern as a clear favorite, and the home side's 3-0-1 season mark suggests they remain in strong position to defend the belt once more.",
-  "predicted_winner": "Bayern Munich",
-  "predicted_score": "Bayern Munich 4, SC Paderborn 07 1",
-  "prediction_writeup": "Bayern Munich's recent form is too strong to ignore, with consecutive wins and that 7\u20130 thrashing of Union Berlin showcasing their attacking firepower. While Paderborn bounced back with a 3\u20131 win over Hoffenheim, their three losses in five matches and 0\u20133 defeat at Dortmund reveal vulnerability against top opposition. The all-time head-to-head record of 4-0 in Bayern's favor, combined with the home side's perfect 4-0 record in belt defenses during meetings with Paderborn, points to another comfortable Bayern victory. Paderborn have never held the belt, and that drought looks set to continue as Bayern extend their reign to 15 defenses.",
-  "written": "2026-11-29",
-  "model": "claude-sonnet-4-5",
-  "factcheck": {
-   "attempts": 1,
-   "dropped": []
-  }
- }
+ "ai": null
 }
