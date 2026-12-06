@@ -36,7 +36,7 @@
   "source": "espn",
   "start_et": "18:00",
   "venue": "Rocket Arena",
-  "spread": 2.5
+  "spread": 1.5
  },
  {
   "id": "espn-401937099",
@@ -104,19 +104,6 @@
   "spread": null
  },
  {
-  "id": "espn-401938680",
-  "date": "2026-12-07",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "PHI",
-  "away": "DET",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "19:00",
-  "venue": "Xfinity Mobile Arena",
-  "spread": null
- },
- {
   "id": "espn-401937104",
   "date": "2026-12-07",
   "season": 2026,
@@ -164,22 +151,22 @@
   "away": "BOS",
   "neutral": "",
   "source": "espn",
-  "start_et": "00:00",
+  "start_et": "19:00",
   "venue": "State Farm Arena",
-  "spread": null
+  "spread": -3.5
  },
  {
   "id": "espn-401937080",
   "date": "2026-12-08",
   "season": 2026,
   "season_type": "regular",
-  "home": "TBD",
+  "home": "MEM",
   "away": "SA",
   "neutral": "",
   "source": "espn",
-  "start_et": "00:00",
-  "venue": null,
-  "spread": null
+  "start_et": "21:30",
+  "venue": "FedExForum",
+  "spread": -6.5
  },
  {
   "id": "espn-401937107",
@@ -221,6 +208,19 @@
   "spread": null
  },
  {
+  "id": "espn-401938680",
+  "date": "2026-12-10",
+  "season": 2026,
+  "season_type": "regular",
+  "home": "PHI",
+  "away": "DET",
+  "neutral": "",
+  "source": "espn",
+  "start_et": "19:00",
+  "venue": "Xfinity Mobile Arena",
+  "spread": null
+ },
+ {
   "id": "espn-401937110",
   "date": "2026-12-10",
   "season": 2026,
@@ -257,6 +257,19 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "Fiserv Forum",
+  "spread": null
+ },
+ {
+  "id": "espn-401938765",
+  "date": "2026-12-10",
+  "season": 2026,
+  "season_type": "regular",
+  "home": "DAL",
+  "away": "POR",
+  "neutral": "",
+  "source": "espn",
+  "start_et": "20:00",
+  "venue": "American Airlines Center",
   "spread": null
  },
  {
@@ -322,19 +335,6 @@
   "source": "espn",
   "start_et": "22:30",
   "venue": "Intuit Dome",
-  "spread": null
- },
- {
-  "id": "espn-401909456",
-  "date": "2026-12-11",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "TBD",
-  "away": "TBD",
-  "neutral": "1",
-  "source": "espn",
-  "start_et": "20:00",
-  "venue": "Hinkle Fieldhouse",
   "spread": null
  },
  {
