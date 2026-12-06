@@ -1,67 +1,42 @@
 {
- "key": "WSH|TEN|2026-12-06",
- "updated": "2026-11-30T00:19Z",
- "start_utc": "2026-12-06T18:00Z",
+ "key": "TEN|DET|2026-12-13",
+ "updated": "2026-12-06T21:54Z",
+ "start_utc": "2026-12-13T18:00Z",
  "espn": {
-  "event_id": "401873102",
-  "start_utc": "2026-12-06T18:00Z",
+  "event_id": "401873117",
+  "start_utc": "2026-12-13T18:00Z",
   "state": "pre",
   "tv": [
-   "CBS"
+   "Fox"
   ],
   "odds": {
-   "details": "WSH -5.5",
-   "over_under": 49.5,
+   "details": "DET -12.5",
+   "over_under": 55.5,
    "provider": "DraftKings"
   },
   "teams": {
-   "TEN": {
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
-    "abbr": "TEN",
-    "record": "1-10",
+   "DET": {
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
+    "abbr": "DET",
+    "record": "9-3",
     "rank": null,
     "home_away": "home"
    },
-   "WSH": {
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
-    "abbr": "WSH",
-    "record": "4-5-1",
+   "TEN": {
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
+    "abbr": "TEN",
+    "record": "2-10",
     "rank": null,
     "home_away": "away"
    }
   },
   "venue": {
-   "name": "Nissan Stadium",
-   "city": "Nashville",
-   "state": "TN",
-   "indoor": false
+   "name": "Ford Field",
+   "city": "Detroit",
+   "state": "MI",
+   "indoor": true
   }
  },
- "weather": {
-  "temp_f": 61,
-  "feels_like_f": 60,
-  "precip_chance": 16,
-  "wind_mph": 2,
-  "condition": "Overcast",
-  "as_of": "2026-11-30",
-  "venue": "Nissan Stadium"
- },
- "ai": {
-  "overview": "The Washington Commanders bring the Belt Holders lineal championship to Nashville, where they'll face the struggling Tennessee Titans on December 6th, 2026. Washington has defended the belt once in their current reign and enters on a two-game winning streak, while Tennessee limps in having dropped five straight. These franchises have never met with the belt on the line in their 15 all-time meetings.",
-  "key_matchups": [
-   "Washington's momentum versus Tennessee's five-game skid: The Commanders have won two straight while the Titans have been blown out in four of their last five losses",
-   "Recent history favors Washington: The Commanders won the last meeting 42-19 in 2024 and lead the all-time series 7-8",
-   "Can Tennessee defend home turf with a 1-10 record against a road team that just won 24-21 at the Giants?"
-  ],
-  "betting_angles": "Washington's recent form looks significantly stronger, having won two straight including a narrow 22-20 victory over Cincinnati, while Tennessee has been hemorrhaging points with losses of 37-20, 51-30, and 40-23 in their last five. The Commanders dominated the most recent meeting 42-19 in 2024, suggesting they match up well against the Titans. The Elo model favoring Washington aligns with both the season records (4-5-1 versus 1-10) and current momentum.",
-  "predicted_winner": "Washington Commanders",
-  "predicted_score": "Washington Commanders 28, Tennessee Titans 17",
-  "prediction_writeup": "Washington should retain the belt given their current form and Tennessee's complete collapse. The Commanders have found a rhythm with back-to-back wins and their 4-5-1 record suggests a competitive team fighting for playoff contention. Tennessee's 1-10 mark and five-game losing streak tell the story of a team that's been outscored badly, allowing 37, 51, 40, 43, and 27 points in those defeats. The 42-19 shellacking Washington delivered in their last meeting in 2024 provides a recent blueprint, and while this shouldn't be quite that lopsided, the Commanders have too many advantages to expect an upset.",
-  "written": "2026-11-30",
-  "model": "claude-sonnet-4-5",
-  "factcheck": {
-   "attempts": 1,
-   "dropped": []
-  }
- }
+ "weather": null,
+ "ai": null
 }

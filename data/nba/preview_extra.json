@@ -1,36 +1,35 @@
 {
- "key": "HOU|PHX|2026-12-06",
- "updated": "2026-12-02T16:10Z",
- "start_utc": "2026-12-06T20:30Z",
+ "key": "HOU|LAC|2026-12-10",
+ "updated": "2026-12-06T21:54Z",
+ "start_utc": "2026-12-11T03:30Z",
  "espn": {
-  "event_id": "401937096",
-  "start_utc": "2026-12-06T20:30Z",
+  "event_id": "401937117",
+  "start_utc": "2026-12-11T03:30Z",
   "state": "pre",
   "tv": [
-   "Arizona's Family 3TV",
-   "Suns Live"
+   "ClipperVision"
   ],
   "odds": null,
   "teams": {
+   "LAC": {
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+    "abbr": "LAC",
+    "record": "5-16",
+    "rank": null,
+    "home_away": "home"
+   },
    "HOU": {
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
     "abbr": "HOU",
     "record": "17-5",
     "rank": null,
-    "home_away": "home"
-   },
-   "PHX": {
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
-    "abbr": "PHX",
-    "record": "9-11",
-    "rank": null,
     "home_away": "away"
    }
   },
   "venue": {
-   "name": "Toyota Center (Houston)",
-   "city": "Houston",
-   "state": "TX",
+   "name": "Intuit Dome",
+   "city": "Inglewood",
+   "state": "CA",
    "indoor": true
   }
  },
