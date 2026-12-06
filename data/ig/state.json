@@ -92,6 +92,21 @@
    "reign_no": 19,
    "since": "2026-04-12"
   },
+  "laliga|Athletic Bilbao|Real Madrid|2026-12-06": {
+   "belt_name": "The La Liga Belt",
+   "date": "2026-12-06",
+   "defenses": 2,
+   "espn_id": "401882785",
+   "espn_path": "soccer/esp.1",
+   "game_no": 3116,
+   "holder": "Athletic Bilbao",
+   "holder_short": "Athletic",
+   "lg": "laliga",
+   "opponent": "Real Madrid",
+   "opponent_short": "Real Madrid",
+   "reign_no": 76,
+   "since": "2026-09-05"
+  },
   "ligue1|Paris FC|Le Mans|2026-12-05": {
    "belt_name": "The Ligue 1 Belt",
    "date": "2026-12-05",
