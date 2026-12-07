@@ -1,6 +1,6 @@
 {
  "key": "HOU|LAC|2026-12-10",
- "updated": "2026-12-06T21:54Z",
+ "updated": "2026-12-07T20:06Z",
  "start_utc": "2026-12-11T03:30Z",
  "espn": {
   "event_id": "401937117",
@@ -14,14 +14,14 @@
    "LAC": {
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
     "abbr": "LAC",
-    "record": "5-16",
+    "record": "5-17",
     "rank": null,
     "home_away": "home"
    },
    "HOU": {
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
     "abbr": "HOU",
-    "record": "17-5",
+    "record": "18-5",
     "rank": null,
     "home_away": "away"
    }
@@ -34,5 +34,24 @@
   }
  },
  "weather": null,
- "ai": null
+ "ai": {
+  "overview": "The Houston Rockets arrive in Los Angeles as the belt holders, carrying an 18-5 record against a Clippers team sitting at 5-17. If the Clippers win at home, the belt moves to them for the 66th time in their history, since they have held it 65 times before. Houston is trying to extend a reign in which it has defended the belt 3 times.",
+  "key_matchups": [
+   "Houston's five-game winning streak, most recently W 121\u2013110 vs Phoenix Suns, against a Clippers team that has lost its last 2 games.",
+   "Close-game luck for the Clippers: they lost 104\u2013105 at Minnesota and 104\u2013105 vs New Orleans, so they have been in games late.",
+   "The recent head to head: Houston won 116-104 on 2026-11-23, but the Clippers took the 2026-02-11 meeting 105-102."
+  ],
+  "betting_angles": "The all-time series favors Houston 138 to 99 over 237 games, and the most recent meeting went Houston's way. Our Elo model makes Houston a clear favorite, which fits the form and record.",
+  "predicted_winner": "Houston Rockets",
+  "predicted_score": "Houston Rockets 115, Los Angeles Clippers 106",
+  "prediction_writeup": "The Rockets already beat Los Angeles 116-104 on 2026-11-23, which suggests they can handle this matchup again. The Clippers have kept several games tight, including 104\u2013105 at Minnesota, so a close stretch is possible. Still, Houston's consistency and the Elo edge point to the belt staying in Houston. This is a for-fun editorial call, not betting advice.",
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5",
+  "factcheck": {
+   "attempts": 2,
+   "dropped": [
+    "17"
+   ]
+  }
+ }
 }

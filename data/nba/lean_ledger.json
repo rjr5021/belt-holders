@@ -346,5 +346,15 @@
   "score": "Houston Rockets 114, Los Angeles Lakers 108",
   "made": "2026-11-29",
   "line": null
+ },
+ {
+  "key": "HOU|LAC|2026-12-10",
+  "date": "2026-12-10",
+  "holder": "HOU",
+  "challenger": "LAC",
+  "pick": "HOU",
+  "score": "Houston Rockets 115, Los Angeles Clippers 106",
+  "made": "2026-12-07",
+  "line": null
  }
 ]

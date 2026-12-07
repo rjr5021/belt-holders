@@ -444,5 +444,19 @@
    "over_under": 6.5,
    "provider": "DraftKings"
   }
+ },
+ {
+  "key": "CHI|PIT|2026-12-08",
+  "date": "2026-12-08",
+  "holder": "CHI",
+  "challenger": "PIT",
+  "pick": "CHI",
+  "score": "Chicago Blackhawks 4, Pittsburgh Penguins 3",
+  "made": "2026-12-07",
+  "line": {
+   "details": "PIT -218",
+   "over_under": 6.5,
+   "provider": "DraftKings"
+  }
  }
 ]

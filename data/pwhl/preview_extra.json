@@ -1,8 +1,25 @@
 {
  "key": "VAN|VGS|2026-12-12",
- "updated": "2026-12-06T03:16Z",
+ "updated": "2026-12-07T20:07Z",
  "start_utc": "2026-12-13T02:00Z",
  "espn": null,
  "weather": null,
- "ai": null
+ "ai": {
+  "overview": "The Vancouver Goldeneyes put the belt on the line at home against PWHL Las Vegas on 2026-12-12. Vancouver have defended the belt 2 times in this reign, while Las Vegas have never held it and are chasing their first. The two teams have never met with the belt at stake.",
+  "key_matchups": [
+   "Vancouver's winning streak: W 3\u20132 vs Seattle Torrent was their latest of 5 straight wins",
+   "Tight finishes: Vancouver's recent wins include 4\u20133 vs Minnesota Frost and 4\u20133 vs Montr\u00e9al Victoire",
+   "Las Vegas's last result, W 5\u20134 vs PWHL Detroit, shows they can trade goals with anyone"
+  ],
+  "betting_angles": "Vancouver arrive having won their last 5 games, while Las Vegas have won their last 1 game and sit at 1-0, the same record as Vancouver this season. There is no head-to-head history with the belt on the line to lean on. Our Elo model makes this a toss-up, so the form line is the main thing separating the sides.",
+  "predicted_winner": "Vancouver Goldeneyes",
+  "predicted_score": "Vancouver Goldeneyes 4, PWHL Las Vegas 3",
+  "prediction_writeup": "Elo calls this a toss-up, so the pick comes down to form and venue. Vancouver have won their last 5 games, including W 3\u20132 vs Seattle Torrent most recently, and they host this one. Las Vegas bring a W 5\u20134 vs PWHL Detroit, which shows scoring punch, but that is a one-game sample. Expect another tight, high-event game, with Vancouver edging it to keep the belt. This is a for-fun editorial call, not betting advice.",
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5",
+  "factcheck": {
+   "attempts": 1,
+   "dropped": []
+  }
+ }
 }

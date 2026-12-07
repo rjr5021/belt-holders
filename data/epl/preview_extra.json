@@ -1,6 +1,6 @@
 {
  "key": "Manchester City|Chelsea|2026-12-12",
- "updated": "2026-12-06T03:16Z",
+ "updated": "2026-12-07T20:07Z",
  "start_utc": "2026-12-12T17:30Z",
  "espn": {
   "event_id": "401878742",
@@ -36,5 +36,22 @@
   }
  },
  "weather": null,
- "ai": null
+ "ai": {
+  "overview": "Manchester City hold the belt and host Chelsea on 2026-12-12 at home. City have defended the belt 4 times in this reign, while Chelsea have held it 60 times before and are looking to take it back. A Chelsea win would end City's run as holder and send the belt to the visitors.",
+  "key_matchups": [
+   "City's unbeaten form (5-0 this season, won their last 5 games) against a Chelsea side coming off a 0\u20133 loss at Brentford",
+   "Goals at both ends: City beat Sunderland 5\u20133 in their latest game, and Chelsea's last five include 4\u20133, 3\u20132 and 2\u20132 results",
+   "Recent head to head: City won the last meeting 3\u20130 on 2026-04-12 and Chelsea have not won any of the last five meetings listed"
+  ],
+  "betting_angles": "City arrive with a 5-0 record and five straight wins, while Chelsea sit at 2-2-1 and lost their most recent game. The last five meetings favor City, with three wins and two ties, though Chelsea lead the all-time series 59 wins to 52. Our Elo model makes Manchester City a clear favorite.",
+  "predicted_winner": "Manchester City",
+  "predicted_score": "Manchester City 2, Chelsea 1",
+  "prediction_writeup": "Manchester City are the pick to keep the belt. They have won their last 5 games and are 5-0 this season, including a 5\u20133 win over Sunderland most recently. Chelsea come in off a 0\u20133 loss at Brentford and have been involved in plenty of open games lately, which may give City chances to score. City also won the last meeting 3\u20130 and have not lost in the last five meetings. Chelsea's attack has scored in each of its recent games, so a close 2\u20131 finish feels right. This is a for-fun editorial call.",
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5",
+  "factcheck": {
+   "attempts": 1,
+   "dropped": []
+  }
+ }
 }

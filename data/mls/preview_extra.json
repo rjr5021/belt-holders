@@ -1,6 +1,6 @@
 {
  "key": "CLT|NE|2026-12-12",
- "updated": "2026-12-07T15:25Z",
+ "updated": "2026-12-07T20:07Z",
  "start_utc": "2026-12-12T23:30Z",
  "espn": {
   "event_id": "401938766",
@@ -38,5 +38,22 @@
   }
  },
  "weather": null,
- "ai": null
+ "ai": {
+  "overview": "Charlotte FC bring the belt to New England on 2026-12-12 in a playoff-season game with the title on the line. Charlotte have defended the belt 0 times in this reign, so this is their first defense. New England Revolution have held the belt 28 times before and want it back.",
+  "key_matchups": [
+   "Charlotte's 3-game winning streak against New England's 2-game winning streak, with both teams winning their most recent playoff games",
+   "Playoff form: Charlotte beat Chicago Fire twice and FC Cincinnati, while New England beat Philadelphia Union and Columbus Crew after a 0-1 loss",
+   "A tight head-to-head series: New England lead 6 to 4 over 10 games, and the last two meetings were 1-0 results, split one each"
+  ],
+  "betting_angles": "Our Elo model sees this as a toss-up, which fits two teams on winning runs. New England have the better season record at 21-13-4 to Charlotte's 18-10-9, and they lead the all-time head to head 6 to 4. Charlotte hold a recent edge, having won 2026-05-23 by 1-0 and 2025-08-30 by 2-1, though New England won 2026-05-02 by 1-0.",
+  "predicted_winner": "Charlotte FC",
+  "predicted_score": "Charlotte FC 2, New England Revolution 1",
+  "prediction_writeup": "This is a close call, and the Elo model agrees it is a toss-up. Charlotte have won their last 3 games, including a 3-1 win vs FC Cincinnati, and they scored 2 or more goals in each of those. They also won the most recent meeting 1-0 on 2026-05-23. New England's better season record of 21-13-4 and their 6-4 series lead keep this tight, so we lean Charlotte to hold the belt in a narrow 2-1 game. It is a for-fun editorial call, not betting advice.",
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5",
+  "factcheck": {
+   "attempts": 1,
+   "dropped": []
+  }
+ }
 }

@@ -148,5 +148,19 @@
    "over_under": 3.5,
    "provider": "DraftKings"
   }
+ },
+ {
+  "key": "CLT|NE|2026-12-12",
+  "date": "2026-12-12",
+  "holder": "CLT",
+  "challenger": "NE",
+  "pick": "CLT",
+  "score": "Charlotte FC 2, New England Revolution 1",
+  "made": "2026-12-07",
+  "line": {
+   "details": "NE +105",
+   "over_under": 2.5,
+   "provider": "DraftKings"
+  }
  }
 ]

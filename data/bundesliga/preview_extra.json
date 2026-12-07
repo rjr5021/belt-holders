@@ -1,8 +1,25 @@
 {
  "key": "Bayern Munchen|1899 Hoffenheim|2026-12-12",
- "updated": "2026-12-06T03:16Z",
+ "updated": "2026-12-07T20:08Z",
  "start_utc": null,
  "espn": null,
  "weather": null,
- "ai": null
+ "ai": {
+  "overview": "Bayern Munich put the belt on the line at TSG Hoffenheim on 2026-12-12. Bayern have defended it 14 times in this reign, while Hoffenheim have held the belt 4 times before and are looking to add a fifth stint. The two have met 12 times with the belt at stake.",
+  "key_matchups": [
+   "Bayern's attack against a Hoffenheim defense that conceded 3 at SC Paderborn 07, 3 against Borussia Dortmund, 3 at 1. FC K\u00f6ln and 4 at Borussia M\u00f6nchengladbach",
+   "Hoffenheim's 2\u20131 win over VfB Stuttgart as proof they can score, against a Bayern side that beat Stuttgart 5\u20131 and Union Berlin 7\u20130",
+   "Bayern's 0\u20130 draw at FC Schalke 04 as a reminder that their offense can be stifled on the road"
+  ],
+  "betting_angles": "Bayern come in having won their last 2 games, including a 7\u20130 result against 1. FC Union Berlin, and sit at 3-0-1 this season, while Hoffenheim are 1-3 and have lost their last 1 game. The head-to-head record is lopsided at Bayern 24, Hoffenheim 5, with 7 ties in 36 games, and Bayern won the last 4 meetings, including 5-1 on 2026-02-08. Hoffenheim's last win over Bayern came on 2024-05-18 (4-2), and our Elo model makes Bayern a clear favorite.",
+  "predicted_winner": "Bayern Munich",
+  "predicted_score": "Bayern Munich 3, TSG Hoffenheim 1",
+  "prediction_writeup": "Bayern bring the stronger form, with wins of 7\u20130 vs 1. FC Union Berlin and 2\u20131 at SV Elversberg in their last 2 games. Hoffenheim are 1-3 this season and have conceded 3 or more in four of their last 5 matches. The history also favors the visitors, who lead the all-time series 24 to 5 and won the last four meetings, including 5-1 on 2026-02-08. Hoffenheim have the ability to score, as their 2\u20131 win over VfB Stuttgart showed, so a goal for the hosts is plausible. Still, I expect Bayern to keep the belt with a comfortable road win.",
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5",
+  "factcheck": {
+   "attempts": 1,
+   "dropped": []
+  }
+ }
 }

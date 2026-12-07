@@ -106,5 +106,19 @@
    "over_under": 2.5,
    "provider": "DraftKings"
   }
+ },
+ {
+  "key": "Manchester City|Chelsea|2026-12-12",
+  "date": "2026-12-12",
+  "holder": "Manchester City",
+  "challenger": "Chelsea",
+  "pick": "Manchester City",
+  "score": "Manchester City 2, Chelsea 1",
+  "made": "2026-12-07",
+  "line": {
+   "details": "MNC -195",
+   "over_under": 3.5,
+   "provider": "DraftKings"
+  }
  }
 ]

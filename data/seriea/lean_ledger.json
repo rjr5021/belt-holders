@@ -116,5 +116,19 @@
   "score": "AS Roma 2, Bologna FC 1",
   "made": "2026-11-30",
   "line": null
+ },
+ {
+  "key": "AS Roma|Lazio Roma|2026-12-13",
+  "date": "2026-12-13",
+  "holder": "AS Roma",
+  "challenger": "Lazio Roma",
+  "pick": "AS Roma",
+  "score": "AS Roma 2, Lazio 1",
+  "made": "2026-12-07",
+  "line": {
+   "details": "ROMA +105",
+   "over_under": 2.5,
+   "provider": "DraftKings"
+  }
  }
 ]

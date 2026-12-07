@@ -1,6 +1,6 @@
 {
  "key": "AS Roma|Lazio Roma|2026-12-13",
- "updated": "2026-12-07T03:32Z",
+ "updated": "2026-12-07T20:07Z",
  "start_utc": "2026-12-13T11:30Z",
  "espn": {
   "event_id": "401875007",
@@ -38,5 +38,22 @@
   }
  },
  "weather": null,
- "ai": null
+ "ai": {
+  "overview": "AS Roma carry the belt into the Rome derby at Lazio on 2026-12-13. Lazio can take it with a win, ending a reign in which Roma have defended 8 times. Both sides sit at 4-0-1 this season, so the belt is up for grabs in a derby between evenly matched teams.",
+  "key_matchups": [
+   "Roma's attack against Lazio's defense: Roma won 4\u20130 at US Lecce and 4\u20130 vs ACF Fiorentina, while Lazio won 1\u20130 vs Genoa CFC and 1\u20130 at Bologna FC.",
+   "Momentum: Roma come in off a 2\u20132 tie vs Inter Milan, while Lazio won 2\u20130 at AC Venezia in their last game after a 2\u20132 tie vs AC Milan.",
+   "Belt history: the teams have met 20 times with the belt on the line, and Lazio have held it 42 times before."
+  ],
+  "betting_angles": "Form is close: both teams are 4-0-1 this season, and each has a 2\u20132 tie in its recent games. Roma own the head-to-head edge at 61 wins to 43 with 62 ties in 166 games, and they won the last meeting 2\u20130 on 2026-05-17. Our Elo model sees the game as a toss-up, so the numbers do not separate the teams much.",
+  "predicted_winner": "AS Roma",
+  "predicted_score": "AS Roma 2, Lazio 1",
+  "prediction_writeup": "This is a close call, and the Elo model calls it a toss-up. Roma get the nod because of their head-to-head record, which includes a 2\u20130 win in the last meeting on 2026-05-17 and wins in each of the last five meetings listed. Their wins of 4\u20130 over US Lecce and ACF Fiorentina show a scoring ability that Lazio's run of narrow results has not matched. Lazio's 2\u20130 win at AC Venezia keeps them dangerous at home, so I expect a tight derby that Roma edge to keep the belt. This is an editorial call for fun, not betting advice.",
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5",
+  "factcheck": {
+   "attempts": 1,
+   "dropped": []
+  }
+ }
 }
