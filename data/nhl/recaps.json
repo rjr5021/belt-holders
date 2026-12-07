@@ -398,5 +398,437 @@
   ],
   "written": "2026-12-07",
   "model": "claude-sonnet-5-5"
+ },
+ "PIT|CHI|2026-10-13": {
+  "date": "2026-10-13",
+  "holder": "PIT",
+  "opponent": "CHI",
+  "outcome": "changed",
+  "headline": "Blackhawks Beat Penguins 5-3 and Take the Belt at United Center",
+  "recap": [
+   "Chicago took the belt at the United Center, beating Pittsburgh 5-3. The Blackhawks opened with a 2-1 first period, added one in the second to make it 3-2, and scored twice more in the third. Pittsburgh scored once in each period, but it was not enough to catch Chicago.",
+   "Teuvo Teravainen led the way with two goals and three points. Anton Frondell added two assists. For Pittsburgh, Sidney Crosby scored twice and Erik Karlsson had two assists, but the Penguins could not hold on to the belt.",
+   "The belt now goes to Chicago, which holds it after beating the previous holder, Pittsburgh. The Blackhawks will defend it next time out."
+  ],
+  "leaders": [
+   {
+    "team": "CHI",
+    "category": "Goals",
+    "player": "Teuvo Teravainen",
+    "line": "2"
+   },
+   {
+    "team": "CHI",
+    "category": "Assists",
+    "player": "Anton Frondell",
+    "line": "2"
+   },
+   {
+    "team": "CHI",
+    "category": "Points",
+    "player": "Teuvo Teravainen",
+    "line": "3"
+   },
+   {
+    "team": "PIT",
+    "category": "Goals",
+    "player": "Sidney Crosby",
+    "line": "2"
+   },
+   {
+    "team": "PIT",
+    "category": "Assists",
+    "player": "Erik Karlsson",
+    "line": "2"
+   },
+   {
+    "team": "PIT",
+    "category": "Points",
+    "player": "Sidney Crosby",
+    "line": "2"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Chicago Blackhawks",
+    "home_away": "home",
+    "periods": [
+     "2",
+     "1",
+     "2"
+    ],
+    "score": "5"
+   },
+   {
+    "team": "Pittsburgh Penguins",
+    "home_away": "away",
+    "periods": [
+     "1",
+     "1",
+     "1"
+    ],
+    "score": "3"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "CHI|WPG|2026-10-15": {
+  "date": "2026-10-15",
+  "holder": "CHI",
+  "opponent": "WPG",
+  "outcome": "retained",
+  "headline": "Blackhawks Edge Jets in OT, Keep the Belt at United Center",
+  "recap": [
+   "The Chicago Blackhawks held onto the belt at the United Center, beating the Winnipeg Jets 4-3 in overtime. Chicago came out fast with three goals in the first period, but Winnipeg answered with a goal in each of the second and third periods to pull level at 3-3 and force extra time.",
+   "In overtime, Chicago got the one goal it needed to finish the job. Connor Bedard scored once and finished with 2 points, and Patrick Kane added 2 assists. For Winnipeg, Neal Pionk was the standout with a goal and 2 assists for 3 points, but it was not enough to take the belt.",
+   "The belt stays in Chicago. The Jets came close to taking it after erasing the early deficit, but the Blackhawks survived the comeback and remain the holders."
+  ],
+  "leaders": [
+   {
+    "team": "CHI",
+    "category": "Goals",
+    "player": "Connor Bedard",
+    "line": "1"
+   },
+   {
+    "team": "CHI",
+    "category": "Assists",
+    "player": "Patrick Kane",
+    "line": "2"
+   },
+   {
+    "team": "CHI",
+    "category": "Points",
+    "player": "Connor Bedard",
+    "line": "2"
+   },
+   {
+    "team": "WPG",
+    "category": "Goals",
+    "player": "Neal Pionk",
+    "line": "1"
+   },
+   {
+    "team": "WPG",
+    "category": "Assists",
+    "player": "Neal Pionk",
+    "line": "2"
+   },
+   {
+    "team": "WPG",
+    "category": "Points",
+    "player": "Neal Pionk",
+    "line": "3"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Chicago Blackhawks",
+    "home_away": "home",
+    "periods": [
+     "3",
+     "0",
+     "0",
+     "1"
+    ],
+    "score": "4"
+   },
+   {
+    "team": "Winnipeg Jets",
+    "home_away": "away",
+    "periods": [
+     "1",
+     "1",
+     "1",
+     "0"
+    ],
+    "score": "3"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "CHI|DAL|2026-10-17": {
+  "date": "2026-10-17",
+  "holder": "CHI",
+  "opponent": "DAL",
+  "outcome": "changed",
+  "headline": "Stars Shut Out Blackhawks 4-0 in Chicago, Take the Belt",
+  "recap": [
+   "The Dallas Stars went into the United Center and took the belt from the Chicago Blackhawks with a 4-0 shutout. Chicago was held scoreless in all three periods.",
+   "The game was scoreless after the first period. Dallas scored twice in the second and twice more in the third to finish with four goals. Arttu Hyry led the way with two goals and two points, and Jason Robertson added an assist.",
+   "The belt now belongs to Dallas, who will carry it into their next game as the holder. Chicago, which began the night with the belt, has lost it."
+  ],
+  "leaders": [
+   {
+    "team": "DAL",
+    "category": "Goals",
+    "player": "Arttu Hyry",
+    "line": "2"
+   },
+   {
+    "team": "DAL",
+    "category": "Assists",
+    "player": "Jason Robertson",
+    "line": "1"
+   },
+   {
+    "team": "DAL",
+    "category": "Points",
+    "player": "Arttu Hyry",
+    "line": "2"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Chicago Blackhawks",
+    "home_away": "home",
+    "periods": [
+     "0",
+     "0",
+     "0"
+    ],
+    "score": "0"
+   },
+   {
+    "team": "Dallas Stars",
+    "home_away": "away",
+    "periods": [
+     "0",
+     "2",
+     "2"
+    ],
+    "score": "4"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "DAL|BOS|2026-10-20": {
+  "date": "2026-10-20",
+  "holder": "DAL",
+  "opponent": "BOS",
+  "outcome": "retained",
+  "headline": "Rantanen Hat Trick Sends Stars Past Bruins in OT, Dallas Keeps Belt",
+  "recap": [
+   "Mikko Rantanen scored all three Dallas goals, and the Stars beat the Boston Bruins 3-2 in overtime at American Airlines Center. The win keeps the belt in Dallas.",
+   "Boston scored first, getting a goal from Matthew Poitras in the opening period while Dallas was held scoreless. The Stars answered in the second to tie it, and the Bruins went back in front in the same period. Dallas leveled it again in the third and forced overtime, where the Stars got the winner. Jason Robertson had two assists for Dallas. Nikita Zadorov had an assist for Boston.",
+   "The Bruins came in as challengers and were close to taking the belt, but the Stars held on in the extra frame. Dallas remains the lineal champion and will defend it in its next game."
+  ],
+  "leaders": [
+   {
+    "team": "DAL",
+    "category": "Goals",
+    "player": "Mikko Rantanen",
+    "line": "3"
+   },
+   {
+    "team": "DAL",
+    "category": "Assists",
+    "player": "Jason Robertson",
+    "line": "2"
+   },
+   {
+    "team": "DAL",
+    "category": "Points",
+    "player": "Mikko Rantanen",
+    "line": "3"
+   },
+   {
+    "team": "BOS",
+    "category": "Goals",
+    "player": "Matthew Poitras",
+    "line": "1"
+   },
+   {
+    "team": "BOS",
+    "category": "Assists",
+    "player": "Nikita Zadorov",
+    "line": "1"
+   },
+   {
+    "team": "BOS",
+    "category": "Points",
+    "player": "Matthew Poitras",
+    "line": "1"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Dallas Stars",
+    "home_away": "home",
+    "periods": [
+     "0",
+     "1",
+     "1",
+     "1"
+    ],
+    "score": "3"
+   },
+   {
+    "team": "Boston Bruins",
+    "home_away": "away",
+    "periods": [
+     "1",
+     "1",
+     "0",
+     "0"
+    ],
+    "score": "2"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "DAL|WPG|2026-10-22": {
+  "date": "2026-10-22",
+  "holder": "DAL",
+  "opponent": "WPG",
+  "outcome": "retained",
+  "headline": "Stars Beat Jets in OT, Keep the Belt at Home",
+  "recap": [
+   "The Dallas Stars held onto the lineal belt with a 3-2 overtime win over the Winnipeg Jets at American Airlines Center. Neither team scored in the first period. Winnipeg then took a 2-0 lead in the second, with Kyle Connor getting one of the goals and Dylan Samberg picking up an assist.",
+   "Dallas answered in the second to cut the deficit to 2-1, then tied it in the third. The game went to overtime, where the Stars scored the winner. Roope Hintz finished with two goals, and Jason Robertson added two assists.",
+   "The Stars were the belt holders coming in, and they stay on top. The Jets came close to taking the title but could not close it out after building their two-goal lead."
+  ],
+  "leaders": [
+   {
+    "team": "DAL",
+    "category": "Goals",
+    "player": "Roope Hintz",
+    "line": "2"
+   },
+   {
+    "team": "DAL",
+    "category": "Assists",
+    "player": "Jason Robertson",
+    "line": "2"
+   },
+   {
+    "team": "DAL",
+    "category": "Points",
+    "player": "Roope Hintz",
+    "line": "2"
+   },
+   {
+    "team": "WPG",
+    "category": "Goals",
+    "player": "Kyle Connor",
+    "line": "1"
+   },
+   {
+    "team": "WPG",
+    "category": "Assists",
+    "player": "Dylan Samberg",
+    "line": "1"
+   },
+   {
+    "team": "WPG",
+    "category": "Points",
+    "player": "Kyle Connor",
+    "line": "1"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Dallas Stars",
+    "home_away": "home",
+    "periods": [
+     "0",
+     "1",
+     "1",
+     "1"
+    ],
+    "score": "3"
+   },
+   {
+    "team": "Winnipeg Jets",
+    "home_away": "away",
+    "periods": [
+     "0",
+     "2",
+     "0",
+     "0"
+    ],
+    "score": "2"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "DAL|NYI|2026-10-25": {
+  "date": "2026-10-25",
+  "holder": "DAL",
+  "opponent": "NYI",
+  "outcome": "retained",
+  "headline": "Stars Beat Islanders 6-3 and Keep the Belt in Dallas",
+  "recap": [
+   "Dallas held onto the belt with a 6-3 win over the New York Islanders at American Airlines Center. The Stars came out strong with a 2-1 first period, then took control late with three goals in the third.",
+   "The Islanders pushed back in the second, outscoring Dallas 2-1 in that period to lead the game's middle stretch on the scoreboard. Dallas still carried the edge into the third, and New York could not score in the final period while the Stars added three.",
+   "Jason Robertson led Dallas with two goals, and Roope Hintz chipped in two assists. For the Islanders, Bo Horvat had two assists and Matthew Schaefer scored a goal. It was not enough to take the belt, which stays with the Stars after another defense of the title."
+  ],
+  "leaders": [
+   {
+    "team": "DAL",
+    "category": "Goals",
+    "player": "Jason Robertson",
+    "line": "2"
+   },
+   {
+    "team": "DAL",
+    "category": "Assists",
+    "player": "Roope Hintz",
+    "line": "2"
+   },
+   {
+    "team": "DAL",
+    "category": "Points",
+    "player": "Jason Robertson",
+    "line": "2"
+   },
+   {
+    "team": "NYI",
+    "category": "Goals",
+    "player": "Matthew Schaefer",
+    "line": "1"
+   },
+   {
+    "team": "NYI",
+    "category": "Assists",
+    "player": "Bo Horvat",
+    "line": "2"
+   },
+   {
+    "team": "NYI",
+    "category": "Points",
+    "player": "Bo Horvat",
+    "line": "2"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Dallas Stars",
+    "home_away": "home",
+    "periods": [
+     "2",
+     "1",
+     "3"
+    ],
+    "score": "6"
+   },
+   {
+    "team": "New York Islanders",
+    "home_away": "away",
+    "periods": [
+     "1",
+     "2",
+     "0"
+    ],
+    "score": "3"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
  }
 }

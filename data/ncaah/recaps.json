@@ -94,5 +94,101 @@
   "linescore": [],
   "written": "2026-12-07",
   "model": "claude-sonnet-5-5"
+ },
+ "OSU|MICH|2026-11-01": {
+  "date": "2026-11-01",
+  "holder": "OSU",
+  "opponent": "MICH",
+  "outcome": "changed",
+  "headline": "Michigan Edges Ohio State in OT, Takes the Belt",
+  "recap": [
+   "Michigan went to Columbus and left with the belt, beating Ohio State 5-4 in overtime. The game was tight enough that regulation could not settle it, and the extra period decided who held the title.",
+   "Ohio State came in as the belt holder and put up four goals, but Michigan matched them and then found the winner in OT. With that, Michigan beat the holder and took the lineal championship.",
+   "The belt now moves from Ohio State to Michigan. Ohio State will have to beat Michigan to win it back."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "MICH|PSU|2026-11-13": {
+  "date": "2026-11-13",
+  "holder": "MICH",
+  "opponent": "PSU",
+  "outcome": "retained",
+  "headline": "Michigan Beats Penn State 6-3, Keeps the Belt",
+  "recap": [
+   "Michigan held onto the lineal belt with a 6-3 win over Penn State on home ice. The Wolverines came in as the holder and left the same way, turning back the challenger by three goals.",
+   "Penn State arrived with a chance to take the belt and add a new link to the chain. It scored three times but could not keep pace with a Michigan team that reached six.",
+   "For the belt, nothing changes hands. Michigan stays the lineal champion of NCAA Hockey, and the next challenger will have to beat the Wolverines to take it."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "MICH|PSU|2026-11-14": {
+  "date": "2026-11-14",
+  "holder": "MICH",
+  "opponent": "PSU",
+  "outcome": "retained",
+  "headline": "Michigan Routs Penn State 8-3, Keeps the Belt",
+  "recap": [
+   "Michigan held the belt coming in and left with it still in hand, beating Penn State 8-3 at home. The Wolverines scored eight times, which made this a title defense without much suspense.",
+   "Penn State came in as the challenger and got three goals, but that was never close to enough to take the belt. The five-goal gap shows how firmly Michigan controlled the result.",
+   "For the lineal championship, nothing changes hands. Michigan stays the holder and now waits for the next team to try to take the belt from them."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "MICH|MSU|2026-11-20": {
+  "date": "2026-11-20",
+  "holder": "MICH",
+  "opponent": "MSU",
+  "outcome": "retained",
+  "headline": "Michigan Routs Michigan State 5-1 and Keeps the Belt",
+  "recap": [
+   "Michigan defended the belt with a 5-1 win over Michigan State. The Wolverines took the game at home and sent the Spartans away without the title.",
+   "Michigan State came in as the challenger and needed a win to take the belt. It scored once, and Michigan scored five times, so the margin was never close at the end.",
+   "The belt stays with Michigan, which now waits to see who will challenge for it next. Michigan State will have to win a later game to get a shot at taking it back."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "MICH|MSU|2026-11-21": {
+  "date": "2026-11-21",
+  "holder": "MICH",
+  "opponent": "MSU",
+  "outcome": "changed",
+  "headline": "Michigan State Shuts Out Michigan 2-0, Takes the Belt",
+  "recap": [
+   "Michigan State took the belt with a 2-0 win over Michigan, holding the visitors scoreless. Michigan arrived as the belt holder, but it never got on the board.",
+   "The Spartans got the goals they needed at home and kept Michigan off the scoreboard the whole way. A shutout is a decisive way to claim the title, because the holder never found a way to answer.",
+   "The belt now moves from Ann Arbor to East Lansing. Michigan State is the new lineal holder, and the next team to beat the Spartans will take it from them."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "MSU|OSU|2026-12-03": {
+  "date": "2026-12-03",
+  "holder": "MSU",
+  "opponent": "OSU",
+  "outcome": "retained",
+  "headline": "Michigan State Beats Ohio State in OT, Keeps the Belt",
+  "recap": [
+   "Michigan State went into Columbus holding the belt and left still holding it, beating Ohio State 4-3 in overtime. The game needed extra time to settle, and the Spartans were the ones to finish it.",
+   "Ohio State challenged for the belt and pushed the holder all the way to OT. The Buckeyes came up just short of taking it.",
+   "For the belt, nothing changes hands. Michigan State remains the lineal champion in NCAA Hockey, and the next challenger will have to beat the Spartans to take it."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
  }
 }

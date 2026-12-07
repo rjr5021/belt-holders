@@ -94,5 +94,53 @@
   "linescore": [],
   "written": "2026-12-07",
   "model": "claude-sonnet-5-5"
+ },
+ "TIJ|MTY|2026-10-31": {
+  "date": "2026-10-31",
+  "holder": "TIJ",
+  "opponent": "MTY",
+  "outcome": "retained (tie)",
+  "headline": "Tijuana Holds Belt With 3-3 Draw at Monterrey",
+  "recap": [
+   "Tijuana left Monterrey with the belt still in hand after a 3-3 draw. Neither side could separate itself over the full match, and the final score finished level.",
+   "Under the lineal rules, the belt passes only when the holder is beaten. Monterrey needed a win to take it and did not get one, so Tijuana, the holder going in, remains champion.",
+   "No winner was decided on the field, but the belt result is clear: Tijuana keeps it and carries the title into its next defense."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "TIJ|NEC|2026-11-06": {
+  "date": "2026-11-06",
+  "holder": "TIJ",
+  "opponent": "NEC",
+  "outcome": "changed",
+  "headline": "Necaxa Edge Tijuana 1-0 and Take the Belt",
+  "recap": [
+   "Necaxa took the belt with a 1-0 win over Tijuana in Liga MX. Tijuana came in as the holder, but it could not find a goal, and Necaxa's single score was enough.",
+   "The result ends Tijuana's run as belt holder. Because the belt passes to whoever beats the holder, Necaxa now owns the lineal title and takes its place in the chain that stretches back to the league's first game.",
+   "Necaxa now becomes the team every challenger must beat. Tijuana will have to win the belt back from them."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "NEC|QRO|2026-11-22": {
+  "date": "2026-11-22",
+  "holder": "NEC",
+  "opponent": "QRO",
+  "outcome": "retained (tie)",
+  "headline": "Necaxa Draws 2-2 at Quer\u00e9taro, Keeps the Belt",
+  "recap": [
+   "Necaxa went to Quer\u00e9taro holding the Liga MX lineal belt and left still holding it. The two sides finished 2-2, and nobody took the title from the champion.",
+   "The belt only changes hands when a team beats the holder. A draw doesn't count, so Necaxa stays on top. Quer\u00e9taro had its chance to take the belt at home and came away with a share of the points but not the title.",
+   "Necaxa's reign continues into its next game, where another challenger will have a shot at ending it."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
  }
 }

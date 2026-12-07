@@ -788,5 +788,305 @@
   ],
   "written": "2026-12-07",
   "model": "claude-sonnet-5-5"
+ },
+ "WSH|CIN|2026-11-23": {
+  "date": "2026-11-23",
+  "holder": "WSH",
+  "opponent": "CIN",
+  "outcome": "retained",
+  "headline": "Commanders edge Bengals 22-20 on last-second field goal, keep the belt",
+  "recap": [
+   "Washington Commanders held onto the lineal belt at Northwest Stadium, beating Cincinnati 22-20 on a Drew Stevens 26-yard field goal as time expired. Neither team scored in the first quarter. Evan McPherson's 38-yard field goal opened the scoring, and Tee Higgins caught a 31-yard touchdown from Joe Burrow to push Cincinnati ahead. Jacory Croskey-Merritt answered with a 1-yard rushing score with 12 seconds left in the half.",
+   "The second half turned into a kicking duel. Stevens hit from 36 and 40 yards in the third quarter, while Burrow found Colbie Young from 4 yards out to keep Cincinnati in front. In the fourth, Stevens connected from 25 and 41 yards. McPherson answered with a 56-yarder with 46 seconds left, which put the Bengals up by one. Washington had enough time to get Stevens his fourth field goal of the second half, and the last one decided the game.",
+   "Burrow threw for 300 yards and 2 touchdowns on 28 of 40, and Boye Mafe had 3 sacks, but it wasn't enough. Jayden Daniels went 23 of 35 for 289 yards and added 55 rushing yards. Antonio Williams caught 9 passes for 122 yards. Tim Settle had 1.5 sacks and Frankie Luvu made 12 tackles. Washington's belt reign continues, and Cincinnati's challenge fell short by two points."
+  ],
+  "leaders": [
+   {
+    "team": "WSH",
+    "category": "Passing Yards",
+    "player": "Jayden Daniels",
+    "line": "23/35, 289 YDS"
+   },
+   {
+    "team": "WSH",
+    "category": "Rushing Yards",
+    "player": "Jayden Daniels",
+    "line": "6 CAR, 55 YDS"
+   },
+   {
+    "team": "WSH",
+    "category": "Receiving Yards",
+    "player": "Antonio Williams",
+    "line": "9 REC, 122 YDS"
+   },
+   {
+    "team": "WSH",
+    "category": "Sacks",
+    "player": "Tim Settle",
+    "line": "1.5"
+   },
+   {
+    "team": "WSH",
+    "category": "Tackles",
+    "player": "Frankie Luvu",
+    "line": "12"
+   },
+   {
+    "team": "CIN",
+    "category": "Passing Yards",
+    "player": "Joe Burrow",
+    "line": "28/40, 300 YDS, 2 TD"
+   },
+   {
+    "team": "CIN",
+    "category": "Rushing Yards",
+    "player": "Samaje Perine",
+    "line": "6 CAR, 26 YDS"
+   },
+   {
+    "team": "CIN",
+    "category": "Receiving Yards",
+    "player": "Mike Gesicki",
+    "line": "5 REC, 77 YDS"
+   },
+   {
+    "team": "CIN",
+    "category": "Sacks",
+    "player": "Boye Mafe",
+    "line": "3"
+   },
+   {
+    "team": "CIN",
+    "category": "Tackles",
+    "player": "Barrett Carter",
+    "line": "10"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Washington Commanders",
+    "home_away": "home",
+    "periods": [
+     "0",
+     "7",
+     "6",
+     "9"
+    ],
+    "score": "22"
+   },
+   {
+    "team": "Cincinnati Bengals",
+    "home_away": "away",
+    "periods": [
+     "0",
+     "10",
+     "7",
+     "3"
+    ],
+    "score": "20"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "WSH|ARI|2026-11-29": {
+  "date": "2026-11-29",
+  "holder": "WSH",
+  "opponent": "ARI",
+  "outcome": "retained",
+  "headline": "Commanders Top Cardinals 27-17, Keep the Belt in Glendale",
+  "recap": [
+   "Washington arrived at State Farm Stadium holding the belt and left still holding it, beating Arizona 27-17. The game was scoreless after the first quarter. Jacory Croskey-Merritt then scored on a 5-yard run, and Arizona answered when Tyler Allgeier caught a 13-yard pass from Josh Johnson. That left it 7-7 at the half.",
+   "Drew Stevens put Washington ahead with a 52-yard field goal late in the third quarter. The fourth quarter then turned the game. Croskey-Merritt scored again from 2 yards out, and seconds later Jordan Magee returned a fumble 24 yards for a touchdown. That gave Washington a 24-7 lead. Chad Ryland kicked a 28-yard field goal for Arizona, and Stevens answered with a 53-yarder. Kedon Slovis then threw a 6-yard touchdown pass to Trey McBride with 1:49 left, but it was too late to matter.",
+   "Jayden Daniels went 21 of 30 for 160 yards with one interception. Stefon Diggs had 7 catches for 66 yards. For Arizona, Allgeier ran for 83 yards on 21 carries, McBride had 6 catches for 67 yards, and Budda Baker led all players with 11 tackles. The belt stays with the Commanders, and Arizona will have to wait for another chance to take it."
+  ],
+  "leaders": [
+   {
+    "team": "ARI",
+    "category": "Passing Yards",
+    "player": "Kedon Slovis",
+    "line": "8/11, 98 YDS, 1 TD, 1 INT"
+   },
+   {
+    "team": "ARI",
+    "category": "Rushing Yards",
+    "player": "Tyler Allgeier",
+    "line": "21 CAR, 83 YDS"
+   },
+   {
+    "team": "ARI",
+    "category": "Receiving Yards",
+    "player": "Trey McBride",
+    "line": "6 REC, 67 YDS, 1 TD"
+   },
+   {
+    "team": "ARI",
+    "category": "Sacks",
+    "player": "Josh Sweat",
+    "line": "1"
+   },
+   {
+    "team": "ARI",
+    "category": "Tackles",
+    "player": "Budda Baker",
+    "line": "11"
+   },
+   {
+    "team": "WSH",
+    "category": "Passing Yards",
+    "player": "Jayden Daniels",
+    "line": "21/30, 160 YDS, 1 INT"
+   },
+   {
+    "team": "WSH",
+    "category": "Rushing Yards",
+    "player": "Austin Ekeler",
+    "line": "6 CAR, 30 YDS"
+   },
+   {
+    "team": "WSH",
+    "category": "Receiving Yards",
+    "player": "Stefon Diggs",
+    "line": "7 REC, 66 YDS"
+   },
+   {
+    "team": "WSH",
+    "category": "Sacks",
+    "player": "Odafe Oweh",
+    "line": "1"
+   },
+   {
+    "team": "WSH",
+    "category": "Tackles",
+    "player": "Quan Martin",
+    "line": "6"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Arizona Cardinals",
+    "home_away": "home",
+    "periods": [
+     "0",
+     "7",
+     "0",
+     "10"
+    ],
+    "score": "17"
+   },
+   {
+    "team": "Washington Commanders",
+    "home_away": "away",
+    "periods": [
+     "0",
+     "7",
+     "3",
+     "17"
+    ],
+    "score": "27"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "WSH|TEN|2026-12-06": {
+  "date": "2026-12-06",
+  "holder": "WSH",
+  "opponent": "TEN",
+  "outcome": "changed",
+  "headline": "Titans Beat Commanders 27-20 and Take the Belt at Nissan Stadium",
+  "recap": [
+   "Tennessee took the belt from Washington with a 27-20 win at Nissan Stadium. The Titans jumped ahead on the game's first big play, an 83-yard touchdown pass from Cam Ward to Carnell Tate, and added a Joey Slye field goal to lead 10-0 after the first quarter. Slye kicked another field goal in the second, and Drew Stevens answered with a 42-yarder as the half expired, so Tennessee led 13-3 at the break.",
+   "Washington fought back in the second half. Jacory Croskey-Merritt scored on a 3-yard run in the third quarter, and Ward replied with a 3-yard rush of his own with 23 seconds left in the period. Marcus Mariota then ran 20 yards for a touchdown early in the fourth to tie things up at 20-20. Ward found Elic Ayomanor on a 15-yard touchdown pass with 3:34 left to put Tennessee back in front, and Stevens' 49-yard field goal with 2:21 remaining pulled Washington within a score of a tie. That was as close as the Commanders got.",
+   "Ward finished 19 of 25 for 285 yards and two touchdowns. Tate caught six passes for 187 yards and a score, and Tony Pollard ran 37 times for 105 yards. Mariota threw for 240 yards and ran for 59 more for Washington, and Jeremy Reaves led all players with 13 tackles. The belt now belongs to the Titans, who will hold it until someone beats them."
+  ],
+  "leaders": [
+   {
+    "team": "TEN",
+    "category": "Passing Yards",
+    "player": "Cam Ward",
+    "line": "19/25, 285 YDS, 2 TD"
+   },
+   {
+    "team": "TEN",
+    "category": "Rushing Yards",
+    "player": "Tony Pollard",
+    "line": "37 CAR, 105 YDS"
+   },
+   {
+    "team": "TEN",
+    "category": "Receiving Yards",
+    "player": "Carnell Tate",
+    "line": "6 REC, 187 YDS, 1 TD"
+   },
+   {
+    "team": "TEN",
+    "category": "Sacks",
+    "player": "Jacob Martin",
+    "line": "1"
+   },
+   {
+    "team": "TEN",
+    "category": "Tackles",
+    "player": "Anthony Hill Jr.",
+    "line": "12"
+   },
+   {
+    "team": "WSH",
+    "category": "Passing Yards",
+    "player": "Marcus Mariota",
+    "line": "14/24, 240 YDS"
+   },
+   {
+    "team": "WSH",
+    "category": "Rushing Yards",
+    "player": "Marcus Mariota",
+    "line": "5 CAR, 59 YDS, 1 TD"
+   },
+   {
+    "team": "WSH",
+    "category": "Receiving Yards",
+    "player": "Treylon Burks",
+    "line": "2 REC, 76 YDS"
+   },
+   {
+    "team": "WSH",
+    "category": "Sacks",
+    "player": "Dorance Armstrong",
+    "line": "0.5"
+   },
+   {
+    "team": "WSH",
+    "category": "Tackles",
+    "player": "Jeremy Reaves",
+    "line": "13"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Tennessee Titans",
+    "home_away": "home",
+    "periods": [
+     "10",
+     "3",
+     "7",
+     "7"
+    ],
+    "score": "27"
+   },
+   {
+    "team": "Washington Commanders",
+    "home_away": "away",
+    "periods": [
+     "0",
+     "3",
+     "7",
+     "10"
+    ],
+    "score": "20"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
  }
 }
