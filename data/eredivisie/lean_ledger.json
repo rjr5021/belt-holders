@@ -110,5 +110,19 @@
    "over_under": 3.5,
    "provider": "DraftKings"
   }
+ },
+ {
+  "key": "AZ Alkmaar|NEC Nijmegen|2026-12-13",
+  "date": "2026-12-13",
+  "holder": "AZ Alkmaar",
+  "challenger": "NEC Nijmegen",
+  "pick": "AZ Alkmaar",
+  "score": "AZ Alkmaar 2, NEC Nijmegen 1",
+  "made": "2026-12-07",
+  "line": {
+   "details": "AZ -165",
+   "over_under": 3.5,
+   "provider": "DraftKings"
+  }
  }
 ]

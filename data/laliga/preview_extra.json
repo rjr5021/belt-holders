@@ -1,6 +1,6 @@
 {
  "key": "Athletic Bilbao|Deportivo La Coruna|2026-12-13",
- "updated": "2026-12-07T03:32Z",
+ "updated": "2026-12-07T19:59Z",
  "start_utc": "2026-12-13T15:15Z",
  "espn": {
   "event_id": "401882774",
@@ -39,5 +39,24 @@
   }
  },
  "weather": null,
- "ai": null
+ "ai": {
+  "overview": "Deportivo La Coru\u00f1a have held the belt 29 times before and can take it back with a home win. The two sides have met 9 times with the belt on the line.",
+  "key_matchups": [
+   "Athletic's draw streak: they have tied their last 2 games (1\u20131 vs Elche CF, 0\u20130 vs Deportivo Alav\u00e9s) after a 3\u20130 win vs Atl\u00e9tico Madrid.",
+   "Deportivo's form: W 3\u20132 at Villarreal CF and W 3\u20131 vs Valencia CF came before a 0\u20131 loss to Sevilla FC and a 1\u20131 draw vs Real Betis, so which version turns up at home matters.",
+   "Season records: Athletic sit at 2-2-2 and Deportivo at 2-1-4, so the draw is a live outcome for both."
+  ],
+  "betting_angles": "Form is close to level: both sides are coming off draws, Athletic have tied 2 straight and Deportivo have tied their last 1 game. The all-time head to head favors Deportivo at 35 wins to Athletic's 30, with 27 ties in 92 games, and Deportivo won the last meeting 3-2 on 2018-04-14. Our Elo model makes Athletic Bilbao the underdog in this game, which fits the home side's historical edge.",
+  "predicted_winner": "Deportivo La Coru\u00f1a",
+  "predicted_score": "Athletic Bilbao 1, Deportivo La Coru\u00f1a 2",
+  "prediction_writeup": "This looks like a tight game, but we lean toward Deportivo La Coru\u00f1a to take the belt. Our Elo model makes Athletic Bilbao the underdog, and Deportivo lead the all-time head to head 35 to 30 with 27 ties. Deportivo also won the most recent meeting, 3-2 on 2018-04-14. Athletic have drawn their last 2 games and have a 2-2-2 record, so a third draw is possible. We still give the home side the edge for a narrow win. This is a for-fun editorial call, not betting advice.",
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5",
+  "factcheck": {
+   "attempts": 2,
+   "dropped": [
+    "13"
+   ]
+  }
+ }
 }

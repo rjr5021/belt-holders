@@ -102,5 +102,19 @@
    "over_under": 2.5,
    "provider": "DraftKings"
   }
+ },
+ {
+  "key": "Paris FC|Paris Saint-Germain|2026-12-12",
+  "date": "2026-12-12",
+  "holder": "Paris FC",
+  "challenger": "Paris Saint-Germain",
+  "pick": "Paris Saint-Germain",
+  "score": "Paris FC 1, Paris Saint-Germain 2",
+  "made": "2026-12-07",
+  "line": {
+   "details": "PSG -230",
+   "over_under": 3.5,
+   "provider": "DraftKings"
+  }
  }
 ]

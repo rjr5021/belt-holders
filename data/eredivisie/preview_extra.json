@@ -1,6 +1,6 @@
 {
  "key": "AZ Alkmaar|NEC Nijmegen|2026-12-13",
- "updated": "2026-12-06T21:54Z",
+ "updated": "2026-12-07T19:59Z",
  "start_utc": "2026-12-13T15:45Z",
  "espn": {
   "event_id": "401875519",
@@ -38,5 +38,24 @@
   }
  },
  "weather": null,
- "ai": null
+ "ai": {
+  "overview": "AZ have defended the belt 11 times in this reign, while NEC have held it 14 times before and would add another chapter by winning in Alkmaar. The two have met 7 times with the belt on the line.",
+  "key_matchups": [
+   "AZ's 6-0-1 record this season against NEC's 2-3-2 record",
+   "NEC's recent run of 1\u20131 vs Go Ahead Eagles, 0\u20133 at SC Cambuur and 2\u20132 vs SBV Excelsior against an AZ side that scored 3\u20132 at sc Heerenveen and 5\u20132 vs Go Ahead Eagles",
+   "Recent head-to-head: NEC won 3-1 at AZ on 2026-01-31 and 2-1 at home on 2025-09-28, even though AZ lead the all-time series 19 to 11 with 18 ties"
+  ],
+  "betting_angles": "The numbers lean toward AZ Alkmaar: they are 6-0-1 this season, their last game was a 1\u20130 win vs Telstar, and our Elo model makes them a clear favorite. NEC's form is shakier, with a 1\u20131 tie vs Go Ahead Eagles after a 0\u20133 loss at SC Cambuur. The head to head complicates things, since NEC won the last two meetings (3-1 on 2026-01-31 and 2-1 on 2025-09-28), though AZ lead the all-time series 19 to 11.",
+  "predicted_winner": "AZ Alkmaar",
+  "predicted_score": "AZ Alkmaar 2, NEC Nijmegen 1",
+  "prediction_writeup": "AZ Alkmaar get the nod because of their 6-0-1 record this season and a recent run that includes a 1\u20130 win vs Telstar and a 5\u20132 win vs Go Ahead Eagles. NEC Nijmegen are 2-3-2 and have a 0\u20133 loss at SC Cambuur in their last five. Our Elo model also makes AZ a clear favorite. NEC won the last two meetings, so this shouldn't be easy, and a 2-1 AZ win that keeps the belt in Alkmaar seems the most likely outcome. This is a for-fun editorial call, not betting advice.",
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5",
+  "factcheck": {
+   "attempts": 2,
+   "dropped": [
+    "13"
+   ]
+  }
+ }
 }

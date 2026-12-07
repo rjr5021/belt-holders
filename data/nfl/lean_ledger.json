@@ -118,5 +118,19 @@
    "over_under": 49.5,
    "provider": "DraftKings"
   }
+ },
+ {
+  "key": "TEN|DET|2026-12-13",
+  "date": "2026-12-13",
+  "holder": "TEN",
+  "challenger": "DET",
+  "pick": "DET",
+  "score": "Tennessee Titans 17, Detroit Lions 31",
+  "made": "2026-12-07",
+  "line": {
+   "details": "DET -8.5",
+   "over_under": 54.5,
+   "provider": "DraftKings"
+  }
  }
 ]

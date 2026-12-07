@@ -1,6 +1,6 @@
 {
  "key": "TEN|DET|2026-12-13",
- "updated": "2026-12-06T21:54Z",
+ "updated": "2026-12-07T19:57Z",
  "start_utc": "2026-12-13T18:00Z",
  "espn": {
   "event_id": "401873117",
@@ -10,8 +10,8 @@
    "Fox"
   ],
   "odds": {
-   "details": "DET -12.5",
-   "over_under": 55.5,
+   "details": "DET -8.5",
+   "over_under": 54.5,
    "provider": "DraftKings"
   },
   "teams": {
@@ -38,5 +38,22 @@
   }
  },
  "weather": null,
- "ai": null
+ "ai": {
+  "overview": "The Tennessee Titans arrive in Detroit as the current belt holders, but they have defended it 0 times in this reign. The Detroit Lions, 9-3 against Tennessee's 2-10, have held the belt 21 times before and would take it back by winning. The two have never met with the belt on the line.",
+  "key_matchups": [
+   "Tennessee's 27\u201320 win over the Washington Commanders is its only victory in the last 5, against a Lions team that has won its last 1 game, 20\u201312 at Atlanta.",
+   "Tennessee has allowed 43, 40, 51 and 37 points in four of its last 5 games, while Detroit scored 35 and 39 in two of its last 5 games.",
+   "The Titans hold a 10-4 all-time edge in the series, but the most recent meeting went to Detroit, 52-14, on 2024-10-27."
+  ],
+  "betting_angles": "Form favors Detroit: the Lions are 9-3 with four wins in their last 5, while Tennessee is 2-10 and lost four of its last 5. The Titans' 10-4 all-time series lead is real but dated, since the last meeting was a 52-14 Detroit win. Our Elo model makes Tennessee a clear underdog, which fits the records and recent results.",
+  "predicted_winner": "Detroit Lions",
+  "predicted_score": "Tennessee Titans 17, Detroit Lions 31",
+  "prediction_writeup": "Detroit is 9-3 and has won four of its last 5, including a 35\u201310 win over the New England Patriots and a 20\u201312 win at Atlanta. Tennessee is 2-10 and has given up 37 or more points in four of its last 5 games. The Titans' 27\u201320 win over Washington shows they can score, and the 10-4 series history is in their favor. Even so, the Lions won the last meeting 52-14, and the Elo model also leans Detroit. We expect the belt to move to Detroit, and this is a for-fun call, not betting advice.",
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5",
+  "factcheck": {
+   "attempts": 1,
+   "dropped": []
+  }
+ }
 }

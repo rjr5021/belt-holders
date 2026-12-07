@@ -1,6 +1,6 @@
 {
  "key": "Paris FC|Paris Saint-Germain|2026-12-12",
- "updated": "2026-12-06T03:16Z",
+ "updated": "2026-12-07T19:59Z",
  "start_utc": "2026-12-12T16:15Z",
  "espn": {
   "event_id": "401876370",
@@ -8,7 +8,7 @@
   "state": "pre",
   "tv": [],
   "odds": {
-   "details": "PSG -220",
+   "details": "PSG -230",
    "over_under": 3.5,
    "provider": "DraftKings"
   },
@@ -36,5 +36,22 @@
   }
  },
  "weather": null,
- "ai": null
+ "ai": {
+  "overview": "Paris FC bring the belt across the city to face Paris Saint-Germain on 2026-12-12, and this is their first defense of this reign (0 so far). The two clubs have never met with the belt on the line, and PSG have held it 36 times before. If PSG win, the belt goes back to them.",
+  "key_matchups": [
+   "Paris FC beat PSG 2-1 on 2026-05-17, but PSG won the meeting before that, 2-1 on 2026-01-04. The all-time series is level at 1 win each with 2 ties.",
+   "Paris FC are 3-0-2 this season and PSG are 2-1-2. Paris FC have won 3 of their last 5, including a 3-2 win at Olympique Marseille.",
+   "PSG have won their last 2 games, 1-0 at Stade Brest and 2-1 at Olympique Marseille. Before that they lost 1-2 to AS Monaco and drew 2-2 at both Lille OSC and Stade Rennes."
+  ],
+  "betting_angles": "Our Elo model makes Paris FC a clear underdog despite their 3-0-2 record. PSG come in with a 2-game winning streak, while Paris FC have won only their last 1 game after a 0-0 draw with Olympique Lyon. Head to head is level, and Paris FC won the most recent meeting 2-1 on 2026-05-17, so the series offers them some hope even if the rating favors PSG.",
+  "predicted_winner": "Paris Saint-Germain",
+  "predicted_score": "Paris FC 1, Paris Saint-Germain 2",
+  "prediction_writeup": "We are leaning toward Paris Saint-Germain, mostly because the Elo model sees a clear gap and PSG have won their last 2 games, including 2-1 at Olympique Marseille. Paris FC have real credentials, with a 3-0-2 record and a 2-1 win over RC Strasbourg last time out, and they beat PSG 2-1 on 2026-05-17. But PSG won the meeting before that, 2-1 on 2026-01-04, and the home side should find enough to take the belt back. Expect a close game, with Paris FC scoring at least once. This is a for-fun editorial call, not betting advice.",
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5",
+  "factcheck": {
+   "attempts": 1,
+   "dropped": []
+  }
+ }
 }

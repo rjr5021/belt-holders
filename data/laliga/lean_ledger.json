@@ -112,5 +112,19 @@
    "over_under": 3.5,
    "provider": "DraftKings"
   }
+ },
+ {
+  "key": "Athletic Bilbao|Deportivo La Coruna|2026-12-13",
+  "date": "2026-12-13",
+  "holder": "Athletic Bilbao",
+  "challenger": "Deportivo La Coruna",
+  "pick": "Deportivo La Coruna",
+  "score": "Athletic Bilbao 1, Deportivo La Coru\u00f1a 2",
+  "made": "2026-12-07",
+  "line": {
+   "details": "ATH +125",
+   "over_under": 2.5,
+   "provider": "DraftKings"
+  }
  }
 ]
