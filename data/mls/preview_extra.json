@@ -1,3 +1,42 @@
 {
- "key": null
+ "key": "CLT|NE|2026-12-12",
+ "updated": "2026-12-07T15:25Z",
+ "start_utc": "2026-12-12T23:30Z",
+ "espn": {
+  "event_id": "401938766",
+  "start_utc": "2026-12-12T23:30Z",
+  "state": "pre",
+  "tv": [
+   "Apple TV"
+  ],
+  "odds": {
+   "details": "NE +105",
+   "over_under": 2.5,
+   "provider": "DraftKings"
+  },
+  "teams": {
+   "NE": {
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/189.png",
+    "abbr": "NE",
+    "record": null,
+    "rank": null,
+    "home_away": "home"
+   },
+   "CLT": {
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21300.png",
+    "abbr": "CLT",
+    "record": null,
+    "rank": null,
+    "home_away": "away"
+   }
+  },
+  "venue": {
+   "name": "Gillette Stadium",
+   "city": "Foxborough, Massachusetts",
+   "state": null,
+   "indoor": null
+  }
+ },
+ "weather": null,
+ "ai": null
 }
