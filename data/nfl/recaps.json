@@ -198,5 +198,595 @@
   ],
   "written": "2026-09-28",
   "model": "claude-sonnet-4-5"
+ },
+ "JAX|CIN|2026-10-04": {
+  "date": "2026-10-04",
+  "holder": "JAX",
+  "opponent": "CIN",
+  "outcome": "retained",
+  "headline": "Jaguars Top Bengals 22-17 in Cincinnati, Keep the Belt",
+  "recap": [
+   "The Jacksonville Jaguars arrived at Paycor Stadium holding the belt and left still holding it, beating the Cincinnati Bengals 22-17. Cam Little did much of the early work, hitting a 55-yard field goal in the first quarter and a 28-yarder in the second. Trevor Lawrence then found Brian Thomas Jr. on a 7-yard touchdown pass with 1:23 left in the half, putting Jacksonville up 13-3 at the break.",
+   "Cincinnati pushed back through the air. Joe Burrow threw for 428 yards on 39-of-54 passing, and Tee Higgins caught 11 passes for 157 yards. Burrow hit Mike Gesicki from 15 yards in the third quarter, but he also threw 2 interceptions. Little answered with a 54-yard field goal late in the third. In the fourth, Chris Rodriguez Jr. ran in from 25 yards, though the two-point try failed. Burrow then scored on a 1-yard run with 3:28 left to make it a five-point game.",
+   "Jacksonville held on behind a steady day from Lawrence, who went 18-of-23 for 227 yards and a touchdown. Bhayshul Tuten added 73 rushing yards on 17 carries, and Brenton Strange caught 7 passes for 95 yards. The Bengals could not challenge for the lineal title, so the belt stays in Jacksonville for at least another game."
+  ],
+  "leaders": [
+   {
+    "team": "CIN",
+    "category": "Passing Yards",
+    "player": "Joe Burrow",
+    "line": "39/54, 428 YDS, 1 TD, 2 INT"
+   },
+   {
+    "team": "CIN",
+    "category": "Rushing Yards",
+    "player": "Chase Brown",
+    "line": "9 CAR, 10 YDS"
+   },
+   {
+    "team": "CIN",
+    "category": "Receiving Yards",
+    "player": "Tee Higgins",
+    "line": "11 REC, 157 YDS"
+   },
+   {
+    "team": "CIN",
+    "category": "Sacks",
+    "player": "Dexter Lawrence II",
+    "line": "1"
+   },
+   {
+    "team": "CIN",
+    "category": "Tackles",
+    "player": "Barrett Carter",
+    "line": "11"
+   },
+   {
+    "team": "JAX",
+    "category": "Passing Yards",
+    "player": "Trevor Lawrence",
+    "line": "18/23, 227 YDS, 1 TD"
+   },
+   {
+    "team": "JAX",
+    "category": "Rushing Yards",
+    "player": "Bhayshul Tuten",
+    "line": "17 CAR, 73 YDS"
+   },
+   {
+    "team": "JAX",
+    "category": "Receiving Yards",
+    "player": "Brenton Strange",
+    "line": "7 REC, 95 YDS"
+   },
+   {
+    "team": "JAX",
+    "category": "Sacks",
+    "player": "Arik Armstead",
+    "line": "1"
+   },
+   {
+    "team": "JAX",
+    "category": "Tackles",
+    "player": "Rayuan Lane III",
+    "line": "8"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Cincinnati Bengals",
+    "home_away": "home",
+    "periods": [
+     "0",
+     "3",
+     "7",
+     "7"
+    ],
+    "score": "17"
+   },
+   {
+    "team": "Jacksonville Jaguars",
+    "home_away": "away",
+    "periods": [
+     "3",
+     "10",
+     "3",
+     "6"
+    ],
+    "score": "22"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "JAX|PHI|2026-10-11": {
+  "date": "2026-10-11",
+  "holder": "JAX",
+  "opponent": "PHI",
+  "outcome": "retained",
+  "headline": "Jaguars Beat Eagles on Last-Second 57-Yard Kick, Keep the Belt",
+  "recap": [
+   "Jacksonville held the belt and kept it at Tottenham Hotspur Stadium, beating Philadelphia 19-17 on a 57-yard Cam Little field goal as time expired. The Jaguars opened the scoring when Trevor Lawrence hit Parker Washington for a 51-yard touchdown in the first quarter.",
+   "Philadelphia took control in the second quarter. Will Shipley scored on a 2-yard run, and Jalen Hurts found Darius Cooper for a 62-yard touchdown to make it 14-7 at the half. Little's 34-yard field goal in the third cut the gap to 14-10.",
+   "In the fourth, Lawrence and Washington connected again on a 27-yard touchdown, though the PAT failed. Jake Elliott then kicked a 48-yard field goal with 8 seconds left to put the Eagles up 17-16. Little answered with the 57-yarder at the gun. Lawrence finished with 331 yards and 2 touchdowns, and Washington had 124 yards and 2 scores on 6 catches. Jalen Carter had 2 sacks for Philadelphia, but it was not enough. The belt stays in Jacksonville."
+  ],
+  "leaders": [
+   {
+    "team": "JAX",
+    "category": "Passing Yards",
+    "player": "Trevor Lawrence",
+    "line": "24/39, 331 YDS, 2 TD, 1 INT"
+   },
+   {
+    "team": "JAX",
+    "category": "Rushing Yards",
+    "player": "Bhayshul Tuten",
+    "line": "22 CAR, 72 YDS"
+   },
+   {
+    "team": "JAX",
+    "category": "Receiving Yards",
+    "player": "Parker Washington",
+    "line": "6 REC, 124 YDS, 2 TD"
+   },
+   {
+    "team": "JAX",
+    "category": "Sacks",
+    "player": "Travon Walker",
+    "line": "0.5"
+   },
+   {
+    "team": "JAX",
+    "category": "Tackles",
+    "player": "Foyesade Oluokun",
+    "line": "10"
+   },
+   {
+    "team": "PHI",
+    "category": "Passing Yards",
+    "player": "Jalen Hurts",
+    "line": "21/40, 220 YDS, 1 TD"
+   },
+   {
+    "team": "PHI",
+    "category": "Rushing Yards",
+    "player": "Dameon Pierce",
+    "line": "11 CAR, 14 YDS"
+   },
+   {
+    "team": "PHI",
+    "category": "Receiving Yards",
+    "player": "Darius Cooper",
+    "line": "2 REC, 71 YDS, 1 TD"
+   },
+   {
+    "team": "PHI",
+    "category": "Sacks",
+    "player": "Jalen Carter",
+    "line": "2"
+   },
+   {
+    "team": "PHI",
+    "category": "Tackles",
+    "player": "Zack Baun",
+    "line": "11"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Jacksonville Jaguars",
+    "home_away": "home",
+    "periods": [
+     "7",
+     "0",
+     "3",
+     "9"
+    ],
+    "score": "19"
+   },
+   {
+    "team": "Philadelphia Eagles",
+    "home_away": "away",
+    "periods": [
+     "0",
+     "14",
+     "0",
+     "3"
+    ],
+    "score": "17"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "JAX|HOU|2026-10-18": {
+  "date": "2026-10-18",
+  "holder": "JAX",
+  "opponent": "HOU",
+  "outcome": "changed",
+  "headline": "Texans Edge Jaguars 34-31 on Last-Second Field Goal, Take the Belt",
+  "recap": [
+   "The Houston Texans took the belt at Wembley Stadium, beating the Jacksonville Jaguars 34-31 in a game that came down to the final play. Ka'imi Fairbairn kicked a 49-yard field goal as time expired to settle it. Jacksonville had tied the game earlier in the fourth quarter after a 60-yard field goal from Cam Little with 1:55 left.",
+   "Houston led 7-0 after Foster Moreau caught a 6-yard touchdown pass from C.J. Stroud. Jacksonville scored twice in the second quarter on two touchdown passes to Bhayshul Tuten, from 27 and 2 yards out, both thrown by Trevor Lawrence. Houston answered with a Fairbairn field goal and a 1-yard Moreau touchdown catch with eight seconds left in the half. In the third quarter, Jaylin Noel caught a 13-yard touchdown pass and Jawhar Jordan added a 25-yard touchdown run. Lawrence also threw a 1-yard touchdown pass to Nate Boerkircher, and Travis Hunter caught a 7-yard touchdown pass in the fourth.",
+   "Stroud finished 24 of 34 for 312 yards and 3 touchdowns, with Noel posting 107 yards on 4 catches. Lawrence threw for 306 yards and 4 touchdowns on 24 of 41 passing, but it was not enough for Jacksonville to hold on. The belt moves to Houston, and the Jaguars lose it in a three-point defeat."
+  ],
+  "leaders": [
+   {
+    "team": "JAX",
+    "category": "Passing Yards",
+    "player": "Trevor Lawrence",
+    "line": "24/41, 306 YDS, 4 TD, 1 INT"
+   },
+   {
+    "team": "JAX",
+    "category": "Rushing Yards",
+    "player": "Chris Rodriguez Jr.",
+    "line": "11 CAR, 55 YDS"
+   },
+   {
+    "team": "JAX",
+    "category": "Receiving Yards",
+    "player": "Jakobi Meyers",
+    "line": "5 REC, 83 YDS"
+   },
+   {
+    "team": "JAX",
+    "category": "Tackles",
+    "player": "Foyesade Oluokun",
+    "line": "8"
+   },
+   {
+    "team": "HOU",
+    "category": "Passing Yards",
+    "player": "C.J. Stroud",
+    "line": "24/34, 312 YDS, 3 TD, 1 INT"
+   },
+   {
+    "team": "HOU",
+    "category": "Rushing Yards",
+    "player": "Woody Marks",
+    "line": "15 CAR, 56 YDS"
+   },
+   {
+    "team": "HOU",
+    "category": "Receiving Yards",
+    "player": "Jaylin Noel",
+    "line": "4 REC, 107 YDS, 1 TD"
+   },
+   {
+    "team": "HOU",
+    "category": "Tackles",
+    "player": "Kamari Lassiter",
+    "line": "8"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Jacksonville Jaguars",
+    "home_away": "home",
+    "periods": [
+     "0",
+     "14",
+     "7",
+     "10"
+    ],
+    "score": "31"
+   },
+   {
+    "team": "Houston Texans",
+    "home_away": "away",
+    "periods": [
+     "7",
+     "10",
+     "14",
+     "3"
+    ],
+    "score": "34"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "HOU|NYG|2026-10-25": {
+  "date": "2026-10-25",
+  "holder": "HOU",
+  "opponent": "NYG",
+  "outcome": "changed",
+  "headline": "Giants Beat Texans in Overtime, Take the Belt",
+  "recap": [
+   "The New York Giants won 27-21 in overtime at Houston and took the belt from the Texans. Devin Singletary ended it with a 30-yard touchdown run in the extra period, after the teams finished regulation tied at 21.",
+   "Houston started with a 58-yard Ka'imi Fairbairn field goal. Tyrone Tracy Jr. answered with a 2-yard rush, and Jameis Winston added a 1-yard rush in the second quarter. Fairbairn hit a 57-yarder, and C.J. Stroud found Marvin Harrison Jr. from 6 yards out just before halftime, then connected with Cade Stover on the two-point conversion. Houston took the 14-13 lead into the break on those scores. Cam Skattebo's 16-yard touchdown run in the fourth quarter put the Giants back in front. Stroud then threw a 3-yard touchdown to Xavier Hutchinson with 52 seconds left to tie it at 21 and force overtime.",
+   "J.J. McCarthy went 20 of 28 for 252 yards, Skattebo ran for 124 yards, and Malik Nabers caught 7 passes for 111 yards. Stroud threw for 153 yards and 2 touchdowns for Houston, and Woody Marks rushed for 66 yards. The belt now goes to New York, and Houston's reign is over."
+  ],
+  "leaders": [
+   {
+    "team": "HOU",
+    "category": "Passing Yards",
+    "player": "C.J. Stroud",
+    "line": "17/28, 153 YDS, 2 TD"
+   },
+   {
+    "team": "HOU",
+    "category": "Rushing Yards",
+    "player": "Woody Marks",
+    "line": "19 CAR, 66 YDS"
+   },
+   {
+    "team": "HOU",
+    "category": "Receiving Yards",
+    "player": "Dalton Schultz",
+    "line": "5 REC, 45 YDS"
+   },
+   {
+    "team": "HOU",
+    "category": "Sacks",
+    "player": "Danielle Hunter",
+    "line": "1"
+   },
+   {
+    "team": "HOU",
+    "category": "Tackles",
+    "player": "M.J. Stewart",
+    "line": "12"
+   },
+   {
+    "team": "NYG",
+    "category": "Passing Yards",
+    "player": "J.J. McCarthy",
+    "line": "20/28, 252 YDS"
+   },
+   {
+    "team": "NYG",
+    "category": "Rushing Yards",
+    "player": "Cam Skattebo",
+    "line": "17 CAR, 124 YDS, 1 TD"
+   },
+   {
+    "team": "NYG",
+    "category": "Receiving Yards",
+    "player": "Malik Nabers",
+    "line": "7 REC, 111 YDS"
+   },
+   {
+    "team": "NYG",
+    "category": "Sacks",
+    "player": "Darius Alexander",
+    "line": "0.5"
+   },
+   {
+    "team": "NYG",
+    "category": "Tackles",
+    "player": "Micah McFadden",
+    "line": "10"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Houston Texans",
+    "home_away": "home",
+    "periods": [
+     "3",
+     "11",
+     "0",
+     "7",
+     "0"
+    ],
+    "score": "21"
+   },
+   {
+    "team": "New York Giants",
+    "home_away": "away",
+    "periods": [
+     "7",
+     "7",
+     "0",
+     "7",
+     "6"
+    ],
+    "score": "27"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "NYG|PHI|2026-11-08": {
+  "date": "2026-11-08",
+  "holder": "NYG",
+  "opponent": "PHI",
+  "outcome": "retained",
+  "headline": "Giants Beat Eagles 19-11 in Philadelphia, Keep the Belt",
+  "recap": [
+   "The New York Giants went into Lincoln Financial Field holding the belt and left still holding it, beating the Philadelphia Eagles 19-11. Dominic Zvada did most of the work. He kicked field goals of 53 and 49 yards in the first quarter, and two more late, from 38 and 49 yards.",
+   "Philadelphia scored first-quarter points of its own when Saquon Barkley ran in from 3 yards out and Joe Milton III ran in the two-point conversion, which put the Eagles up 8-6. The second quarter was scoreless. In the third, Jameis Winston hit Isaiah Likely from 5 yards out with 2:25 left, and Zvada's kick made it 13-8 Giants. Philadelphia's only other points came on a 45-yard Jake Elliott field goal with 1:56 to play, which was too little too late.",
+   "The Giants' defense was led by Arvell Reese, who had 3 sacks and 12 tackles. Milton led Philadelphia with 169 passing yards and 64 rushing yards, and Makai Lemon caught 6 passes for 61 yards. Zack Baun had 2 sacks and Jeremiah Trotter Jr. made 11 tackles, but it was not enough. The belt stays with the Giants, and the Eagles' challenge ends."
+  ],
+  "leaders": [
+   {
+    "team": "PHI",
+    "category": "Passing Yards",
+    "player": "Joe Milton III",
+    "line": "18/34, 169 YDS"
+   },
+   {
+    "team": "PHI",
+    "category": "Rushing Yards",
+    "player": "Joe Milton III",
+    "line": "9 CAR, 64 YDS"
+   },
+   {
+    "team": "PHI",
+    "category": "Receiving Yards",
+    "player": "Makai Lemon",
+    "line": "6 REC, 61 YDS"
+   },
+   {
+    "team": "PHI",
+    "category": "Sacks",
+    "player": "Zack Baun",
+    "line": "2"
+   },
+   {
+    "team": "PHI",
+    "category": "Tackles",
+    "player": "Jeremiah Trotter Jr.",
+    "line": "11"
+   },
+   {
+    "team": "NYG",
+    "category": "Passing Yards",
+    "player": "J.J. McCarthy",
+    "line": "12/19, 127 YDS"
+   },
+   {
+    "team": "NYG",
+    "category": "Rushing Yards",
+    "player": "Devin Singletary",
+    "line": "21 CAR, 31 YDS"
+   },
+   {
+    "team": "NYG",
+    "category": "Receiving Yards",
+    "player": "Darnell Mooney",
+    "line": "3 REC, 54 YDS"
+   },
+   {
+    "team": "NYG",
+    "category": "Sacks",
+    "player": "Arvell Reese",
+    "line": "3"
+   },
+   {
+    "team": "NYG",
+    "category": "Tackles",
+    "player": "Arvell Reese",
+    "line": "12"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Philadelphia Eagles",
+    "home_away": "home",
+    "periods": [
+     "8",
+     "0",
+     "0",
+     "3"
+    ],
+    "score": "11"
+   },
+   {
+    "team": "New York Giants",
+    "home_away": "away",
+    "periods": [
+     "6",
+     "0",
+     "7",
+     "6"
+    ],
+    "score": "19"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "NYG|WSH|2026-11-12": {
+  "date": "2026-11-12",
+  "holder": "NYG",
+  "opponent": "WSH",
+  "outcome": "changed",
+  "headline": "Commanders Rally Past Giants 24-21, Take the Belt at MetLife",
+  "recap": [
+   "Washington took the belt from the New York Giants with a 24-21 win at MetLife Stadium. Neither team scored in the first quarter. Drew Stevens opened the scoring with a 46-yard field goal in the second, and Cam Skattebo answered with a 1-yard run. Jayden Daniels then found Ben Sinnott on a 1-yard pass with 5 seconds left in the half, and Washington led 10-7 at the break.",
+   "Skattebo ran in a 13-yard score early in the third to put the Giants back in front. Daniels answered with a 31-yard touchdown pass to Antonio Williams. In the fourth, J.J. McCarthy hit Isaiah Likely for a 66-yard touchdown to make it 21-17. Likely finished with 9 catches for 127 yards, and McCarthy threw for 293 yards. Skattebo ran for 78 yards and two scores.",
+   "With 57 seconds left, Daniels connected with Stefon Diggs on a 32-yard touchdown pass, and that was the winning score. Daniels finished with 249 yards and 3 touchdowns, though he also threw 2 interceptions. Washington now holds the belt, and New York's reign ends. The Giants will have to beat the Commanders to win it back."
+  ],
+  "leaders": [
+   {
+    "team": "NYG",
+    "category": "Passing Yards",
+    "player": "J.J. McCarthy",
+    "line": "23/36, 293 YDS, 1 TD, 1 INT"
+   },
+   {
+    "team": "NYG",
+    "category": "Rushing Yards",
+    "player": "Cam Skattebo",
+    "line": "18 CAR, 78 YDS, 2 TD"
+   },
+   {
+    "team": "NYG",
+    "category": "Receiving Yards",
+    "player": "Isaiah Likely",
+    "line": "9 REC, 127 YDS, 1 TD"
+   },
+   {
+    "team": "NYG",
+    "category": "Sacks",
+    "player": "Shelby Harris",
+    "line": "1"
+   },
+   {
+    "team": "NYG",
+    "category": "Tackles",
+    "player": "Arvell Reese",
+    "line": "13"
+   },
+   {
+    "team": "WSH",
+    "category": "Passing Yards",
+    "player": "Jayden Daniels",
+    "line": "23/33, 249 YDS, 3 TD, 2 INT"
+   },
+   {
+    "team": "WSH",
+    "category": "Rushing Yards",
+    "player": "Rachaad White",
+    "line": "11 CAR, 47 YDS"
+   },
+   {
+    "team": "WSH",
+    "category": "Receiving Yards",
+    "player": "Stefon Diggs",
+    "line": "6 REC, 83 YDS, 1 TD"
+   },
+   {
+    "team": "WSH",
+    "category": "Sacks",
+    "player": "Odafe Oweh",
+    "line": "1"
+   },
+   {
+    "team": "WSH",
+    "category": "Tackles",
+    "player": "Sonny Styles",
+    "line": "13"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "New York Giants",
+    "home_away": "home",
+    "periods": [
+     "0",
+     "7",
+     "7",
+     "7"
+    ],
+    "score": "21"
+   },
+   {
+    "team": "Washington Commanders",
+    "home_away": "away",
+    "periods": [
+     "0",
+     "10",
+     "7",
+     "7"
+    ],
+    "score": "24"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
  }
 }

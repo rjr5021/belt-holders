@@ -1,0 +1,402 @@
+{
+ "CAR|FLA|2026-09-29": {
+  "date": "2026-09-29",
+  "holder": "CAR",
+  "opponent": "FLA",
+  "outcome": "changed",
+  "headline": "Panthers Beat Hurricanes 1-0 in OT, Take the Belt",
+  "recap": [
+   "Florida Panthers went to the Lenovo Center and left with the belt. They beat the Carolina Hurricanes 1-0 in overtime, and the belt changed hands as a result.",
+   "Neither team scored through three periods. Carolina's line score reads 0 0 0 0, and Florida's first goal came in the extra period. Gustav Forsling scored it, and he led Florida with 1 point. Carter Verhaeghe picked up the assist.",
+   "Carolina held the belt coming in and now loses it. Florida takes it as the new lineal holder, having won the one game that decided it."
+  ],
+  "leaders": [
+   {
+    "team": "FLA",
+    "category": "Goals",
+    "player": "Gustav Forsling",
+    "line": "1"
+   },
+   {
+    "team": "FLA",
+    "category": "Assists",
+    "player": "Carter Verhaeghe",
+    "line": "1"
+   },
+   {
+    "team": "FLA",
+    "category": "Points",
+    "player": "Gustav Forsling",
+    "line": "1"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Carolina Hurricanes",
+    "home_away": "home",
+    "periods": [
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "score": "0"
+   },
+   {
+    "team": "Florida Panthers",
+    "home_away": "away",
+    "periods": [
+     "0",
+     "0",
+     "0",
+     "1"
+    ],
+    "score": "1"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "FLA|SJS|2026-10-01": {
+  "date": "2026-10-01",
+  "holder": "FLA",
+  "opponent": "SJS",
+  "outcome": "changed",
+  "headline": "Sharks Beat Panthers in OT at SAP Center, Take the Belt",
+  "recap": [
+   "The San Jose Sharks took the belt from the Florida Panthers with a 4-3 overtime win at SAP Center at San Jose. Will Smith scored twice and added an assist for 3 points, and Macklin Celebrini had 3 assists.",
+   "San Jose went up early with 1 goal in the first period and 2 more in the second to lead 3-1 after two. Florida answered in the third with 2 goals to tie it at 3-3. Eetu Luostarinen scored 2 goals for the Panthers, and Dmitry Kulikov had an assist. Neither team scored again in regulation, so the game went to overtime.",
+   "The Sharks scored the only goal of the extra period to win it and end Florida's run as belt holders. San Jose now holds the belt."
+  ],
+  "leaders": [
+   {
+    "team": "SJS",
+    "category": "Goals",
+    "player": "Will Smith",
+    "line": "2"
+   },
+   {
+    "team": "SJS",
+    "category": "Assists",
+    "player": "Macklin Celebrini",
+    "line": "3"
+   },
+   {
+    "team": "SJS",
+    "category": "Points",
+    "player": "Will Smith",
+    "line": "3"
+   },
+   {
+    "team": "FLA",
+    "category": "Goals",
+    "player": "Eetu Luostarinen",
+    "line": "2"
+   },
+   {
+    "team": "FLA",
+    "category": "Assists",
+    "player": "Dmitry Kulikov",
+    "line": "1"
+   },
+   {
+    "team": "FLA",
+    "category": "Points",
+    "player": "Eetu Luostarinen",
+    "line": "2"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "San Jose Sharks",
+    "home_away": "home",
+    "periods": [
+     "1",
+     "2",
+     "0",
+     "1"
+    ],
+    "score": "4"
+   },
+   {
+    "team": "Florida Panthers",
+    "home_away": "away",
+    "periods": [
+     "0",
+     "1",
+     "2",
+     "0"
+    ],
+    "score": "3"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "SJS|LAK|2026-10-03": {
+  "date": "2026-10-03",
+  "holder": "SJS",
+  "opponent": "LAK",
+  "outcome": "retained",
+  "headline": "Sharks Beat Kings in OT, Keep the Belt at SAP Center",
+  "recap": [
+   "The San Jose Sharks held onto the lineal belt with a 5-4 overtime win over the Los Angeles Kings at SAP Center at San Jose. The Kings came in as challengers and pushed the holder to extra time, but San Jose got the last goal.",
+   "Los Angeles scored first, taking a 1-0 lead after one period. San Jose answered with a three-goal second, but the Kings scored once in that period and twice more in the third to keep the game close. San Jose scored once in the third to make it 4-4 and send the game to overtime, then scored again in the extra period to win it.",
+   "Igor Chernyshov led the Sharks with two goals and three points, and Macklin Celebrini added two assists. For the Kings, Adrian Kempe had a goal and two points, and Brandt Clarke had two assists. The belt stays in San Jose, and the Sharks remain the champions for now."
+  ],
+  "leaders": [
+   {
+    "team": "SJS",
+    "category": "Goals",
+    "player": "Igor Chernyshov",
+    "line": "2"
+   },
+   {
+    "team": "SJS",
+    "category": "Assists",
+    "player": "Macklin Celebrini",
+    "line": "2"
+   },
+   {
+    "team": "SJS",
+    "category": "Points",
+    "player": "Igor Chernyshov",
+    "line": "3"
+   },
+   {
+    "team": "LAK",
+    "category": "Goals",
+    "player": "Adrian Kempe",
+    "line": "1"
+   },
+   {
+    "team": "LAK",
+    "category": "Assists",
+    "player": "Brandt Clarke",
+    "line": "2"
+   },
+   {
+    "team": "LAK",
+    "category": "Points",
+    "player": "Adrian Kempe",
+    "line": "2"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "San Jose Sharks",
+    "home_away": "home",
+    "periods": [
+     "0",
+     "3",
+     "1",
+     "1"
+    ],
+    "score": "5"
+   },
+   {
+    "team": "Los Angeles Kings",
+    "home_away": "away",
+    "periods": [
+     "1",
+     "1",
+     "2",
+     "0"
+    ],
+    "score": "4"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "SJS|DAL|2026-10-05": {
+  "date": "2026-10-05",
+  "holder": "SJS",
+  "opponent": "DAL",
+  "outcome": "changed",
+  "headline": "Stars Shut Out Sharks 5-0, Take the Belt in Dallas",
+  "recap": [
+   "The Dallas Stars took the belt at American Airlines Center, beating the San Jose Sharks 5-0. San Jose came in as the holder and left without it.",
+   "Dallas scored once in the first period, then added three in the second to take control. A goal in the third made it 5-0. San Jose was held scoreless in all three periods.",
+   "Jamie Benn led Dallas with 2 points. Roope Hintz added 2 assists, and Jason Robertson scored a goal. The belt now belongs to the Stars, and the Sharks will have to beat them to get it back."
+  ],
+  "leaders": [
+   {
+    "team": "DAL",
+    "category": "Goals",
+    "player": "Jason Robertson",
+    "line": "1"
+   },
+   {
+    "team": "DAL",
+    "category": "Assists",
+    "player": "Roope Hintz",
+    "line": "2"
+   },
+   {
+    "team": "DAL",
+    "category": "Points",
+    "player": "Jamie Benn",
+    "line": "2"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Dallas Stars",
+    "home_away": "home",
+    "periods": [
+     "1",
+     "3",
+     "1"
+    ],
+    "score": "5"
+   },
+   {
+    "team": "San Jose Sharks",
+    "home_away": "away",
+    "periods": [
+     "0",
+     "0",
+     "0"
+    ],
+    "score": "0"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "DAL|BUF|2026-10-08": {
+  "date": "2026-10-08",
+  "holder": "DAL",
+  "opponent": "BUF",
+  "outcome": "retained",
+  "headline": "Stars Shut Out Sabres 4-0, Keep the Belt",
+  "recap": [
+   "The Dallas Stars arrived at KeyBank Center holding the belt and left still holding it, beating the Buffalo Sabres 4-0. Buffalo never got on the board, and Dallas took control early and kept it.",
+   "The Stars scored once in the first period, then added three more in the second to put the game out of reach. The third period was scoreless, and Dallas closed out the shutout.",
+   "Mikko Rantanen led the way with a goal and three assists for four points. For the belt, this was a straightforward defense: Dallas beat the challenger and remains the lineal champion."
+  ],
+  "leaders": [
+   {
+    "team": "DAL",
+    "category": "Goals",
+    "player": "Mikko Rantanen",
+    "line": "1"
+   },
+   {
+    "team": "DAL",
+    "category": "Assists",
+    "player": "Mikko Rantanen",
+    "line": "3"
+   },
+   {
+    "team": "DAL",
+    "category": "Points",
+    "player": "Mikko Rantanen",
+    "line": "4"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Buffalo Sabres",
+    "home_away": "home",
+    "periods": [
+     "0",
+     "0",
+     "0"
+    ],
+    "score": "0"
+   },
+   {
+    "team": "Dallas Stars",
+    "home_away": "away",
+    "periods": [
+     "1",
+     "3",
+     "0"
+    ],
+    "score": "4"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "DAL|PIT|2026-10-10": {
+  "date": "2026-10-10",
+  "holder": "DAL",
+  "opponent": "PIT",
+  "outcome": "changed",
+  "headline": "Penguins beat Stars in shootout and take the belt",
+  "recap": [
+   "Pittsburgh took the belt from Dallas with a 2-1 shootout win at PPG Paints Arena. The Penguins began the night as challengers and ended it as the new holders.",
+   "The first two periods were scoreless. Both teams scored in the third period. Connor Dewar scored for Pittsburgh, with an assist from Blake Lizotte. Tyler Seguin answered for Dallas, with an assist from Miro Heiskanen. Overtime did not settle it, so the game went to a shootout, and the Penguins came out on top.",
+   "The belt now goes to Pittsburgh. Dallas gave it up in a game that went the full distance, and the Stars will have to beat the Penguins to get it back."
+  ],
+  "leaders": [
+   {
+    "team": "PIT",
+    "category": "Goals",
+    "player": "Connor Dewar",
+    "line": "1"
+   },
+   {
+    "team": "PIT",
+    "category": "Assists",
+    "player": "Blake Lizotte",
+    "line": "1"
+   },
+   {
+    "team": "PIT",
+    "category": "Points",
+    "player": "Connor Dewar",
+    "line": "1"
+   },
+   {
+    "team": "DAL",
+    "category": "Goals",
+    "player": "Tyler Seguin",
+    "line": "1"
+   },
+   {
+    "team": "DAL",
+    "category": "Assists",
+    "player": "Miro Heiskanen",
+    "line": "1"
+   },
+   {
+    "team": "DAL",
+    "category": "Points",
+    "player": "Tyler Seguin",
+    "line": "1"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Pittsburgh Penguins",
+    "home_away": "home",
+    "periods": [
+     "0",
+     "0",
+     "1",
+     "0",
+     "1"
+    ],
+    "score": "2"
+   },
+   {
+    "team": "Dallas Stars",
+    "home_away": "away",
+    "periods": [
+     "0",
+     "0",
+     "1",
+     "0",
+     "0"
+    ],
+    "score": "1"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ }
+}

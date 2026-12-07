@@ -14,5 +14,53 @@
   "linescore": [],
   "written": "2026-09-29",
   "model": "claude-sonnet-4-5"
+ },
+ "TOR|BC|2026-10-03": {
+  "date": "2026-10-03",
+  "holder": "TOR",
+  "opponent": "BC",
+  "outcome": "changed",
+  "headline": "BC Lions Beat Toronto 24-17, Take the Belt From the Argonauts",
+  "recap": [
+   "The BC Lions went to Toronto and left with the belt, beating the Argonauts 24-17 in a game that had the lineal championship on the line. Toronto came in as the holder, and BC needed to win on the road to take it.",
+   "The seven-point margin was enough. The Lions held on against the defending belt holder, and the title changes hands with the final score.",
+   "For the belt, this ends Toronto's time as holder and starts BC's. The Lions now carry the lineal title, and the next team to beat them will take it away."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "BC|OTT|2026-10-09": {
+  "date": "2026-10-09",
+  "holder": "BC",
+  "opponent": "OTT",
+  "outcome": "retained",
+  "headline": "BC Lions beat Ottawa 41-20 and keep the belt",
+  "recap": [
+   "The BC Lions defended the belt at home and left no doubt, beating the Ottawa Redblacks 41-20. BC scored 21 more points than Ottawa, and the Lions were the holder in this game and remain the holder after it.",
+   "Ottawa came in as the challenger with a chance to take the lineal title. The Redblacks put 20 points on the board but could not keep up with BC's 41, and the belt stayed in Vancouver.",
+   "For the belt, this is another successful defense for the Lions. Ottawa goes home without it, and the next challenger will have to beat BC to take it."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "BC|CGY|2026-10-17": {
+  "date": "2026-10-17",
+  "holder": "BC",
+  "opponent": "CGY",
+  "outcome": "changed",
+  "headline": "Stampeders Beat Lions 32-13, Take the Belt in Calgary",
+  "recap": [
+   "The Calgary Stampeders took the belt with a 32-13 win over the BC Lions at home. The Lions came in as holders and left without it.",
+   "Calgary finished with a 19-point margin. The Lions managed just 13 points, and the Stampeders pulled away to make the title change decisive.",
+   "For the belt, this is a turnover at the top. The lineal title now sits with Calgary, and anyone who wants it will have to beat the Stampeders to get it. BC will need to beat the new holder to win it back."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
  }
 }

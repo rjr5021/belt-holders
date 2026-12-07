@@ -1,0 +1,18 @@
+{
+ "VAN|SEA|2026-12-05": {
+  "date": "2026-12-05",
+  "holder": "VAN",
+  "opponent": "SEA",
+  "outcome": "retained",
+  "headline": "Goldeneyes Edge Torrent 3-2, Keep the Belt in Vancouver",
+  "recap": [
+   "Vancouver Goldeneyes held off the Seattle Torrent 3-2 at home, and the lineal championship belt stays right where it was. The Goldeneyes came in as holders and left the same way.",
+   "Seattle arrived as the challenger with a chance to take the belt by beating the holder, and it came up one goal short. The Torrent scored twice, but Vancouver's three goals were enough to settle the result.",
+   "For the belt, it is another defense for Vancouver. Seattle will have to wait for another shot at the title, while the Goldeneyes remain the lineal holders of the PWHL belt."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ }
+}

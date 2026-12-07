@@ -1,0 +1,34 @@
+{
+ "DOL|SYD|2026-09-25": {
+  "date": "2026-09-25",
+  "holder": "DOL",
+  "opponent": "SYD",
+  "outcome": "changed",
+  "headline": "Sydney Roosters beat Dolphins 36-20 to take the belt",
+  "recap": [
+   "The Sydney Roosters went on the road and beat the Dolphins 36-20, winning the lineal championship belt in the process. The Dolphins entered as the holder, but the Roosters left with the title.",
+   "A 16-point margin makes this a clear win rather than a narrow escape. The Roosters scored 36 points against a Dolphins side that managed 20, and that gap decided who holds the belt.",
+   "For the belt, the line of succession moves from the Dolphins to the Sydney Roosters. The Roosters are now the holder, and the next team to beat them will take it from them."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "SYD|NEW|2026-10-04": {
+  "date": "2026-10-04",
+  "holder": "SYD",
+  "opponent": "NEW",
+  "outcome": "retained",
+  "headline": "Roosters Edge Knights 19-18 to Keep the Belt",
+  "recap": [
+   "The Sydney Roosters held on to the Belt Holders championship belt with a 19-18 win over the Newcastle Knights. The Roosters came in as holders, and the Knights came in as challengers hoping to take the belt.",
+   "The margin was a single point. Newcastle pushed the holders right to the final whistle, but Sydney found just enough to finish in front and avoid giving up the title.",
+   "For the belt, nothing changes hands. The Roosters stay on top of the lineal chain and will wait to see who comes next. The Knights leave empty-handed, one point short of ending the reign."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ }
+}

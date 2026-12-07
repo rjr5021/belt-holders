@@ -14,5 +14,85 @@
   "linescore": [],
   "written": "2026-09-29",
   "model": "claude-sonnet-4-5"
+ },
+ "Spain|Croatia|2026-09-29": {
+  "date": "2026-09-29",
+  "holder": "Spain",
+  "opponent": "Croatia",
+  "outcome": "retained",
+  "headline": "Spain Crush Croatia 4-1 to Keep the Belt",
+  "recap": [
+   "Spain held on to the lineal belt with a 4-1 win over Croatia in the UEFA Nations League. Croatia came in as the challenger, needing a win to take the belt, and left without it.",
+   "Spain scored four times at home to Croatia's one. The belt was on the line, and the margin was wide enough that there was little doubt about who the holder was by the end.",
+   "The win adds another defense to Spain's reign. Croatia will have to wait for another chance to take the belt, and Spain will wait to see who comes for it next."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "Spain|Czech Republic|2026-10-03": {
+  "date": "2026-10-03",
+  "holder": "Spain",
+  "opponent": "Czech Republic",
+  "outcome": "retained",
+  "headline": "Spain Beat Czech Republic 3-1 and Keep the Belt",
+  "recap": [
+   "Spain defended the belt in a UEFA Nations League match, beating Czech Republic 3-1 at home. The Czechs came in as challengers and left without the title.",
+   "Spain scored three times to Czech Republic's one, and that margin was enough to settle the belt question. As holder, Spain only needed to avoid defeat to stay on top, and the win did more than that.",
+   "The belt stays with Spain, who add another defense to the lineage. Czech Republic's bid to take the belt ends here, and they will have to wait for another chance to challenge the holder."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "Spain|Croatia|2026-10-06": {
+  "date": "2026-10-06",
+  "holder": "Spain",
+  "opponent": "Croatia",
+  "outcome": "retained",
+  "headline": "Spain Beat Croatia 2-1 in Nations League, Keep the Belt",
+  "recap": [
+   "Spain went to Croatia and left with a 2-1 win in the UEFA Nations League. The belt was on the line, and Spain held on to it.",
+   "Spain came in as the holder, so the win counts as a successful defense. Croatia had the chance to take the belt at home and could not do it. The one goal Croatia scored was not enough to change the lineal title.",
+   "Spain stays at the top of the lineal ladder and now waits for its next challenger. Croatia has to chase the belt again."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "Spain|Czech Republic|2026-11-12": {
+  "date": "2026-11-12",
+  "holder": "Spain",
+  "opponent": "Czech Republic",
+  "outcome": "retained",
+  "headline": "Spain Blank Czech Republic 2-0 and Keep the Belt",
+  "recap": [
+   "Spain went to Czech Republic and left with a 2-0 win in the UEFA Nations League. The belt was on the line, and the holders did not let it go.",
+   "Czech Republic had a chance to take the belt at home but could not find a goal against Spain. Spain finished the job with two of their own, and the clean sheet sealed it.",
+   "For the lineal title, nothing changes hands: Spain beat the challenger and remain the belt holders. Their next opponent will have the same task Czech Republic had, trying to take it from them."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "Spain|England|2026-11-15": {
+  "date": "2026-11-15",
+  "holder": "Spain",
+  "opponent": "England",
+  "outcome": "changed",
+  "headline": "England Beat Spain 3-2 and Take the Belt",
+  "recap": [
+   "England went on the road and left with the belt. They beat Spain 3-2 in a UEFA Nations League match, taking the lineal title from the holder.",
+   "Spain came into the game as belt holders, and the match was close, with the two sides combining for five goals. England scored three to Spain's two and were the team ahead at the final whistle.",
+   "The belt now passes to England, who become the new holder. Spain's turn with the title is over, and the next team to beat England will take it from them."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
  }
 }

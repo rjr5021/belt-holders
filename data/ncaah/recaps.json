@@ -1,0 +1,98 @@
+{
+ "DEN|UAA|2026-10-02": {
+  "date": "2026-10-02",
+  "holder": "DEN",
+  "opponent": "UAA",
+  "outcome": "retained",
+  "headline": "Denver Routs Alaska Anchorage 6-2, Keeps the Belt",
+  "recap": [
+   "Denver came into Anchorage holding the belt and left still holding it, beating Alaska Anchorage 6-2 in a game with the title on the line. Denver scored six goals to Alaska Anchorage's two, a margin that left little doubt about where the belt belonged.",
+   "Alaska Anchorage had the chance to take the lineal championship by beating the holder, but could not get past Denver. The two goals were not enough to keep pace with Denver's scoring.",
+   "For the belt, nothing changes hands. Denver stays on top of the lineal chain with another defense in the books, and Alaska Anchorage will have to wait for another shot at the champion."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "DEN|UAA|2026-10-03": {
+  "date": "2026-10-03",
+  "holder": "DEN",
+  "opponent": "UAA",
+  "outcome": "retained",
+  "headline": "Denver Beats Alaska Anchorage 4-1, Keeps the Belt",
+  "recap": [
+   "Denver went on the road and took care of business, beating Alaska Anchorage 4-1 with the lineal belt on the line. Denver came in as the holder and left as the holder.",
+   "The Pioneers scored four times to the Seawolves' one, a three-goal margin that left little doubt about who owned the night. Alaska Anchorage had the chance to take the belt by beating the champion, but could not get it done.",
+   "The belt stays with Denver, and Alaska Anchorage will have to wait for another shot at the title. Whoever faces Denver next will have a shot at taking it."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "DEN|MICH|2026-10-16": {
+  "date": "2026-10-16",
+  "holder": "DEN",
+  "opponent": "MICH",
+  "outcome": "changed",
+  "headline": "Michigan Beats Denver 4-1 on the Road, Takes the Belt",
+  "recap": [
+   "Michigan went to Denver and left with the belt. The Wolverines beat the Pioneers 4-1, and because Denver was the holder, the lineal title changes hands.",
+   "Denver came in as the belt holder and had the chance to defend it at home. Michigan scored four times to Denver's one, and the margin was enough to settle the question of who owns the belt.",
+   "With the win, Michigan becomes the new holder. The belt now follows the Wolverines, and the next team to beat them will take it."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "MICH|DEN|2026-10-17": {
+  "date": "2026-10-17",
+  "holder": "MICH",
+  "opponent": "DEN",
+  "outcome": "retained",
+  "headline": "Michigan Edges Denver 4-3 on the Road and Keeps the Belt",
+  "recap": [
+   "Michigan went to Denver and left with a 4-3 win, holding onto the lineal championship belt in a one-goal game. The belt was on the line, and the Wolverines were the ones who defended it.",
+   "Denver had a chance to take the belt at home, and the 4-3 final shows how close it came. Michigan was able to hold off the challenge and avoid giving the belt up.",
+   "The belt stays with Michigan, who added another win to their time as holder. The next challenger will have to beat them to take it."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "MICH|WMU|2026-10-23": {
+  "date": "2026-10-23",
+  "holder": "MICH",
+  "opponent": "WMU",
+  "outcome": "retained",
+  "headline": "Michigan Edges Western Michigan 3-2, Keeps the Belt",
+  "recap": [
+   "Michigan held onto the lineal belt with a 3-2 win over Western Michigan. The Wolverines were the holders coming in, and they did what a champion has to do: they beat the challenger.",
+   "Western Michigan came in with a chance to take the belt and finished one goal short at 2-3. A single-goal margin was all that separated the two teams, so the belt stayed where it started.",
+   "For the belt, nothing changes hands. Michigan remains the lineal NCAA Hockey champion and will wait for the next team to try to take it."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "MICH|OSU|2026-10-31": {
+  "date": "2026-10-31",
+  "holder": "MICH",
+  "opponent": "OSU",
+  "outcome": "changed",
+  "headline": "Ohio State beats Michigan 5-2 and takes the belt",
+  "recap": [
+   "Ohio State took the belt on home ice, beating Michigan 5-2 in a game with the lineal title on the line. Michigan came in as the holder and left without it.",
+   "The Buckeyes finished with a three-goal margin over the Wolverines, and the win moves the belt to Columbus. Under the lineal rules, the title passes to whoever beats the holder, and Ohio State did that decisively.",
+   "Michigan will now have to win the belt back by beating Ohio State, the new holder. Until someone does, it belongs to the Buckeyes."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ }
+}

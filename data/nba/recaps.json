@@ -1,0 +1,458 @@
+{
+ "NYK|PHI|2026-10-20": {
+  "date": "2026-10-20",
+  "holder": "NYK",
+  "opponent": "PHI",
+  "outcome": "changed",
+  "headline": "76ers Beat Knicks at the Garden and Take the Belt",
+  "recap": [
+   "Philadelphia went into Madison Square Garden and left with the belt, beating the New York Knicks 106-100. Because the Knicks held the belt coming in, the 76ers' win moves it to Philadelphia.",
+   "New York led early, taking the first quarter 25-23 and stretching it with a 33-31 second quarter. The 76ers won the third quarter 29-18, which turned the game around. The Knicks outscored Philadelphia 24-23 in the fourth, but it was not enough to close the gap.",
+   "Tyrese Maxey led Philadelphia with 28 points. Joel Embiid grabbed 11 rebounds and LeBron James handed out 7 assists. For New York, Jalen Brunson scored 21 points and Andre Drummond had 14 rebounds and 4 assists. The belt now belongs to the 76ers, and the next team to beat them will take it."
+  ],
+  "leaders": [
+   {
+    "team": "NYK",
+    "category": "Points",
+    "player": "Jalen Brunson",
+    "line": "21"
+   },
+   {
+    "team": "NYK",
+    "category": "Assists",
+    "player": "Andre Drummond",
+    "line": "4"
+   },
+   {
+    "team": "NYK",
+    "category": "Rebounds",
+    "player": "Andre Drummond",
+    "line": "14"
+   },
+   {
+    "team": "PHI",
+    "category": "Points",
+    "player": "Tyrese Maxey",
+    "line": "28"
+   },
+   {
+    "team": "PHI",
+    "category": "Assists",
+    "player": "LeBron James",
+    "line": "7"
+   },
+   {
+    "team": "PHI",
+    "category": "Rebounds",
+    "player": "Joel Embiid",
+    "line": "11"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "New York Knicks",
+    "home_away": "home",
+    "periods": [
+     "25",
+     "33",
+     "18",
+     "24"
+    ],
+    "score": "100"
+   },
+   {
+    "team": "Philadelphia 76ers",
+    "home_away": "away",
+    "periods": [
+     "23",
+     "31",
+     "29",
+     "23"
+    ],
+    "score": "106"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "PHI|CLE|2026-10-22": {
+  "date": "2026-10-22",
+  "holder": "PHI",
+  "opponent": "CLE",
+  "outcome": "retained",
+  "headline": "76ers Rally Past Cavaliers 114-106 to Keep the Belt",
+  "recap": [
+   "Philadelphia entered as belt holder and left with it still in hand, beating Cleveland 114-106 at Xfinity Mobile Arena. The 76ers had a rough start, getting outscored 35-18 in the first quarter and 69-45 over the first two periods combined, but they never let the Cavaliers run away with it.",
+   "The comeback was built in the second half. Philadelphia scored 37 in the third and 32 in the fourth, while Cleveland managed just 21 and 16. Tyrese Maxey led the way with 32 points and 6 assists, and LeBron James grabbed 10 rebounds for the 76ers.",
+   "Cleveland got 32 points and 10 rebounds from Donovan Mitchell, plus 5 assists from James Harden, but the offense dried up late. The loss means the Cavaliers' challenge falls short, and the belt stays in Philadelphia."
+  ],
+  "leaders": [
+   {
+    "team": "PHI",
+    "category": "Points",
+    "player": "Tyrese Maxey",
+    "line": "32"
+   },
+   {
+    "team": "PHI",
+    "category": "Assists",
+    "player": "Tyrese Maxey",
+    "line": "6"
+   },
+   {
+    "team": "PHI",
+    "category": "Rebounds",
+    "player": "LeBron James",
+    "line": "10"
+   },
+   {
+    "team": "CLE",
+    "category": "Points",
+    "player": "Donovan Mitchell",
+    "line": "32"
+   },
+   {
+    "team": "CLE",
+    "category": "Assists",
+    "player": "James Harden",
+    "line": "5"
+   },
+   {
+    "team": "CLE",
+    "category": "Rebounds",
+    "player": "Donovan Mitchell",
+    "line": "10"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Philadelphia 76ers",
+    "home_away": "home",
+    "periods": [
+     "18",
+     "27",
+     "37",
+     "32"
+    ],
+    "score": "114"
+   },
+   {
+    "team": "Cleveland Cavaliers",
+    "home_away": "away",
+    "periods": [
+     "35",
+     "34",
+     "21",
+     "16"
+    ],
+    "score": "106"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "PHI|MIL|2026-10-24": {
+  "date": "2026-10-24",
+  "holder": "PHI",
+  "opponent": "MIL",
+  "outcome": "retained",
+  "headline": "76ers Beat Bucks 127-116 and Keep the Belt in Philadelphia",
+  "recap": [
+   "Philadelphia held onto the belt with a 127-116 win over Milwaukee at Xfinity Mobile Arena. The 76ers raced out to a 34-25 first-quarter lead, and though the Bucks won the second quarter 35-30, Philadelphia kept control by taking the third 33-27 and the fourth 30-29.",
+   "Joel Embiid led the way with 28 points and 10 assists. VJ Edgecombe added 13 rebounds to lead Philadelphia on the glass. For Milwaukee, Jaime Jaquez Jr. scored 21 points and handed out 4 assists, and Kel'el Ware matched Edgecombe with 13 rebounds.",
+   "The Bucks came in as challengers and left without the title. The belt stays with the 76ers, and the next challenger will have to go through Philadelphia to take it."
+  ],
+  "leaders": [
+   {
+    "team": "PHI",
+    "category": "Points",
+    "player": "Joel Embiid",
+    "line": "28"
+   },
+   {
+    "team": "PHI",
+    "category": "Assists",
+    "player": "Joel Embiid",
+    "line": "10"
+   },
+   {
+    "team": "PHI",
+    "category": "Rebounds",
+    "player": "VJ Edgecombe",
+    "line": "13"
+   },
+   {
+    "team": "MIL",
+    "category": "Points",
+    "player": "Jaime Jaquez Jr.",
+    "line": "21"
+   },
+   {
+    "team": "MIL",
+    "category": "Assists",
+    "player": "Jaime Jaquez Jr.",
+    "line": "4"
+   },
+   {
+    "team": "MIL",
+    "category": "Rebounds",
+    "player": "Kel'el Ware",
+    "line": "13"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Philadelphia 76ers",
+    "home_away": "home",
+    "periods": [
+     "34",
+     "30",
+     "33",
+     "30"
+    ],
+    "score": "127"
+   },
+   {
+    "team": "Milwaukee Bucks",
+    "home_away": "away",
+    "periods": [
+     "25",
+     "35",
+     "27",
+     "29"
+    ],
+    "score": "116"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "PHI|DET|2026-10-25": {
+  "date": "2026-10-25",
+  "holder": "PHI",
+  "opponent": "DET",
+  "outcome": "changed",
+  "headline": "Pistons Beat 76ers 106-93 and Take the Belt in Philadelphia",
+  "recap": [
+   "Detroit arrived at Xfinity Mobile Arena as the challenger and left as the belt holder. The Pistons beat the Philadelphia 76ers 106-93, taking the lineal championship from the home team.",
+   "The game was largely decided in the first quarter. Detroit scored 34 points to Philadelphia's 22 and never gave that lead back. The Pistons then matched the 76ers 22-22 in the second and outscored them 23-25 and 27-24 over the final two periods, so the margin held at the finish.",
+   "Cade Cunningham led Detroit with 26 points and 8 assists, and John Collins grabbed 11 rebounds. For Philadelphia, Tyrese Maxey scored 29 points, Adem Bona pulled down 13 rebounds, and LeBron James had 5 assists, but it was not enough. The belt now goes to Detroit, and the 76ers will have to win it back."
+  ],
+  "leaders": [
+   {
+    "team": "PHI",
+    "category": "Points",
+    "player": "Tyrese Maxey",
+    "line": "29"
+   },
+   {
+    "team": "PHI",
+    "category": "Assists",
+    "player": "LeBron James",
+    "line": "5"
+   },
+   {
+    "team": "PHI",
+    "category": "Rebounds",
+    "player": "Adem Bona",
+    "line": "13"
+   },
+   {
+    "team": "DET",
+    "category": "Points",
+    "player": "Cade Cunningham",
+    "line": "26"
+   },
+   {
+    "team": "DET",
+    "category": "Assists",
+    "player": "Cade Cunningham",
+    "line": "8"
+   },
+   {
+    "team": "DET",
+    "category": "Rebounds",
+    "player": "John Collins",
+    "line": "11"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Philadelphia 76ers",
+    "home_away": "home",
+    "periods": [
+     "22",
+     "22",
+     "25",
+     "24"
+    ],
+    "score": "93"
+   },
+   {
+    "team": "Detroit Pistons",
+    "home_away": "away",
+    "periods": [
+     "34",
+     "22",
+     "23",
+     "27"
+    ],
+    "score": "106"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "DET|NYK|2026-10-27": {
+  "date": "2026-10-27",
+  "holder": "DET",
+  "opponent": "NYK",
+  "outcome": "changed",
+  "headline": "Knicks Beat Pistons 111-97 at the Garden, Take the Belt",
+  "recap": [
+   "The New York Knicks took the belt from the Detroit Pistons with a 111-97 win at Madison Square Garden. The Pistons held the belt coming in, but they could not keep it.",
+   "Detroit got off to a fast start and led 38-25 after the first quarter. The game turned in the middle quarters. New York won the second 26-12 and then the third 37-13, a 63-25 run across the two periods that flipped the game. Detroit won the fourth 34-23, but the Knicks were already too far ahead.",
+   "Karl-Anthony Towns led New York with 27 points and 20 rebounds, and Jalen Brunson added 7 assists. For Detroit, Paul Reed had 22 points and 9 rebounds, and Cade Cunningham handed out 8 assists. The belt now goes to New York, and the next team to beat the Knicks will take it from them."
+  ],
+  "leaders": [
+   {
+    "team": "NYK",
+    "category": "Points",
+    "player": "Karl-Anthony Towns",
+    "line": "27"
+   },
+   {
+    "team": "NYK",
+    "category": "Assists",
+    "player": "Jalen Brunson",
+    "line": "7"
+   },
+   {
+    "team": "NYK",
+    "category": "Rebounds",
+    "player": "Karl-Anthony Towns",
+    "line": "20"
+   },
+   {
+    "team": "DET",
+    "category": "Points",
+    "player": "Paul Reed",
+    "line": "22"
+   },
+   {
+    "team": "DET",
+    "category": "Assists",
+    "player": "Cade Cunningham",
+    "line": "8"
+   },
+   {
+    "team": "DET",
+    "category": "Rebounds",
+    "player": "Paul Reed",
+    "line": "9"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "New York Knicks",
+    "home_away": "home",
+    "periods": [
+     "25",
+     "26",
+     "37",
+     "23"
+    ],
+    "score": "111"
+   },
+   {
+    "team": "Detroit Pistons",
+    "home_away": "away",
+    "periods": [
+     "38",
+     "12",
+     "13",
+     "34"
+    ],
+    "score": "97"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "NYK|CHI|2026-10-28": {
+  "date": "2026-10-28",
+  "holder": "NYK",
+  "opponent": "CHI",
+  "outcome": "retained",
+  "headline": "Knicks Rally Past Bulls in Chicago, Keep the Belt",
+  "recap": [
+   "The New York Knicks held onto the lineal belt with a 133-127 win over the Chicago Bulls at the United Center. As the holder, New York turned back the challenger and extended its reign.",
+   "Chicago led early, taking the first quarter 33-34 on the scoreboard only narrowly behind, then won the second 29-22 to build an edge at the half. The Bulls stayed ahead through a 34-34 third. New York saved its best for the fourth, outscoring Chicago 43-31 to flip the game and finish the job.",
+   "Jalen Brunson led the Knicks with 38 points, Karl-Anthony Towns grabbed 13 rebounds, and Tyler Kolek dished 9 assists. For Chicago, Norman Powell scored 30, Josh Giddey had 11 assists, and Jalen Smith pulled down 11 rebounds, but it was not enough. The belt stays with New York, and Chicago will have to chase it again."
+  ],
+  "leaders": [
+   {
+    "team": "CHI",
+    "category": "Points",
+    "player": "Norman Powell",
+    "line": "30"
+   },
+   {
+    "team": "CHI",
+    "category": "Assists",
+    "player": "Josh Giddey",
+    "line": "11"
+   },
+   {
+    "team": "CHI",
+    "category": "Rebounds",
+    "player": "Jalen Smith",
+    "line": "11"
+   },
+   {
+    "team": "NYK",
+    "category": "Points",
+    "player": "Jalen Brunson",
+    "line": "38"
+   },
+   {
+    "team": "NYK",
+    "category": "Assists",
+    "player": "Tyler Kolek",
+    "line": "9"
+   },
+   {
+    "team": "NYK",
+    "category": "Rebounds",
+    "player": "Karl-Anthony Towns",
+    "line": "13"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Chicago Bulls",
+    "home_away": "home",
+    "periods": [
+     "33",
+     "29",
+     "34",
+     "31"
+    ],
+    "score": "127"
+   },
+   {
+    "team": "New York Knicks",
+    "home_away": "away",
+    "periods": [
+     "34",
+     "22",
+     "34",
+     "43"
+    ],
+    "score": "133"
+   }
+  ],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ }
+}

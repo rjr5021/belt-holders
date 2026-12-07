@@ -1,0 +1,98 @@
+{
+ "MTY|ATE|2026-09-25": {
+  "date": "2026-09-25",
+  "holder": "MTY",
+  "opponent": "ATE",
+  "outcome": "changed",
+  "headline": "Atlante Beat Monterrey 4-2 and Take the Belt",
+  "recap": [
+   "Atlante took the belt with a 4-2 win over Monterrey at home. Monterrey came in as the holder, and Atlante scored four goals to take the title from them.",
+   "Monterrey scored twice, but that was not enough to keep up with Atlante. The final score shows Atlante finishing with a two-goal margin.",
+   "Under the lineal rules, the belt goes to whoever beats the holder, so it now passes from Monterrey to Atlante. Atlante is the new holder, and the next team to beat them will take it."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "ATE|QRO|2026-10-10": {
+  "date": "2026-10-10",
+  "holder": "ATE",
+  "opponent": "QRO",
+  "outcome": "changed",
+  "headline": "Quer\u00e9taro beat Atlante 2-0 and take the Liga MX belt",
+  "recap": [
+   "Quer\u00e9taro hosted Atlante with the lineal Liga MX belt on the line and won 2-0. Atlante, the holder, was held scoreless and could not keep the belt.",
+   "Because the belt passes to whoever beats the holder, Quer\u00e9taro now holds it. Atlante's time as the holder ends with this loss.",
+   "Quer\u00e9taro is the new holder and will have to defend the belt against its next opponent. Anyone who beats it will take the belt."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "QRO|SAN|2026-10-17": {
+  "date": "2026-10-17",
+  "holder": "QRO",
+  "opponent": "SAN",
+  "outcome": "changed",
+  "headline": "Santos Laguna Rout Quer\u00e9taro 5-0 and Take the Belt",
+  "recap": [
+   "Santos Laguna took the Liga MX belt in dominant fashion, beating Quer\u00e9taro 5-0 in a game that was never close on the scoreboard. Quer\u00e9taro came in as the holder and went home with nothing, shut out while Santos Laguna scored five.",
+   "Because the belt passes to whoever beats the holder, the result moves the championship straight to Santos Laguna. Quer\u00e9taro's time as holder ends with the most lopsided kind of defeat.",
+   "Santos Laguna now holds the belt and will carry it into its next game, where the next challenger will have a chance to take it."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "SAN|PUM|2026-10-21": {
+  "date": "2026-10-21",
+  "holder": "SAN",
+  "opponent": "PUM",
+  "outcome": "retained",
+  "headline": "Santos Laguna Blank Pumas UNAM 2-0, Keep the Belt",
+  "recap": [
+   "Santos Laguna defended the lineal belt at home, beating Pumas UNAM 2-0. Pumas arrived as the challenger looking to take the belt, but they left Santos Laguna's ground without a goal and without the title.",
+   "The belt was on the line, and the result was clear-cut. Santos Laguna held the belt coming in, and the shutout means it stays with them. Pumas UNAM's attempt to claim the belt ended with nothing to show for it.",
+   "For the lineal chain, nothing changes at the top: Santos Laguna remain the holder. They now wait to see who comes next to try to take the belt from them."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "SAN|TIJ|2026-10-25": {
+  "date": "2026-10-25",
+  "holder": "SAN",
+  "opponent": "TIJ",
+  "outcome": "changed",
+  "headline": "Tijuana Beats Santos Laguna 4-1 and Takes the Belt",
+  "recap": [
+   "Tijuana took the belt with a 4-1 win over Santos Laguna at home. Santos Laguna came in as the holder, but Tijuana scored four times and ended its reign.",
+   "The scoreline shows a clear result. Tijuana outscored Santos Laguna by three goals, and the visitors could manage only one of their own.",
+   "The belt now goes to Tijuana, who hold it until someone else beats them. Santos Laguna must win it back by beating whoever holds it next."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ },
+ "TIJ|AME|2026-10-28": {
+  "date": "2026-10-28",
+  "holder": "TIJ",
+  "opponent": "AME",
+  "outcome": "retained (tie)",
+  "headline": "Tijuana Draws Club Am\u00e9rica 1-1 and Keeps the Belt",
+  "recap": [
+   "Tijuana went to Club Am\u00e9rica with the belt and left with it still in hand. The two sides finished 1-1, and nobody took the title.",
+   "A lineal belt only changes hands when the holder loses, so the draw meant Tijuana kept it. Club Am\u00e9rica had the chance to take it at home and could not get the win.",
+   "Tijuana remains the holder and will carry the belt into its next game. Club Am\u00e9rica will have to wait for another shot at it."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-07",
+  "model": "claude-sonnet-5-5"
+ }
+}
