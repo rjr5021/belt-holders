@@ -1278,5 +1278,453 @@
   ],
   "written": "2026-12-08",
   "model": "claude-sonnet-5-5"
+ },
+ "CBJ|BUF|2026-11-06": {
+  "date": "2026-11-06",
+  "holder": "CBJ",
+  "opponent": "BUF",
+  "outcome": "changed",
+  "headline": "Sabres Beat Blue Jackets 5-2 at KeyBank Center, Take the Belt",
+  "recap": [
+   "The Buffalo Sabres took the belt from the Columbus Blue Jackets with a 5-2 win at KeyBank Center. Columbus scored first, taking a 1-0 edge in the opening period, but Buffalo answered with two goals in the first and then added three more in the second to take control.",
+   "Josh Norris led the Sabres with two goals, and Owen Power set up three scores to finish with three points. Kent Johnson was the Blue Jackets' best player, scoring a goal and adding an assist for two points. Columbus got one more goal in the third period, but Buffalo never gave the lead back.",
+   "The belt now belongs to Buffalo, which beat the holder to claim it. Columbus loses the title, and the Sabres now have to defend it in their next game."
+  ],
+  "leaders": [
+   {
+    "team": "BUF",
+    "category": "Goals",
+    "player": "Josh Norris",
+    "line": "2"
+   },
+   {
+    "team": "BUF",
+    "category": "Assists",
+    "player": "Owen Power",
+    "line": "3"
+   },
+   {
+    "team": "BUF",
+    "category": "Points",
+    "player": "Owen Power",
+    "line": "3"
+   },
+   {
+    "team": "CBJ",
+    "category": "Goals",
+    "player": "Kent Johnson",
+    "line": "1"
+   },
+   {
+    "team": "CBJ",
+    "category": "Assists",
+    "player": "Kent Johnson",
+    "line": "1"
+   },
+   {
+    "team": "CBJ",
+    "category": "Points",
+    "player": "Kent Johnson",
+    "line": "2"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Buffalo Sabres",
+    "home_away": "home",
+    "periods": [
+     "2",
+     "3",
+     "0"
+    ],
+    "score": "5"
+   },
+   {
+    "team": "Columbus Blue Jackets",
+    "home_away": "away",
+    "periods": [
+     "1",
+     "0",
+     "1"
+    ],
+    "score": "2"
+   }
+  ],
+  "written": "2026-12-08",
+  "model": "claude-sonnet-5-5"
+ },
+ "BUF|VGK|2026-11-08": {
+  "date": "2026-11-08",
+  "holder": "BUF",
+  "opponent": "VGK",
+  "outcome": "changed",
+  "headline": "Golden Knights Beat Sabres 4-1 and Take the Belt",
+  "recap": [
+   "The Vegas Golden Knights went into KeyBank Center and left with the belt, beating the Buffalo Sabres 4-1. As the challenger, Vegas took the title from Buffalo with a solid road win.",
+   "The game was scoreless through the first period. Vegas then scored twice in the second and twice more in the third. Tomas Hertl led the way with two goals, and Ivan Barbashev added two assists.",
+   "Buffalo got on the board only in the third period, when Beck Malenstyn scored with an assist from Mattias Samuelsson. By then Vegas was in control. The belt now moves to Vegas, and Buffalo will have to beat the Golden Knights to win it back."
+  ],
+  "leaders": [
+   {
+    "team": "BUF",
+    "category": "Goals",
+    "player": "Beck Malenstyn",
+    "line": "1"
+   },
+   {
+    "team": "BUF",
+    "category": "Assists",
+    "player": "Mattias Samuelsson",
+    "line": "1"
+   },
+   {
+    "team": "BUF",
+    "category": "Points",
+    "player": "Beck Malenstyn",
+    "line": "1"
+   },
+   {
+    "team": "VGK",
+    "category": "Goals",
+    "player": "Tomas Hertl",
+    "line": "2"
+   },
+   {
+    "team": "VGK",
+    "category": "Assists",
+    "player": "Ivan Barbashev",
+    "line": "2"
+   },
+   {
+    "team": "VGK",
+    "category": "Points",
+    "player": "Tomas Hertl",
+    "line": "2"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Buffalo Sabres",
+    "home_away": "home",
+    "periods": [
+     "0",
+     "0",
+     "1"
+    ],
+    "score": "1"
+   },
+   {
+    "team": "Vegas Golden Knights",
+    "home_away": "away",
+    "periods": [
+     "0",
+     "2",
+     "2"
+    ],
+    "score": "4"
+   }
+  ],
+  "written": "2026-12-08",
+  "model": "claude-sonnet-5-5"
+ },
+ "VGK|UTA|2026-11-11": {
+  "date": "2026-11-11",
+  "holder": "VGK",
+  "opponent": "UTA",
+  "outcome": "retained",
+  "headline": "Golden Knights Beat Mammoth 5-3, Keep the Belt at T-Mobile Arena",
+  "recap": [
+   "The Vegas Golden Knights held onto the lineal belt with a 5-3 win over the Utah Mammoth at T-Mobile Arena. Utah came in as the challenger but could not take the title from the holder.",
+   "The game was tied 1-1 after the first period. Vegas took control in the second with a three-goal period to Utah's one. Utah scored again in the third, but Vegas answered with a goal of its own to close out the win.",
+   "Ivan Barbashev scored twice for Vegas. Mitch Marner had three assists, and Victor Olofsson led the team with three points. For Utah, Jack McBain had a goal and two assists for three points, but it was not enough. The belt stays in Vegas."
+  ],
+  "leaders": [
+   {
+    "team": "VGK",
+    "category": "Goals",
+    "player": "Ivan Barbashev",
+    "line": "2"
+   },
+   {
+    "team": "VGK",
+    "category": "Assists",
+    "player": "Mitch Marner",
+    "line": "3"
+   },
+   {
+    "team": "VGK",
+    "category": "Points",
+    "player": "Victor Olofsson",
+    "line": "3"
+   },
+   {
+    "team": "UTA",
+    "category": "Goals",
+    "player": "Jack McBain",
+    "line": "1"
+   },
+   {
+    "team": "UTA",
+    "category": "Assists",
+    "player": "Jack McBain",
+    "line": "2"
+   },
+   {
+    "team": "UTA",
+    "category": "Points",
+    "player": "Jack McBain",
+    "line": "3"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Vegas Golden Knights",
+    "home_away": "home",
+    "periods": [
+     "1",
+     "3",
+     "1"
+    ],
+    "score": "5"
+   },
+   {
+    "team": "Utah Mammoth",
+    "home_away": "away",
+    "periods": [
+     "1",
+     "1",
+     "1"
+    ],
+    "score": "3"
+   }
+  ],
+  "written": "2026-12-08",
+  "model": "claude-sonnet-5-5"
+ },
+ "VGK|NSH|2026-11-13": {
+  "date": "2026-11-13",
+  "holder": "VGK",
+  "opponent": "NSH",
+  "outcome": "changed",
+  "headline": "Predators Beat Golden Knights in Shootout, Take the Belt",
+  "recap": [
+   "The Nashville Predators took the belt from the Vegas Golden Knights with a 3-2 shootout win at T-Mobile Arena. Vegas held the belt coming in, and Nashville left with it.",
+   "The teams traded goals early. Both scored in the first period, and Vegas went up 2-1 with a goal in the second. Nashville tied it in the third, and neither side scored in overtime, so the game went to a shootout. Nashville won it there.",
+   "Ryan O'Reilly led Nashville with 2 goals, and Steven Stamkos added an assist. For Vegas, Victor Olofsson scored a goal and Parker Wotherspoon had an assist. The belt now belongs to Nashville, and the next team to beat the Predators will take it from them."
+  ],
+  "leaders": [
+   {
+    "team": "VGK",
+    "category": "Goals",
+    "player": "Victor Olofsson",
+    "line": "1"
+   },
+   {
+    "team": "VGK",
+    "category": "Assists",
+    "player": "Parker Wotherspoon",
+    "line": "1"
+   },
+   {
+    "team": "VGK",
+    "category": "Points",
+    "player": "Victor Olofsson",
+    "line": "1"
+   },
+   {
+    "team": "NSH",
+    "category": "Goals",
+    "player": "Ryan O'Reilly",
+    "line": "2"
+   },
+   {
+    "team": "NSH",
+    "category": "Assists",
+    "player": "Steven Stamkos",
+    "line": "1"
+   },
+   {
+    "team": "NSH",
+    "category": "Points",
+    "player": "Ryan O'Reilly",
+    "line": "2"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Vegas Golden Knights",
+    "home_away": "home",
+    "periods": [
+     "1",
+     "1",
+     "0",
+     "0",
+     "0"
+    ],
+    "score": "2"
+   },
+   {
+    "team": "Nashville Predators",
+    "home_away": "away",
+    "periods": [
+     "1",
+     "0",
+     "1",
+     "0",
+     "1"
+    ],
+    "score": "3"
+   }
+  ],
+  "written": "2026-12-08",
+  "model": "claude-sonnet-5-5"
+ },
+ "NSH|SJS|2026-11-15": {
+  "date": "2026-11-15",
+  "holder": "NSH",
+  "opponent": "SJS",
+  "outcome": "changed",
+  "headline": "Sharks Beat Predators 4-2 at SAP Center, Take the Belt",
+  "recap": [
+   "The San Jose Sharks took the belt from the Nashville Predators with a 4-2 win at SAP Center at San Jose. The Predators came in as holders, and the Sharks now take over the lineal title.",
+   "San Jose built its lead early, scoring twice in the first period to go up 2-0 while holding Nashville off the board. The Predators answered with a goal in the second, and the Sharks added one of their own to lead 3-1 after two. Each team scored once in the third, and San Jose closed it out 4-2.",
+   "Will Smith led the way for the Sharks with a goal and two assists for three points. For Nashville, Nils Hoglander scored, Filip Forsberg had an assist, and Steven Stamkos picked up a point, but it was not enough to keep the belt. San Jose now holds it, and the next challenger will have to go through the Sharks."
+  ],
+  "leaders": [
+   {
+    "team": "SJS",
+    "category": "Goals",
+    "player": "Will Smith",
+    "line": "1"
+   },
+   {
+    "team": "SJS",
+    "category": "Assists",
+    "player": "Will Smith",
+    "line": "2"
+   },
+   {
+    "team": "SJS",
+    "category": "Points",
+    "player": "Will Smith",
+    "line": "3"
+   },
+   {
+    "team": "NSH",
+    "category": "Goals",
+    "player": "Nils Hoglander",
+    "line": "1"
+   },
+   {
+    "team": "NSH",
+    "category": "Assists",
+    "player": "Filip Forsberg",
+    "line": "1"
+   },
+   {
+    "team": "NSH",
+    "category": "Points",
+    "player": "Steven Stamkos",
+    "line": "1"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "San Jose Sharks",
+    "home_away": "home",
+    "periods": [
+     "2",
+     "1",
+     "1"
+    ],
+    "score": "4"
+   },
+   {
+    "team": "Nashville Predators",
+    "home_away": "away",
+    "periods": [
+     "0",
+     "1",
+     "1"
+    ],
+    "score": "2"
+   }
+  ],
+  "written": "2026-12-08",
+  "model": "claude-sonnet-5-5"
+ },
+ "SJS|CGY|2026-11-17": {
+  "date": "2026-11-17",
+  "holder": "SJS",
+  "opponent": "CGY",
+  "outcome": "changed",
+  "headline": "Flames Beat Sharks 5-2 in San Jose, Take the Belt",
+  "recap": [
+   "The Calgary Flames left SAP Center at San Jose with the belt, beating the Sharks 5-2 and taking the title from the home team.",
+   "San Jose scored first and led 1-0 after the opening period, but Calgary answered with two goals in the first to make it 2-1 by the end of the period, then added one in the second. A 2-0 advantage in the middle frame was enough to put the Flames in control. San Jose got one back in the third, but Calgary scored twice in the period to close out the win. Jonathan Castagna led the Flames with two goals, and Ryan Strome added two assists.",
+   "For San Jose, Mason Marchment had a goal and an assist for two points, but the Sharks could not keep pace. The belt now goes to Calgary, which will carry it into its next game as the holder."
+  ],
+  "leaders": [
+   {
+    "team": "SJS",
+    "category": "Goals",
+    "player": "Mason Marchment",
+    "line": "1"
+   },
+   {
+    "team": "SJS",
+    "category": "Assists",
+    "player": "Mason Marchment",
+    "line": "1"
+   },
+   {
+    "team": "SJS",
+    "category": "Points",
+    "player": "Mason Marchment",
+    "line": "2"
+   },
+   {
+    "team": "CGY",
+    "category": "Goals",
+    "player": "Jonathan Castagna",
+    "line": "2"
+   },
+   {
+    "team": "CGY",
+    "category": "Assists",
+    "player": "Ryan Strome",
+    "line": "2"
+   },
+   {
+    "team": "CGY",
+    "category": "Points",
+    "player": "Jonathan Castagna",
+    "line": "2"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "San Jose Sharks",
+    "home_away": "home",
+    "periods": [
+     "1",
+     "0",
+     "1"
+    ],
+    "score": "2"
+   },
+   {
+    "team": "Calgary Flames",
+    "home_away": "away",
+    "periods": [
+     "2",
+     "1",
+     "2"
+    ],
+    "score": "5"
+   }
+  ],
+  "written": "2026-12-08",
+  "model": "claude-sonnet-5-5"
  }
 }

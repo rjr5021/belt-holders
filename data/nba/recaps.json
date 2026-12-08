@@ -1366,5 +1366,461 @@
   ],
   "written": "2026-12-08",
   "model": "claude-sonnet-5-5"
+ },
+ "MIA|OKC|2026-11-22": {
+  "date": "2026-11-22",
+  "holder": "MIA",
+  "opponent": "OKC",
+  "outcome": "retained",
+  "headline": "Heat Beat Thunder 123-113, Keep the Belt at Kaseya Center",
+  "recap": [
+   "Miami Heat held onto the lineal belt with a 123-113 win over the Oklahoma City Thunder at Kaseya Center. The Heat came out fast, scoring 36 in the first quarter against Oklahoma City's 24, and that early cushion shaped the rest of the night.",
+   "Bam Adebayo drove the win with a triple-double: 24 points, 15 rebounds and 12 assists. Miami added 31 in the second, 28 in the third and 28 in the fourth. Oklahoma City stayed within reach, outscoring Miami 33-28 in the final quarter, but never erased the opening deficit. Bennett Stirtz led the Thunder with 21 points and 5 assists, and Isaiah Hartenstein grabbed 8 rebounds.",
+   "For the belt, nothing changes hands. Miami beat the challenger and stays the lineal champion, and the next team that wants the belt will have to beat the Heat to take it."
+  ],
+  "leaders": [
+   {
+    "team": "MIA",
+    "category": "Points",
+    "player": "Bam Adebayo",
+    "line": "24"
+   },
+   {
+    "team": "MIA",
+    "category": "Assists",
+    "player": "Bam Adebayo",
+    "line": "12"
+   },
+   {
+    "team": "MIA",
+    "category": "Rebounds",
+    "player": "Bam Adebayo",
+    "line": "15"
+   },
+   {
+    "team": "OKC",
+    "category": "Points",
+    "player": "Bennett Stirtz",
+    "line": "21"
+   },
+   {
+    "team": "OKC",
+    "category": "Assists",
+    "player": "Bennett Stirtz",
+    "line": "5"
+   },
+   {
+    "team": "OKC",
+    "category": "Rebounds",
+    "player": "Isaiah Hartenstein",
+    "line": "8"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Miami Heat",
+    "home_away": "home",
+    "periods": [
+     "36",
+     "31",
+     "28",
+     "28"
+    ],
+    "score": "123"
+   },
+   {
+    "team": "Oklahoma City Thunder",
+    "home_away": "away",
+    "periods": [
+     "24",
+     "30",
+     "26",
+     "33"
+    ],
+    "score": "113"
+   }
+  ],
+  "written": "2026-12-08",
+  "model": "claude-sonnet-5-5"
+ },
+ "MIA|PHI|2026-11-25": {
+  "date": "2026-11-25",
+  "holder": "MIA",
+  "opponent": "PHI",
+  "outcome": "changed",
+  "headline": "76ers Beat Heat 111-104 and Take the Belt",
+  "recap": [
+   "Philadelphia took the belt at Xfinity Mobile Arena, beating the Miami Heat 111-104. The 76ers won the lineal title by knocking off the holder.",
+   "Miami led after the first quarter, 32-29, but Philadelphia took control in the second, outscoring the Heat 33-21 to build a cushion. The third quarter was even at 28-28. Miami won the fourth 23-21, but it was not enough to close the gap.",
+   "Tyrese Maxey led Philadelphia with 30 points. LeBron James filled the box score with 12 assists and 10 rebounds. For Miami, Giannis Antetokounmpo had 32 points and 14 rebounds, and Davion Mitchell dished out 10 assists. The belt now belongs to the 76ers, and Miami will have to win it back."
+  ],
+  "leaders": [
+   {
+    "team": "PHI",
+    "category": "Points",
+    "player": "Tyrese Maxey",
+    "line": "30"
+   },
+   {
+    "team": "PHI",
+    "category": "Assists",
+    "player": "LeBron James",
+    "line": "12"
+   },
+   {
+    "team": "PHI",
+    "category": "Rebounds",
+    "player": "LeBron James",
+    "line": "10"
+   },
+   {
+    "team": "MIA",
+    "category": "Points",
+    "player": "Giannis Antetokounmpo",
+    "line": "32"
+   },
+   {
+    "team": "MIA",
+    "category": "Assists",
+    "player": "Davion Mitchell",
+    "line": "10"
+   },
+   {
+    "team": "MIA",
+    "category": "Rebounds",
+    "player": "Giannis Antetokounmpo",
+    "line": "14"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Philadelphia 76ers",
+    "home_away": "home",
+    "periods": [
+     "29",
+     "33",
+     "28",
+     "21"
+    ],
+    "score": "111"
+   },
+   {
+    "team": "Miami Heat",
+    "home_away": "away",
+    "periods": [
+     "32",
+     "21",
+     "28",
+     "23"
+    ],
+    "score": "104"
+   }
+  ],
+  "written": "2026-12-08",
+  "model": "claude-sonnet-5-5"
+ },
+ "PHI|IND|2026-11-27": {
+  "date": "2026-11-27",
+  "holder": "PHI",
+  "opponent": "IND",
+  "outcome": "retained",
+  "headline": "76ers Rout Pacers 111-87 in Indiana, Keep the Belt",
+  "recap": [
+   "Philadelphia arrived at Gainbridge Fieldhouse holding the belt and left still holding it, beating the Indiana Pacers 111-87. The 76ers took control early with a 30-22 first quarter and never let the Pacers close the gap.",
+   "Philadelphia led from the start and added 25 in the second and 30 in the third, building a cushion Indiana could not erase. The Pacers outscored the 76ers 29-26 in the fourth, but by then the game was decided. LeBron James paced the 76ers with 21 points, Joel Embiid grabbed 11 rebounds, and VJ Edgecombe dished out 7 assists.",
+   "For Indiana, Jay Huff scored 18 points, Ivica Zubac pulled down 16 rebounds, and Jalen Slawson had 4 assists. It was not enough to take the belt. Philadelphia's lineal title stays put, and the Pacers will have to wait for another shot at the champion."
+  ],
+  "leaders": [
+   {
+    "team": "IND",
+    "category": "Points",
+    "player": "Jay Huff",
+    "line": "18"
+   },
+   {
+    "team": "IND",
+    "category": "Assists",
+    "player": "Jalen Slawson",
+    "line": "4"
+   },
+   {
+    "team": "IND",
+    "category": "Rebounds",
+    "player": "Ivica Zubac",
+    "line": "16"
+   },
+   {
+    "team": "PHI",
+    "category": "Points",
+    "player": "LeBron James",
+    "line": "21"
+   },
+   {
+    "team": "PHI",
+    "category": "Assists",
+    "player": "VJ Edgecombe",
+    "line": "7"
+   },
+   {
+    "team": "PHI",
+    "category": "Rebounds",
+    "player": "Joel Embiid",
+    "line": "11"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Indiana Pacers",
+    "home_away": "home",
+    "periods": [
+     "22",
+     "22",
+     "14",
+     "29"
+    ],
+    "score": "87"
+   },
+   {
+    "team": "Philadelphia 76ers",
+    "home_away": "away",
+    "periods": [
+     "30",
+     "25",
+     "30",
+     "26"
+    ],
+    "score": "111"
+   }
+  ],
+  "written": "2026-12-08",
+  "model": "claude-sonnet-5-5"
+ },
+ "PHI|HOU|2026-11-28": {
+  "date": "2026-11-28",
+  "holder": "PHI",
+  "opponent": "HOU",
+  "outcome": "changed",
+  "headline": "Rockets Rout 76ers 131-93 and Take the Belt",
+  "recap": [
+   "The Houston Rockets took the belt at Toyota Center, beating the Philadelphia 76ers 131-93. Houston won every quarter, and it led from the start with a 36-26 first quarter.",
+   "Alperen Sengun led Houston with 21 points and 7 rebounds. Reed Sheppard added 6 assists. Houston scored 31 in the third and 38 in the fourth while Philadelphia managed only 25 and 18 in those quarters, so the game was never close late.",
+   "Tyrese Maxey had 17 points and 7 assists for Philadelphia, and Rayan Rupert grabbed 7 rebounds. It wasn't enough to keep the belt. The Rockets now hold it, and the next team to beat them will take it."
+  ],
+  "leaders": [
+   {
+    "team": "HOU",
+    "category": "Points",
+    "player": "Alperen Sengun",
+    "line": "21"
+   },
+   {
+    "team": "HOU",
+    "category": "Assists",
+    "player": "Reed Sheppard",
+    "line": "6"
+   },
+   {
+    "team": "HOU",
+    "category": "Rebounds",
+    "player": "Alperen Sengun",
+    "line": "7"
+   },
+   {
+    "team": "PHI",
+    "category": "Points",
+    "player": "Tyrese Maxey",
+    "line": "17"
+   },
+   {
+    "team": "PHI",
+    "category": "Assists",
+    "player": "Tyrese Maxey",
+    "line": "7"
+   },
+   {
+    "team": "PHI",
+    "category": "Rebounds",
+    "player": "Rayan Rupert",
+    "line": "7"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Houston Rockets",
+    "home_away": "home",
+    "periods": [
+     "36",
+     "26",
+     "31",
+     "38"
+    ],
+    "score": "131"
+   },
+   {
+    "team": "Philadelphia 76ers",
+    "home_away": "away",
+    "periods": [
+     "26",
+     "24",
+     "25",
+     "18"
+    ],
+    "score": "93"
+   }
+  ],
+  "written": "2026-12-08",
+  "model": "claude-sonnet-5-5"
+ },
+ "HOU|LAL|2026-11-30": {
+  "date": "2026-11-30",
+  "holder": "HOU",
+  "opponent": "LAL",
+  "outcome": "retained",
+  "headline": "Rockets Beat Lakers 110-105, Keep the Belt in Houston",
+  "recap": [
+   "The Houston Rockets defended the belt at Toyota Center, topping the Los Angeles Lakers 110-105. The Lakers came in as the challenger and left without it.",
+   "The first half was even. Both teams scored 26 in the first quarter, and Los Angeles took the second 28-25 to hold a slim edge at the break. The Lakers also won the third 28-23 on the other side of the ledger? No: Houston took the third 27-23. Houston then won the fourth 32-28, and that closing push decided the game.",
+   "Alperen Sengun led the Rockets with 27 points. Fred VanVleet dished out 10 assists and Jabari Smith Jr. grabbed 11 rebounds. For the Lakers, Luka Doncic had 26 points and 9 assists, and Walker Kessler pulled down 12 rebounds. It was not enough to take the belt, which stays with Houston and the next challenger."
+  ],
+  "leaders": [
+   {
+    "team": "HOU",
+    "category": "Points",
+    "player": "Alperen Sengun",
+    "line": "27"
+   },
+   {
+    "team": "HOU",
+    "category": "Assists",
+    "player": "Fred VanVleet",
+    "line": "10"
+   },
+   {
+    "team": "HOU",
+    "category": "Rebounds",
+    "player": "Jabari Smith Jr.",
+    "line": "11"
+   },
+   {
+    "team": "LAL",
+    "category": "Points",
+    "player": "Luka Doncic",
+    "line": "26"
+   },
+   {
+    "team": "LAL",
+    "category": "Assists",
+    "player": "Luka Doncic",
+    "line": "9"
+   },
+   {
+    "team": "LAL",
+    "category": "Rebounds",
+    "player": "Walker Kessler",
+    "line": "12"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Houston Rockets",
+    "home_away": "home",
+    "periods": [
+     "26",
+     "25",
+     "27",
+     "32"
+    ],
+    "score": "110"
+   },
+   {
+    "team": "Los Angeles Lakers",
+    "home_away": "away",
+    "periods": [
+     "26",
+     "28",
+     "23",
+     "28"
+    ],
+    "score": "105"
+   }
+  ],
+  "written": "2026-12-08",
+  "model": "claude-sonnet-5-5"
+ },
+ "HOU|TOR|2026-12-01": {
+  "date": "2026-12-01",
+  "holder": "HOU",
+  "opponent": "TOR",
+  "outcome": "retained",
+  "headline": "Rockets Hold Off Raptors 119-114 and Keep the Belt in Houston",
+  "recap": [
+   "The Houston Rockets defended the belt at Toyota Center, beating the Toronto Raptors 119-114. Toronto took the first quarter 33-32, but Houston won the second 26-27 only narrowly short, trailing 60-59 at the half. The Rockets then took control with a 32-23 third quarter and went into the fourth up 91-83.",
+   "Toronto pushed back in the fourth, outscoring Houston 31-29, but the comeback fell short. Scottie Barnes did everything he could for the challengers with 39 points and 9 assists, and Jakob Poeltl added 8 rebounds.",
+   "Houston spread the work around. Kevin Durant led the Rockets with 23 points and 9 assists, and Tari Eason grabbed 11 rebounds. The win keeps the belt with Houston, and Toronto's challenge ends without the title."
+  ],
+  "leaders": [
+   {
+    "team": "HOU",
+    "category": "Points",
+    "player": "Kevin Durant",
+    "line": "23"
+   },
+   {
+    "team": "HOU",
+    "category": "Assists",
+    "player": "Kevin Durant",
+    "line": "9"
+   },
+   {
+    "team": "HOU",
+    "category": "Rebounds",
+    "player": "Tari Eason",
+    "line": "11"
+   },
+   {
+    "team": "TOR",
+    "category": "Points",
+    "player": "Scottie Barnes",
+    "line": "39"
+   },
+   {
+    "team": "TOR",
+    "category": "Assists",
+    "player": "Scottie Barnes",
+    "line": "9"
+   },
+   {
+    "team": "TOR",
+    "category": "Rebounds",
+    "player": "Jakob Poeltl",
+    "line": "8"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Houston Rockets",
+    "home_away": "home",
+    "periods": [
+     "32",
+     "26",
+     "32",
+     "29"
+    ],
+    "score": "119"
+   },
+   {
+    "team": "Toronto Raptors",
+    "home_away": "away",
+    "periods": [
+     "33",
+     "27",
+     "23",
+     "31"
+    ],
+    "score": "114"
+   }
+  ],
+  "written": "2026-12-08",
+  "model": "claude-sonnet-5-5"
  }
 }
