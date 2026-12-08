@@ -190,5 +190,21 @@
   "linescore": [],
   "written": "2026-12-07",
   "model": "claude-sonnet-5-5"
+ },
+ "MSU|OSU|2026-12-04": {
+  "date": "2026-12-04",
+  "holder": "MSU",
+  "opponent": "OSU",
+  "outcome": "retained",
+  "headline": "Michigan State Edges Ohio State 5-4 in OT, Keeps the Belt",
+  "recap": [
+   "Michigan State went on the road and left Columbus with a 5-4 overtime win over Ohio State. The belt was on the line, and the Spartans held onto it.",
+   "The game was tight enough that regulation could not settle it. Overtime was needed, and Michigan State was the team that finished it, with the Buckeyes coming up one goal short in a four-goal showing of their own.",
+   "For the belt, nothing changes hands. Michigan State remains the lineal holder, and Ohio State's challenge ends without the title. The next opponent will have to take it from the Spartans."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-08",
+  "model": "claude-sonnet-5-5"
  }
 }

@@ -830,5 +830,453 @@
   ],
   "written": "2026-12-07",
   "model": "claude-sonnet-5-5"
+ },
+ "DAL|NJD|2026-10-27": {
+  "date": "2026-10-27",
+  "holder": "DAL",
+  "opponent": "NJD",
+  "outcome": "changed",
+  "headline": "Devils Rout Stars 5-1 in Dallas, Take the Belt",
+  "recap": [
+   "The New Jersey Devils went into American Airlines Center and left with the belt, beating the Dallas Stars 5-1. Dallas came in as the holder, and New Jersey took the title from them.",
+   "The Devils scored first in the opening period, then pulled away with three goals in the second. Nico Hischier led the way with two goals, and Jack Hughes added an assist. Dallas got on the board in the second period, when Justin Hryckowian scored with Tyler Myers assisting, but the Stars never got closer. New Jersey added one more in the third to finish it.",
+   "The belt now goes to New Jersey, and the Stars will have to beat the Devils to win it back."
+  ],
+  "leaders": [
+   {
+    "team": "DAL",
+    "category": "Goals",
+    "player": "Justin Hryckowian",
+    "line": "1"
+   },
+   {
+    "team": "DAL",
+    "category": "Assists",
+    "player": "Tyler Myers",
+    "line": "1"
+   },
+   {
+    "team": "DAL",
+    "category": "Points",
+    "player": "Justin Hryckowian",
+    "line": "1"
+   },
+   {
+    "team": "NJD",
+    "category": "Goals",
+    "player": "Nico Hischier",
+    "line": "2"
+   },
+   {
+    "team": "NJD",
+    "category": "Assists",
+    "player": "Jack Hughes",
+    "line": "1"
+   },
+   {
+    "team": "NJD",
+    "category": "Points",
+    "player": "Nico Hischier",
+    "line": "2"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Dallas Stars",
+    "home_away": "home",
+    "periods": [
+     "0",
+     "1",
+     "0"
+    ],
+    "score": "1"
+   },
+   {
+    "team": "New Jersey Devils",
+    "home_away": "away",
+    "periods": [
+     "1",
+     "3",
+     "1"
+    ],
+    "score": "5"
+   }
+  ],
+  "written": "2026-12-08",
+  "model": "claude-sonnet-5-5"
+ },
+ "NJD|COL|2026-10-28": {
+  "date": "2026-10-28",
+  "holder": "NJD",
+  "opponent": "COL",
+  "outcome": "changed",
+  "headline": "Avalanche Beat Devils 5-2, Take the Belt With a Big Third Period",
+  "recap": [
+   "The Colorado Avalanche took the belt at Ball Arena, beating the New Jersey Devils 5-2. The Devils came in as holders and struck first with a goal in the opening period. Colorado answered in the second to tie it at 1-1.",
+   "The third period decided it. The Avalanche scored four times and the Devils added only one. Nazem Kadri led Colorado with 2 points, including a goal, and Sam Malinski had 2 assists. Connor Brown scored twice for New Jersey and Cody Glass had an assist, but it wasn't enough to hold off the late surge.",
+   "The belt now moves from New Jersey to Colorado. The Avalanche will carry it into their next game as the lineal champions."
+  ],
+  "leaders": [
+   {
+    "team": "COL",
+    "category": "Goals",
+    "player": "Nazem Kadri",
+    "line": "1"
+   },
+   {
+    "team": "COL",
+    "category": "Assists",
+    "player": "Sam Malinski",
+    "line": "2"
+   },
+   {
+    "team": "COL",
+    "category": "Points",
+    "player": "Nazem Kadri",
+    "line": "2"
+   },
+   {
+    "team": "NJD",
+    "category": "Goals",
+    "player": "Connor Brown",
+    "line": "2"
+   },
+   {
+    "team": "NJD",
+    "category": "Assists",
+    "player": "Cody Glass",
+    "line": "1"
+   },
+   {
+    "team": "NJD",
+    "category": "Points",
+    "player": "Connor Brown",
+    "line": "2"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Colorado Avalanche",
+    "home_away": "home",
+    "periods": [
+     "0",
+     "1",
+     "4"
+    ],
+    "score": "5"
+   },
+   {
+    "team": "New Jersey Devils",
+    "home_away": "away",
+    "periods": [
+     "1",
+     "0",
+     "1"
+    ],
+    "score": "2"
+   }
+  ],
+  "written": "2026-12-08",
+  "model": "claude-sonnet-5-5"
+ },
+ "COL|CGY|2026-10-31": {
+  "date": "2026-10-31",
+  "holder": "COL",
+  "opponent": "CGY",
+  "outcome": "retained",
+  "headline": "Avalanche Beat Flames 5-2, Keep the Belt at Ball Arena",
+  "recap": [
+   "The Colorado Avalanche put the belt on the line at Ball Arena and held onto it, beating the Calgary Flames 5-2. Colorado scored first with a 1-0 lead after the opening period, then took control with a three-goal second period to make it 4-1.",
+   "Cale Makar led the way with four assists, and Artturi Lehkonen scored twice. Calgary got a goal from Joel Farabee and an assist from Zayne Parekh. The Flames scored once in the second and once in the third, but Colorado also added a goal in the third to close it out.",
+   "The win keeps the belt in Colorado for another game. Calgary leaves without it, and the Avalanche stay the team everyone has to beat."
+  ],
+  "leaders": [
+   {
+    "team": "COL",
+    "category": "Goals",
+    "player": "Artturi Lehkonen",
+    "line": "2"
+   },
+   {
+    "team": "COL",
+    "category": "Assists",
+    "player": "Cale Makar",
+    "line": "4"
+   },
+   {
+    "team": "COL",
+    "category": "Points",
+    "player": "Cale Makar",
+    "line": "4"
+   },
+   {
+    "team": "CGY",
+    "category": "Goals",
+    "player": "Joel Farabee",
+    "line": "1"
+   },
+   {
+    "team": "CGY",
+    "category": "Assists",
+    "player": "Zayne Parekh",
+    "line": "1"
+   },
+   {
+    "team": "CGY",
+    "category": "Points",
+    "player": "Joel Farabee",
+    "line": "1"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Colorado Avalanche",
+    "home_away": "home",
+    "periods": [
+     "1",
+     "3",
+     "1"
+    ],
+    "score": "5"
+   },
+   {
+    "team": "Calgary Flames",
+    "home_away": "away",
+    "periods": [
+     "0",
+     "1",
+     "1"
+    ],
+    "score": "2"
+   }
+  ],
+  "written": "2026-12-08",
+  "model": "claude-sonnet-5-5"
+ },
+ "COL|CHI|2026-11-02": {
+  "date": "2026-11-02",
+  "holder": "COL",
+  "opponent": "CHI",
+  "outcome": "retained",
+  "headline": "Avalanche Beat Blackhawks 5-2, Keep the Belt",
+  "recap": [
+   "Colorado arrived at the United Center holding the belt and left still holding it, beating Chicago 5-2. The Blackhawks came out strong and led 2-0 after the first period, but the Avalanche tied it before the period ended, scoring twice to make it 2-2.",
+   "Colorado took over from there. The Avalanche scored twice in the second period and once more in the third, while Chicago did not score again after the opening period. Jaden Schwartz scored two goals for Colorado, T.J. Hughes added two assists, and Nazem Kadri led the team with two points.",
+   "For Chicago, Wyatt Kaiser had a goal and Ryan Donato had an assist, but it was not enough to take the belt. The Blackhawks fell short in their bid to claim it, and Colorado's reign continues with another defense in the books."
+  ],
+  "leaders": [
+   {
+    "team": "CHI",
+    "category": "Goals",
+    "player": "Wyatt Kaiser",
+    "line": "1"
+   },
+   {
+    "team": "CHI",
+    "category": "Assists",
+    "player": "Ryan Donato",
+    "line": "1"
+   },
+   {
+    "team": "CHI",
+    "category": "Points",
+    "player": "Wyatt Kaiser",
+    "line": "1"
+   },
+   {
+    "team": "COL",
+    "category": "Goals",
+    "player": "Jaden Schwartz",
+    "line": "2"
+   },
+   {
+    "team": "COL",
+    "category": "Assists",
+    "player": "T.J. Hughes",
+    "line": "2"
+   },
+   {
+    "team": "COL",
+    "category": "Points",
+    "player": "Nazem Kadri",
+    "line": "2"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Chicago Blackhawks",
+    "home_away": "home",
+    "periods": [
+     "2",
+     "0",
+     "0"
+    ],
+    "score": "2"
+   },
+   {
+    "team": "Colorado Avalanche",
+    "home_away": "away",
+    "periods": [
+     "2",
+     "2",
+     "1"
+    ],
+    "score": "5"
+   }
+  ],
+  "written": "2026-12-08",
+  "model": "claude-sonnet-5-5"
+ },
+ "COL|CBJ|2026-11-03": {
+  "date": "2026-11-03",
+  "holder": "COL",
+  "opponent": "CBJ",
+  "outcome": "changed",
+  "headline": "Blue Jackets Rout Avalanche 7-2, Take the Belt at Nationwide Arena",
+  "recap": [
+   "Columbus took the belt in a big way, beating Colorado 7-2 at Nationwide Arena. The Blue Jackets scored twice in the first period, then broke the game open with four more goals in the second. They added one in the third to finish the rout.",
+   "Charlie Coyle led the way for Columbus with two goals and two assists for four points. Colorado got a goal from Cale Makar, who finished with two points, and two assists from Nathan MacKinnon. The Avalanche scored once in the first and once in the second but were shut out in the third.",
+   "As the lineal champions, the Avalanche lost the belt with the defeat. It now belongs to the Blue Jackets, and the next team to beat Columbus will take it from them."
+  ],
+  "leaders": [
+   {
+    "team": "CBJ",
+    "category": "Goals",
+    "player": "Charlie Coyle",
+    "line": "2"
+   },
+   {
+    "team": "CBJ",
+    "category": "Assists",
+    "player": "Charlie Coyle",
+    "line": "2"
+   },
+   {
+    "team": "CBJ",
+    "category": "Points",
+    "player": "Charlie Coyle",
+    "line": "4"
+   },
+   {
+    "team": "COL",
+    "category": "Goals",
+    "player": "Cale Makar",
+    "line": "1"
+   },
+   {
+    "team": "COL",
+    "category": "Assists",
+    "player": "Nathan MacKinnon",
+    "line": "2"
+   },
+   {
+    "team": "COL",
+    "category": "Points",
+    "player": "Cale Makar",
+    "line": "2"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Columbus Blue Jackets",
+    "home_away": "home",
+    "periods": [
+     "2",
+     "4",
+     "1"
+    ],
+    "score": "7"
+   },
+   {
+    "team": "Colorado Avalanche",
+    "home_away": "away",
+    "periods": [
+     "1",
+     "1",
+     "0"
+    ],
+    "score": "2"
+   }
+  ],
+  "written": "2026-12-08",
+  "model": "claude-sonnet-5-5"
+ },
+ "CBJ|DAL|2026-11-05": {
+  "date": "2026-11-05",
+  "holder": "CBJ",
+  "opponent": "DAL",
+  "outcome": "retained",
+  "headline": "Blue Jackets Beat Stars in Shootout, Keep the Belt",
+  "recap": [
+   "Columbus held onto the belt at Nationwide Arena, edging the Dallas Stars 2-1 in a shootout. The Blue Jackets came in as holders and left the same way, though the Stars made them work for it.",
+   "Neither team scored through the first two periods. Both broke through in the third: Zach Werenski scored for Columbus, with Kent Johnson getting the assist, and Mikko Rantanen answered for Dallas, with Wyatt Johnston assisting. Overtime settled nothing, and the game went to a shootout.",
+   "Columbus won the shootout to take the extra point and keep the belt. Dallas, which came in as the challenger, leaves without it and will have to try again for the title."
+  ],
+  "leaders": [
+   {
+    "team": "CBJ",
+    "category": "Goals",
+    "player": "Zach Werenski",
+    "line": "1"
+   },
+   {
+    "team": "CBJ",
+    "category": "Assists",
+    "player": "Kent Johnson",
+    "line": "1"
+   },
+   {
+    "team": "CBJ",
+    "category": "Points",
+    "player": "Zach Werenski",
+    "line": "1"
+   },
+   {
+    "team": "DAL",
+    "category": "Goals",
+    "player": "Mikko Rantanen",
+    "line": "1"
+   },
+   {
+    "team": "DAL",
+    "category": "Assists",
+    "player": "Wyatt Johnston",
+    "line": "1"
+   },
+   {
+    "team": "DAL",
+    "category": "Points",
+    "player": "Mikko Rantanen",
+    "line": "1"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Columbus Blue Jackets",
+    "home_away": "home",
+    "periods": [
+     "0",
+     "0",
+     "1",
+     "0",
+     "1"
+    ],
+    "score": "2"
+   },
+   {
+    "team": "Dallas Stars",
+    "home_away": "away",
+    "periods": [
+     "0",
+     "0",
+     "1",
+     "0",
+     "0"
+    ],
+    "score": "1"
+   }
+  ],
+  "written": "2026-12-08",
+  "model": "claude-sonnet-5-5"
  }
 }

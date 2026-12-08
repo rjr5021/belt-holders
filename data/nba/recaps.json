@@ -910,5 +910,461 @@
   ],
   "written": "2026-12-07",
   "model": "claude-sonnet-5-5"
+ },
+ "NYK|MIL|2026-11-10": {
+  "date": "2026-11-10",
+  "holder": "NYK",
+  "opponent": "MIL",
+  "outcome": "retained",
+  "headline": "Knicks Rout Bucks 117-85 at the Garden, Keep the Belt",
+  "recap": [
+   "The New York Knicks defended the belt at Madison Square Garden, beating the Milwaukee Bucks 117-85. As the holder, New York kept the lineal title and stays at the top of the chain.",
+   "New York took control early, scoring 26 in the first quarter and 32 in the second while holding Milwaukee to 21 and 13. Milwaukee made a push in the third, outscoring the Knicks 38-27, but the Knicks answered with 32 in the fourth while the Bucks managed just 13.",
+   "Jalen Brunson led New York with 23 points, Karl-Anthony Towns pulled down 16 rebounds, and Tyler Kolek had 4 assists. For Milwaukee, Jaime Jaquez Jr. had 16 points and 5 rebounds, and Kasparas Jakucionis added 4 assists. The Bucks' challenge fell short, and the belt remains in New York."
+  ],
+  "leaders": [
+   {
+    "team": "NYK",
+    "category": "Points",
+    "player": "Jalen Brunson",
+    "line": "23"
+   },
+   {
+    "team": "NYK",
+    "category": "Assists",
+    "player": "Tyler Kolek",
+    "line": "4"
+   },
+   {
+    "team": "NYK",
+    "category": "Rebounds",
+    "player": "Karl-Anthony Towns",
+    "line": "16"
+   },
+   {
+    "team": "MIL",
+    "category": "Points",
+    "player": "Jaime Jaquez Jr.",
+    "line": "16"
+   },
+   {
+    "team": "MIL",
+    "category": "Assists",
+    "player": "Kasparas Jakucionis",
+    "line": "4"
+   },
+   {
+    "team": "MIL",
+    "category": "Rebounds",
+    "player": "Jaime Jaquez Jr.",
+    "line": "5"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "New York Knicks",
+    "home_away": "home",
+    "periods": [
+     "26",
+     "32",
+     "27",
+     "32"
+    ],
+    "score": "117"
+   },
+   {
+    "team": "Milwaukee Bucks",
+    "home_away": "away",
+    "periods": [
+     "21",
+     "13",
+     "38",
+     "13"
+    ],
+    "score": "85"
+   }
+  ],
+  "written": "2026-12-08",
+  "model": "claude-sonnet-5-5"
+ },
+ "NYK|CLE|2026-11-11": {
+  "date": "2026-11-11",
+  "holder": "NYK",
+  "opponent": "CLE",
+  "outcome": "changed",
+  "headline": "Cavaliers Beat Knicks 115-107 at the Garden, Take the Belt",
+  "recap": [
+   "Cleveland went into Madison Square Garden and left with the belt, beating the Knicks 115-107. The Cavaliers came out fast, scoring 33 in the first quarter to New York's 23, and that early cushion mattered all night.",
+   "New York pushed back. The Knicks outscored Cleveland 30-26 in the second quarter and put up 31 in the fourth, but the Cavaliers matched them. They scored 33 in the final period after a 23-23 third quarter, which kept the Knicks from completing the comeback.",
+   "James Harden led Cleveland with 32 points, Jarrett Allen grabbed 14 rebounds, and Donovan Mitchell had 6 assists. For New York, Jalen Brunson scored 27, and Karl-Anthony Towns had 11 rebounds and 8 assists. It wasn't enough to keep the belt, which now moves to Cleveland. The Cavaliers will carry it into their next game as the new lineal champions."
+  ],
+  "leaders": [
+   {
+    "team": "NYK",
+    "category": "Points",
+    "player": "Jalen Brunson",
+    "line": "27"
+   },
+   {
+    "team": "NYK",
+    "category": "Assists",
+    "player": "Karl-Anthony Towns",
+    "line": "8"
+   },
+   {
+    "team": "NYK",
+    "category": "Rebounds",
+    "player": "Karl-Anthony Towns",
+    "line": "11"
+   },
+   {
+    "team": "CLE",
+    "category": "Points",
+    "player": "James Harden",
+    "line": "32"
+   },
+   {
+    "team": "CLE",
+    "category": "Assists",
+    "player": "Donovan Mitchell",
+    "line": "6"
+   },
+   {
+    "team": "CLE",
+    "category": "Rebounds",
+    "player": "Jarrett Allen",
+    "line": "14"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "New York Knicks",
+    "home_away": "home",
+    "periods": [
+     "23",
+     "30",
+     "23",
+     "31"
+    ],
+    "score": "107"
+   },
+   {
+    "team": "Cleveland Cavaliers",
+    "home_away": "away",
+    "periods": [
+     "33",
+     "26",
+     "23",
+     "33"
+    ],
+    "score": "115"
+   }
+  ],
+  "written": "2026-12-08",
+  "model": "claude-sonnet-5-5"
+ },
+ "CLE|MIA|2026-11-13": {
+  "date": "2026-11-13",
+  "holder": "CLE",
+  "opponent": "MIA",
+  "outcome": "changed",
+  "headline": "Heat Beat Cavaliers 133-121 and Take the Belt",
+  "recap": [
+   "Miami took the belt at Kaseya Center, beating Cleveland 133-121 and becoming the new lineal holder. Bam Adebayo led the way with 37 points and 14 rebounds, and Davion Mitchell handed out 17 assists.",
+   "Cleveland had the edge early on. It won the second quarter 30-25 and led for stretches of the first half. Miami took control after the break, outscoring the Cavaliers 38-34 in the third and 41-30 in the fourth, and that 79-64 second-half run decided the game.",
+   "Donovan Mitchell scored 25 for Cleveland, James Harden had 8 assists, and Jarrett Allen grabbed 8 rebounds. It wasn't enough to keep the belt, which goes to Miami. The Cavaliers will have to beat the Heat to win it back."
+  ],
+  "leaders": [
+   {
+    "team": "MIA",
+    "category": "Points",
+    "player": "Bam Adebayo",
+    "line": "37"
+   },
+   {
+    "team": "MIA",
+    "category": "Assists",
+    "player": "Davion Mitchell",
+    "line": "17"
+   },
+   {
+    "team": "MIA",
+    "category": "Rebounds",
+    "player": "Bam Adebayo",
+    "line": "14"
+   },
+   {
+    "team": "CLE",
+    "category": "Points",
+    "player": "Donovan Mitchell",
+    "line": "25"
+   },
+   {
+    "team": "CLE",
+    "category": "Assists",
+    "player": "James Harden",
+    "line": "8"
+   },
+   {
+    "team": "CLE",
+    "category": "Rebounds",
+    "player": "Jarrett Allen",
+    "line": "8"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Miami Heat",
+    "home_away": "home",
+    "periods": [
+     "29",
+     "25",
+     "38",
+     "41"
+    ],
+    "score": "133"
+   },
+   {
+    "team": "Cleveland Cavaliers",
+    "home_away": "away",
+    "periods": [
+     "27",
+     "30",
+     "34",
+     "30"
+    ],
+    "score": "121"
+   }
+  ],
+  "written": "2026-12-08",
+  "model": "claude-sonnet-5-5"
+ },
+ "MIA|DET|2026-11-14": {
+  "date": "2026-11-14",
+  "holder": "MIA",
+  "opponent": "DET",
+  "outcome": "retained",
+  "headline": "Heat Rout Pistons 137-117 at Kaseya Center, Keep the Belt",
+  "recap": [
+   "Miami Heat held the belt at Kaseya Center, beating the Detroit Pistons 137-117. Detroit, the challenger, took the first quarter 39-37 but could not hold on to that lead.",
+   "The Heat took control from there. They outscored Detroit 31-21 in the second quarter, 35-26 in the third and 34-31 in the fourth. Giannis Antetokounmpo led Miami with 34 points and 14 rebounds, and Davion Mitchell added 9 assists.",
+   "Cade Cunningham did all he could for Detroit with 33 points and 8 assists, and Paul Reed grabbed 9 rebounds. It wasn't enough to take the belt. Miami remains the lineal champion, and the Pistons will have to try again."
+  ],
+  "leaders": [
+   {
+    "team": "MIA",
+    "category": "Points",
+    "player": "Giannis Antetokounmpo",
+    "line": "34"
+   },
+   {
+    "team": "MIA",
+    "category": "Assists",
+    "player": "Davion Mitchell",
+    "line": "9"
+   },
+   {
+    "team": "MIA",
+    "category": "Rebounds",
+    "player": "Giannis Antetokounmpo",
+    "line": "14"
+   },
+   {
+    "team": "DET",
+    "category": "Points",
+    "player": "Cade Cunningham",
+    "line": "33"
+   },
+   {
+    "team": "DET",
+    "category": "Assists",
+    "player": "Cade Cunningham",
+    "line": "8"
+   },
+   {
+    "team": "DET",
+    "category": "Rebounds",
+    "player": "Paul Reed",
+    "line": "9"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Miami Heat",
+    "home_away": "home",
+    "periods": [
+     "37",
+     "31",
+     "35",
+     "34"
+    ],
+    "score": "137"
+   },
+   {
+    "team": "Detroit Pistons",
+    "home_away": "away",
+    "periods": [
+     "39",
+     "21",
+     "26",
+     "31"
+    ],
+    "score": "117"
+   }
+  ],
+  "written": "2026-12-08",
+  "model": "claude-sonnet-5-5"
+ },
+ "MIA|HOU|2026-11-16": {
+  "date": "2026-11-16",
+  "holder": "MIA",
+  "opponent": "HOU",
+  "outcome": "retained",
+  "headline": "Heat Rout Rockets 128-110 at Kaseya Center, Keep the Belt",
+  "recap": [
+   "Miami Heat took control early and never let the belt out of reach. They jumped out with a 29-15 first quarter at Kaseya Center, then added a 33-31 second to carry a 62-46 lead into halftime.",
+   "Houston Rockets answered in the second half, winning the fourth quarter 29-27 and matching Miami's pace for stretches. But the Heat's 39-point third quarter had already pushed the lead well out of range. Giannis Antetokounmpo led Miami with 20 points and 13 rebounds, and Davion Mitchell dished out 10 assists. For Houston, Alperen Sengun scored 23 points, Jabari Smith Jr. grabbed 10 rebounds, and Fred VanVleet handed out 6 assists.",
+   "The 128-110 final means Miami Heat beat the challenger Houston Rockets and kept the belt. The Heat remain the lineal champions of the NBA, and the next team in line will have to take it from them."
+  ],
+  "leaders": [
+   {
+    "team": "MIA",
+    "category": "Points",
+    "player": "Giannis Antetokounmpo",
+    "line": "20"
+   },
+   {
+    "team": "MIA",
+    "category": "Assists",
+    "player": "Davion Mitchell",
+    "line": "10"
+   },
+   {
+    "team": "MIA",
+    "category": "Rebounds",
+    "player": "Giannis Antetokounmpo",
+    "line": "13"
+   },
+   {
+    "team": "HOU",
+    "category": "Points",
+    "player": "Alperen Sengun",
+    "line": "23"
+   },
+   {
+    "team": "HOU",
+    "category": "Assists",
+    "player": "Fred VanVleet",
+    "line": "6"
+   },
+   {
+    "team": "HOU",
+    "category": "Rebounds",
+    "player": "Jabari Smith Jr.",
+    "line": "10"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Miami Heat",
+    "home_away": "home",
+    "periods": [
+     "29",
+     "33",
+     "39",
+     "27"
+    ],
+    "score": "128"
+   },
+   {
+    "team": "Houston Rockets",
+    "home_away": "away",
+    "periods": [
+     "15",
+     "31",
+     "35",
+     "29"
+    ],
+    "score": "110"
+   }
+  ],
+  "written": "2026-12-08",
+  "model": "claude-sonnet-5-5"
+ },
+ "MIA|MIL|2026-11-18": {
+  "date": "2026-11-18",
+  "holder": "MIA",
+  "opponent": "MIL",
+  "outcome": "retained",
+  "headline": "Heat Hold Off Bucks 137-130 to Keep the Belt",
+  "recap": [
+   "Miami Heat kept the lineal championship belt with a 137-130 win over the Milwaukee Bucks at Kaseya Center. The Heat were the holders coming in, and they defended the belt by outscoring Milwaukee in the first half.",
+   "Miami built its lead early. The Heat scored 34 in the first quarter and 40 in the second, while the Bucks managed 23 and 25. That gave Miami a 74-48 halftime advantage. Giannis Antetokounmpo led the way for the Heat with 27 points, 14 rebounds and 9 assists.",
+   "Milwaukee mounted a late comeback. The Bucks scored 38 in the third and 44 in the fourth, with Kyle Kuzma leading them with 26 points. Kasparas Jakucionis had 5 assists and Brayden Burries had 7 rebounds. Miami scored only 25 in the fourth, but the early cushion was enough. The belt stays in Miami, and Milwaukee remains a challenger."
+  ],
+  "leaders": [
+   {
+    "team": "MIA",
+    "category": "Points",
+    "player": "Giannis Antetokounmpo",
+    "line": "27"
+   },
+   {
+    "team": "MIA",
+    "category": "Assists",
+    "player": "Giannis Antetokounmpo",
+    "line": "9"
+   },
+   {
+    "team": "MIA",
+    "category": "Rebounds",
+    "player": "Giannis Antetokounmpo",
+    "line": "14"
+   },
+   {
+    "team": "MIL",
+    "category": "Points",
+    "player": "Kyle Kuzma",
+    "line": "26"
+   },
+   {
+    "team": "MIL",
+    "category": "Assists",
+    "player": "Kasparas Jakucionis",
+    "line": "5"
+   },
+   {
+    "team": "MIL",
+    "category": "Rebounds",
+    "player": "Brayden Burries",
+    "line": "7"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Miami Heat",
+    "home_away": "home",
+    "periods": [
+     "34",
+     "40",
+     "38",
+     "25"
+    ],
+    "score": "137"
+   },
+   {
+    "team": "Milwaukee Bucks",
+    "home_away": "away",
+    "periods": [
+     "23",
+     "25",
+     "38",
+     "44"
+    ],
+    "score": "130"
+   }
+  ],
+  "written": "2026-12-08",
+  "model": "claude-sonnet-5-5"
  }
 }
