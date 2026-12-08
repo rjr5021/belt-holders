@@ -1,6 +1,5 @@
 {
  "log": [
-  "2026-11-14 00:57 result ncaah|Michigan|Penn State|2026-11-13 https://www.instagram.com/p/DftgrQ1Eboh/",
   "2026-11-14 13:39 preview nba|Miami Heat|Detroit Pistons|2026-11-14 https://www.instagram.com/p/Dfu3wHFHXE4/",
   "2026-11-14 13:39 preview ncaah|Michigan|Penn State|2026-11-14 https://www.instagram.com/p/Dfu3zcMHUUI/",
   "2026-11-14 22:20 result ncaah|Michigan|Penn State|2026-11-14 https://www.instagram.com/p/DfvzUX1jeqT/",
@@ -59,24 +58,10 @@
   "2026-12-07 21:47 result nfl|Washington Commanders|Tennessee Titans|2026-12-06 https://www.instagram.com/p/Dgq95qNDGjW/",
   "2026-12-07 21:47 result nba|Houston Rockets|Phoenix Suns|2026-12-06 https://www.instagram.com/p/Dgq98RzDACI/",
   "2026-12-07 21:47 result nhl|Chicago Blackhawks|Edmonton Oilers|2026-12-06 https://www.instagram.com/p/Dgq9-pEDL8Y/",
-  "2026-12-07 21:47 result mls|FC Cincinnati|Charlotte FC|2026-12-06 https://www.instagram.com/p/Dgq-BjPDLG9/"
+  "2026-12-07 21:47 result mls|FC Cincinnati|Charlotte FC|2026-12-06 https://www.instagram.com/p/Dgq-BjPDLG9/",
+  "2026-12-07 21:47 result epl|Manchester City|Brentford|2026-12-05 https://www.instagram.com/p/Dgq-EfsDD52/"
  ],
  "pending": {
-  "epl|Manchester City|Brentford|2026-12-05": {
-   "belt_name": "The English Football Belt",
-   "date": "2026-12-05",
-   "defenses": 4,
-   "espn_id": "401879214",
-   "espn_path": "soccer/eng.1",
-   "game_no": 4918,
-   "holder": "Manchester City",
-   "holder_short": "Man City",
-   "lg": "epl",
-   "opponent": "Brentford",
-   "opponent_short": "Brentford",
-   "reign_no": 62,
-   "since": "2026-08-23"
-  },
   "eredivisie|AZ Alkmaar|PSV Eindhoven|2026-12-05": {
    "belt_name": "The Eredivisie Belt",
    "date": "2026-12-05",
@@ -216,7 +201,6 @@
   "mls|FC Cincinnati|Nashville SC|2026-11-28"
  ],
  "results": [
-  "nba|Philadelphia 76ers|Cleveland Cavaliers|2026-11-06",
   "nhl|Columbus Blue Jackets|Buffalo Sabres|2026-11-06",
   "ligamx|Tijuana|Necaxa|2026-11-06",
   "mls|Nashville SC|FC Cincinnati|2026-11-07",
@@ -275,7 +259,8 @@
   "nfl|Washington Commanders|Tennessee Titans|2026-12-06",
   "nba|Houston Rockets|Phoenix Suns|2026-12-06",
   "nhl|Chicago Blackhawks|Edmonton Oilers|2026-12-06",
-  "mls|FC Cincinnati|Charlotte FC|2026-12-06"
+  "mls|FC Cincinnati|Charlotte FC|2026-12-06",
+  "epl|Manchester City|Brentford|2026-12-05"
  ],
  "token_expires": "2027-02-05",
  "token_refreshed": "2026-12-08"
