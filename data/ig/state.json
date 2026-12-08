@@ -336,5 +336,7 @@
   "nhl|Chicago Blackhawks|Minnesota Wild|2026-11-29",
   "seriea|AS Roma|AC Monza|2026-11-29",
   "eredivisie|AZ Alkmaar|PEC Zwolle|2026-11-29"
- ]
+ ],
+ "token_expires": "2027-02-05",
+ "token_refreshed": "2026-12-08"
 }
