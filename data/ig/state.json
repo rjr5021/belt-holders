@@ -1,6 +1,5 @@
 {
  "log": [
-  "2026-11-14 13:39 preview ncaah|Michigan|Penn State|2026-11-14 https://www.instagram.com/p/Dfu3zcMHUUI/",
   "2026-11-14 22:20 result ncaah|Michigan|Penn State|2026-11-14 https://www.instagram.com/p/DfvzUX1jeqT/",
   "2026-11-15 06:16 result nba|Miami Heat|Detroit Pistons|2026-11-14 https://www.instagram.com/p/Dfwp3JeIKm8/",
   "2026-11-15 14:15 preview nhl|Nashville Predators|San Jose Sharks|2026-11-15 https://www.instagram.com/p/DfxgoiTo1Du/",
@@ -59,7 +58,8 @@
   "2026-12-07 21:47 result nhl|Chicago Blackhawks|Edmonton Oilers|2026-12-06 https://www.instagram.com/p/Dgq9-pEDL8Y/",
   "2026-12-07 21:47 result mls|FC Cincinnati|Charlotte FC|2026-12-06 https://www.instagram.com/p/Dgq-BjPDLG9/",
   "2026-12-07 21:47 result epl|Manchester City|Brentford|2026-12-05 https://www.instagram.com/p/Dgq-EfsDD52/",
-  "2026-12-07 21:47 result laliga|Athletic Bilbao|Real Madrid|2026-12-06 https://www.instagram.com/p/Dgq-HLAjL79/"
+  "2026-12-07 21:47 result laliga|Athletic Bilbao|Real Madrid|2026-12-06 https://www.instagram.com/p/Dgq-HLAjL79/",
+  "2026-12-07 21:47 result ligue1|Paris FC|Le Mans|2026-12-05 https://www.instagram.com/p/Dgq-JxCjERm/"
  ],
  "pending": {
   "eredivisie|AZ Alkmaar|PSV Eindhoven|2026-12-05": {
@@ -76,21 +76,6 @@
    "opponent_short": "PSV",
    "reign_no": 19,
    "since": "2026-04-12"
-  },
-  "ligue1|Paris FC|Le Mans|2026-12-05": {
-   "belt_name": "The Ligue 1 Belt",
-   "date": "2026-12-05",
-   "defenses": 0,
-   "espn_id": "401876381",
-   "espn_path": "soccer/fra.1",
-   "game_no": 2961,
-   "holder": "Paris FC",
-   "holder_short": "Paris",
-   "lg": "ligue1",
-   "opponent": "Le Mans",
-   "opponent_short": "Le Mans",
-   "reign_no": 2,
-   "since": "2026-09-19"
   },
   "ncaah|Michigan|Michigan State|2026-11-21": {
    "belt_name": "The College Hockey Belt",
@@ -186,7 +171,6 @@
   "mls|FC Cincinnati|Nashville SC|2026-11-28"
  ],
  "results": [
-  "ligamx|Tijuana|Necaxa|2026-11-06",
   "mls|Nashville SC|FC Cincinnati|2026-11-07",
   "nwsl|Kansas City Current|Angel City FC|2026-11-07",
   "epl|Manchester City|Nottingham Forest|2026-11-07",
@@ -245,7 +229,8 @@
   "nhl|Chicago Blackhawks|Edmonton Oilers|2026-12-06",
   "mls|FC Cincinnati|Charlotte FC|2026-12-06",
   "epl|Manchester City|Brentford|2026-12-05",
-  "laliga|Athletic Bilbao|Real Madrid|2026-12-06"
+  "laliga|Athletic Bilbao|Real Madrid|2026-12-06",
+  "ligue1|Paris FC|Le Mans|2026-12-05"
  ],
  "token_expires": "2027-02-05",
  "token_refreshed": "2026-12-08"
