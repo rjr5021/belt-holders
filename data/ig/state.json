@@ -1,6 +1,5 @@
 {
  "log": [
-  "2026-11-14 00:57 result nba|Cleveland Cavaliers|Miami Heat|2026-11-13 https://www.instagram.com/p/DftgkhmkSj4/",
   "2026-11-14 00:57 result nhl|Vegas Golden Knights|Nashville Predators|2026-11-13 https://www.instagram.com/p/Dftgn-Tkfuf/",
   "2026-11-14 00:57 result ncaah|Michigan|Penn State|2026-11-13 https://www.instagram.com/p/DftgrQ1Eboh/",
   "2026-11-14 13:39 preview nba|Miami Heat|Detroit Pistons|2026-11-14 https://www.instagram.com/p/Dfu3wHFHXE4/",
@@ -59,7 +58,8 @@
   "2026-11-29 21:39 result seriea|AS Roma|AC Monza|2026-11-29 https://www.instagram.com/p/DgWWr3_FBmN/",
   "2026-11-29 21:39 result eredivisie|AZ Alkmaar|PEC Zwolle|2026-11-29 https://www.instagram.com/p/DgWWueJFHVD/",
   "2026-12-07 21:47 result nfl|Washington Commanders|Tennessee Titans|2026-12-06 https://www.instagram.com/p/Dgq95qNDGjW/",
-  "2026-12-07 21:47 result nba|Houston Rockets|Phoenix Suns|2026-12-06 https://www.instagram.com/p/Dgq98RzDACI/"
+  "2026-12-07 21:47 result nba|Houston Rockets|Phoenix Suns|2026-12-06 https://www.instagram.com/p/Dgq98RzDACI/",
+  "2026-12-07 21:47 result nhl|Chicago Blackhawks|Edmonton Oilers|2026-12-06 https://www.instagram.com/p/Dgq9-pEDL8Y/"
  ],
  "pending": {
   "epl|Manchester City|Brentford|2026-12-05": {
@@ -152,21 +152,6 @@
    "reign_no": 6,
    "since": "2026-11-01"
   },
-  "nhl|Chicago Blackhawks|Edmonton Oilers|2026-12-06": {
-   "belt_name": "The NHL Belt",
-   "date": "2026-12-06",
-   "defenses": 4,
-   "espn_id": "401892874",
-   "espn_path": "hockey/nhl",
-   "game_no": 8464,
-   "holder": "Chicago Blackhawks",
-   "holder_short": "Blackhawks",
-   "lg": "nhl",
-   "opponent": "Edmonton Oilers",
-   "opponent_short": "Oilers",
-   "reign_no": 242,
-   "since": "2026-11-22"
-  },
   "nwsl|Kansas City Current|Washington Spirit|2026-11-21": {
    "belt_name": "The NWSL Belt",
    "date": "2026-11-21",
@@ -246,7 +231,6 @@
   "mls|FC Cincinnati|Nashville SC|2026-11-28"
  ],
  "results": [
-  "nba|Philadelphia 76ers|Detroit Pistons|2026-11-04",
   "nhl|Columbus Blue Jackets|Dallas Stars|2026-11-05",
   "nba|Philadelphia 76ers|Cleveland Cavaliers|2026-11-06",
   "nhl|Columbus Blue Jackets|Buffalo Sabres|2026-11-06",
@@ -305,7 +289,8 @@
   "seriea|AS Roma|AC Monza|2026-11-29",
   "eredivisie|AZ Alkmaar|PEC Zwolle|2026-11-29",
   "nfl|Washington Commanders|Tennessee Titans|2026-12-06",
-  "nba|Houston Rockets|Phoenix Suns|2026-12-06"
+  "nba|Houston Rockets|Phoenix Suns|2026-12-06",
+  "nhl|Chicago Blackhawks|Edmonton Oilers|2026-12-06"
  ],
  "token_expires": "2027-02-05",
  "token_refreshed": "2026-12-08"
