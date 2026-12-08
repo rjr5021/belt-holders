@@ -1,1 +1,44 @@
-[]
+[
+ {
+  "id": "espn-401938871",
+  "date": "2026-12-10",
+  "season_type": "regular",
+  "home": "Cruz Azul",
+  "away": "Guadalajara",
+  "home_id": "218",
+  "away_id": "219",
+  "home_abbr": "CAZ",
+  "away_abbr": "GDL",
+  "home_loc": "Cruz Azul",
+  "away_loc": "Guadalajara",
+  "neutral": "",
+  "source": "espn",
+  "season_year": 2026,
+  "stype": 14271,
+  "start_et": "21:00",
+  "season": 2026,
+  "home_name": "Cruz Azul",
+  "away_name": "Guadalajara"
+ },
+ {
+  "id": "espn-401938872",
+  "date": "2026-12-13",
+  "season_type": "regular",
+  "home": "Guadalajara",
+  "away": "Cruz Azul",
+  "home_id": "219",
+  "away_id": "218",
+  "home_abbr": "GDL",
+  "away_abbr": "CAZ",
+  "home_loc": "Guadalajara",
+  "away_loc": "Cruz Azul",
+  "neutral": "",
+  "source": "espn",
+  "season_year": 2026,
+  "stype": 14271,
+  "start_et": "21:07",
+  "season": 2026,
+  "home_name": "Guadalajara",
+  "away_name": "Cruz Azul"
+ }
+]
