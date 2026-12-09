@@ -1,31 +1,5 @@
 [
  {
-  "id": "espn-401937079",
-  "date": "2026-12-08",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "ATL",
-  "away": "BOS",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "19:00",
-  "venue": "State Farm Arena",
-  "spread": -5.5
- },
- {
-  "id": "espn-401937080",
-  "date": "2026-12-08",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "MEM",
-  "away": "SA",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "21:30",
-  "venue": "FedExForum",
-  "spread": -9.5
- },
- {
   "id": "espn-401937107",
   "date": "2026-12-10",
   "season": 2026,
@@ -192,6 +166,19 @@
   "source": "espn",
   "start_et": "22:30",
   "venue": "Intuit Dome",
+  "spread": null
+ },
+ {
+  "id": "espn-401909456",
+  "date": "2026-12-11",
+  "season": 2026,
+  "season_type": "regular",
+  "home": "TBD",
+  "away": "TBD",
+  "neutral": "1",
+  "source": "espn",
+  "start_et": "20:00",
+  "venue": "Hinkle Fieldhouse",
   "spread": null
  },
  {
