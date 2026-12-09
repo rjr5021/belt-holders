@@ -1726,5 +1726,453 @@
   ],
   "written": "2026-12-08",
   "model": "claude-sonnet-5-5"
+ },
+ "CGY|MIN|2026-11-19": {
+  "date": "2026-11-19",
+  "holder": "CGY",
+  "opponent": "MIN",
+  "outcome": "changed",
+  "headline": "Wild Beat Flames 4-1 in Calgary, Take the Belt",
+  "recap": [
+   "The Minnesota Wild went into Scotiabank Saddledome as challengers and left as belt holders, beating the Calgary Flames 4-1 to take the lineal championship.",
+   "Calgary got the first goal from Simon Nemec, with Morgan Frost assisting, and led briefly in the first period. Minnesota scored twice in that period to go ahead 2-1, and the Flames never scored again. The Wild added a goal in the second and another in the third to close it out.",
+   "Kirill Kaprizov led Minnesota with three points, one goal and two assists. The belt leaves Calgary and goes to the Wild, who will defend it next time out."
+  ],
+  "leaders": [
+   {
+    "team": "CGY",
+    "category": "Goals",
+    "player": "Simon Nemec",
+    "line": "1"
+   },
+   {
+    "team": "CGY",
+    "category": "Assists",
+    "player": "Morgan Frost",
+    "line": "1"
+   },
+   {
+    "team": "CGY",
+    "category": "Points",
+    "player": "Simon Nemec",
+    "line": "1"
+   },
+   {
+    "team": "MIN",
+    "category": "Goals",
+    "player": "Kirill Kaprizov",
+    "line": "1"
+   },
+   {
+    "team": "MIN",
+    "category": "Assists",
+    "player": "Kirill Kaprizov",
+    "line": "2"
+   },
+   {
+    "team": "MIN",
+    "category": "Points",
+    "player": "Kirill Kaprizov",
+    "line": "3"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Calgary Flames",
+    "home_away": "home",
+    "periods": [
+     "1",
+     "0",
+     "0"
+    ],
+    "score": "1"
+   },
+   {
+    "team": "Minnesota Wild",
+    "home_away": "away",
+    "periods": [
+     "2",
+     "1",
+     "1"
+    ],
+    "score": "4"
+   }
+  ],
+  "written": "2026-12-09",
+  "model": "claude-sonnet-5-5"
+ },
+ "MIN|VAN|2026-11-21": {
+  "date": "2026-11-21",
+  "holder": "MIN",
+  "opponent": "VAN",
+  "outcome": "changed",
+  "headline": "Canucks Beat Wild in Shootout and Take the Belt",
+  "recap": [
+   "The Vancouver Canucks took the belt at Rogers Arena, beating the Minnesota Wild 4-3 in a shootout. The Wild came in as holders and left without it.",
+   "Minnesota took control in the second period, scoring twice to Vancouver's one in a 2-1 frame, and the Wild led at that stage. Vancouver answered with two goals in the third to turn the game around, while Minnesota added one of its own. Neither side scored in the fourth period, and the fifth period, the shootout, went to Vancouver by a goal.",
+   "Marco Rossi scored twice for the Canucks, and Brock Boeser had three assists to lead all players with three points. For Minnesota, Matt Boldy scored once and finished with two points, and Kirill Kaprizov added two assists. It wasn't enough to keep the belt, which now belongs to Vancouver."
+  ],
+  "leaders": [
+   {
+    "team": "VAN",
+    "category": "Goals",
+    "player": "Marco Rossi",
+    "line": "2"
+   },
+   {
+    "team": "VAN",
+    "category": "Assists",
+    "player": "Brock Boeser",
+    "line": "3"
+   },
+   {
+    "team": "VAN",
+    "category": "Points",
+    "player": "Brock Boeser",
+    "line": "3"
+   },
+   {
+    "team": "MIN",
+    "category": "Goals",
+    "player": "Matt Boldy",
+    "line": "1"
+   },
+   {
+    "team": "MIN",
+    "category": "Assists",
+    "player": "Kirill Kaprizov",
+    "line": "2"
+   },
+   {
+    "team": "MIN",
+    "category": "Points",
+    "player": "Matt Boldy",
+    "line": "2"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Vancouver Canucks",
+    "home_away": "home",
+    "periods": [
+     "0",
+     "1",
+     "2",
+     "0",
+     "1"
+    ],
+    "score": "4"
+   },
+   {
+    "team": "Minnesota Wild",
+    "home_away": "away",
+    "periods": [
+     "0",
+     "2",
+     "1",
+     "0",
+     "0"
+    ],
+    "score": "3"
+   }
+  ],
+  "written": "2026-12-09",
+  "model": "claude-sonnet-5-5"
+ },
+ "VAN|CHI|2026-11-22": {
+  "date": "2026-11-22",
+  "holder": "VAN",
+  "opponent": "CHI",
+  "outcome": "changed",
+  "headline": "Blackhawks Beat Canucks 6-3 in Vancouver and Take the Belt",
+  "recap": [
+   "The Chicago Blackhawks went into Rogers Arena, beat the Vancouver Canucks 6-3, and took the belt from them. Chicago won the game early, scoring four times in the first period to Vancouver's one.",
+   "Roman Kantserov led the way with three goals and four points. Tyler Bertuzzi added two assists. Vancouver scored twice in the second to cut into the deficit, with Filip Chytil getting a goal, Paul Cotter an assist, and Jake DeBrusk a point. The Canucks were shut out in the third, while Chicago added one more to close out the game.",
+   "The belt now goes to Chicago, who hold it after beating the previous holder on the road. Vancouver lose the belt, and the Blackhawks will be the team to beat next."
+  ],
+  "leaders": [
+   {
+    "team": "VAN",
+    "category": "Goals",
+    "player": "Filip Chytil",
+    "line": "1"
+   },
+   {
+    "team": "VAN",
+    "category": "Assists",
+    "player": "Paul Cotter",
+    "line": "1"
+   },
+   {
+    "team": "VAN",
+    "category": "Points",
+    "player": "Jake DeBrusk",
+    "line": "1"
+   },
+   {
+    "team": "CHI",
+    "category": "Goals",
+    "player": "Roman Kantserov",
+    "line": "3"
+   },
+   {
+    "team": "CHI",
+    "category": "Assists",
+    "player": "Tyler Bertuzzi",
+    "line": "2"
+   },
+   {
+    "team": "CHI",
+    "category": "Points",
+    "player": "Roman Kantserov",
+    "line": "4"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Vancouver Canucks",
+    "home_away": "home",
+    "periods": [
+     "1",
+     "2",
+     "0"
+    ],
+    "score": "3"
+   },
+   {
+    "team": "Chicago Blackhawks",
+    "home_away": "away",
+    "periods": [
+     "4",
+     "1",
+     "1"
+    ],
+    "score": "6"
+   }
+  ],
+  "written": "2026-12-09",
+  "model": "claude-sonnet-5-5"
+ },
+ "CHI|SEA|2026-11-25": {
+  "date": "2026-11-25",
+  "holder": "CHI",
+  "opponent": "SEA",
+  "outcome": "retained",
+  "headline": "Blackhawks Beat Kraken 3-1 in Seattle, Keep the Belt",
+  "recap": [
+   "The Chicago Blackhawks arrived at Climate Pledge Arena holding the belt and left still holding it, beating the Seattle Kraken 3-1. The game was scoreless through two periods, and everything that mattered happened in the third.",
+   "Chicago scored three times in the final period. Roman Kantserov led the way with two goals, and Jordan Greenway had an assist. Seattle got on the board in the third as well, with Jordan Eberle scoring and Matty Beniers assisting, but the Kraken couldn't close the gap.",
+   "For the belt, it's another successful defense for Chicago. The Kraken's chance to take the title ended with the Blackhawks' third-period push, and the belt stays with Chicago."
+  ],
+  "leaders": [
+   {
+    "team": "SEA",
+    "category": "Goals",
+    "player": "Jordan Eberle",
+    "line": "1"
+   },
+   {
+    "team": "SEA",
+    "category": "Assists",
+    "player": "Matty Beniers",
+    "line": "1"
+   },
+   {
+    "team": "SEA",
+    "category": "Points",
+    "player": "Jordan Eberle",
+    "line": "1"
+   },
+   {
+    "team": "CHI",
+    "category": "Goals",
+    "player": "Roman Kantserov",
+    "line": "2"
+   },
+   {
+    "team": "CHI",
+    "category": "Assists",
+    "player": "Jordan Greenway",
+    "line": "1"
+   },
+   {
+    "team": "CHI",
+    "category": "Points",
+    "player": "Roman Kantserov",
+    "line": "2"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Seattle Kraken",
+    "home_away": "home",
+    "periods": [
+     "0",
+     "0",
+     "1"
+    ],
+    "score": "1"
+   },
+   {
+    "team": "Chicago Blackhawks",
+    "home_away": "away",
+    "periods": [
+     "0",
+     "0",
+     "3"
+    ],
+    "score": "3"
+   }
+  ],
+  "written": "2026-12-09",
+  "model": "claude-sonnet-5-5"
+ },
+ "CHI|NYR|2026-11-27": {
+  "date": "2026-11-27",
+  "holder": "CHI",
+  "opponent": "NYR",
+  "outcome": "retained",
+  "headline": "Blackhawks Edge Rangers 2-1 at United Center, Keep the Belt",
+  "recap": [
+   "The Chicago Blackhawks held onto the belt at the United Center, beating the New York Rangers 2-1. Chicago scored both of its goals in the first period, and that proved to be enough.",
+   "Andrew Mangiapane scored both goals for the Blackhawks, and Oliver Moore added two assists. New York got its lone goal from Mika Zibanejad, with J.T. Miller picking up the assist. The Rangers had the first period matched at 1, but the second and third periods were scoreless, so Chicago's early lead held.",
+   "With the win, Chicago turned back the challenger and remains the lineal champion. New York leaves without the belt."
+  ],
+  "leaders": [
+   {
+    "team": "CHI",
+    "category": "Goals",
+    "player": "Andrew Mangiapane",
+    "line": "2"
+   },
+   {
+    "team": "CHI",
+    "category": "Assists",
+    "player": "Oliver Moore",
+    "line": "2"
+   },
+   {
+    "team": "CHI",
+    "category": "Points",
+    "player": "Andrew Mangiapane",
+    "line": "2"
+   },
+   {
+    "team": "NYR",
+    "category": "Goals",
+    "player": "Mika Zibanejad",
+    "line": "1"
+   },
+   {
+    "team": "NYR",
+    "category": "Assists",
+    "player": "J.T. Miller",
+    "line": "1"
+   },
+   {
+    "team": "NYR",
+    "category": "Points",
+    "player": "Mika Zibanejad",
+    "line": "1"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Chicago Blackhawks",
+    "home_away": "home",
+    "periods": [
+     "2",
+     "0",
+     "0"
+    ],
+    "score": "2"
+   },
+   {
+    "team": "New York Rangers",
+    "home_away": "away",
+    "periods": [
+     "1",
+     "0",
+     "0"
+    ],
+    "score": "1"
+   }
+  ],
+  "written": "2026-12-09",
+  "model": "claude-sonnet-5-5"
+ },
+ "CHI|MIN|2026-11-29": {
+  "date": "2026-11-29",
+  "holder": "CHI",
+  "opponent": "MIN",
+  "outcome": "retained",
+  "headline": "Blackhawks Edge Wild 3-2 at United Center, Keep the Belt",
+  "recap": [
+   "Chicago held onto the lineal belt with a 3-2 win over Minnesota at the United Center. The Blackhawks jumped ahead with two goals in the first period, and the Wild answered with one of their own before the break.",
+   "Teuvo Teravainen led the way for Chicago with two goals and an assist for three points. Minnesota tied the pace in the second, scoring the only goal of the period, and the game went into the third with Chicago holding a one-goal edge. Michael McCarron scored for the Wild, Ryan Hartman had an assist, and Jonas Brodin finished with a point.",
+   "Chicago scored once more in the third, and that proved to be the margin. The Wild could not take the belt, so it stays with the Blackhawks, who now wait for their next challenger."
+  ],
+  "leaders": [
+   {
+    "team": "CHI",
+    "category": "Goals",
+    "player": "Teuvo Teravainen",
+    "line": "2"
+   },
+   {
+    "team": "CHI",
+    "category": "Assists",
+    "player": "Teuvo Teravainen",
+    "line": "1"
+   },
+   {
+    "team": "CHI",
+    "category": "Points",
+    "player": "Teuvo Teravainen",
+    "line": "3"
+   },
+   {
+    "team": "MIN",
+    "category": "Goals",
+    "player": "Michael McCarron",
+    "line": "1"
+   },
+   {
+    "team": "MIN",
+    "category": "Assists",
+    "player": "Ryan Hartman",
+    "line": "1"
+   },
+   {
+    "team": "MIN",
+    "category": "Points",
+    "player": "Jonas Brodin",
+    "line": "1"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Chicago Blackhawks",
+    "home_away": "home",
+    "periods": [
+     "2",
+     "0",
+     "1"
+    ],
+    "score": "3"
+   },
+   {
+    "team": "Minnesota Wild",
+    "home_away": "away",
+    "periods": [
+     "1",
+     "1",
+     "0"
+    ],
+    "score": "2"
+   }
+  ],
+  "written": "2026-12-09",
+  "model": "claude-sonnet-5-5"
  }
 }

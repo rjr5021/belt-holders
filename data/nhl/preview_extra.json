@@ -1,62 +1,56 @@
 {
- "key": "CHI|PIT|2026-12-08",
- "updated": "2026-12-07T20:07Z",
- "start_utc": "2026-12-09T00:30Z",
+ "key": "CHI|WPG|2026-12-10",
+ "updated": "2026-12-09T04:49Z",
+ "start_utc": "2026-12-11T00:00Z",
  "espn": {
-  "event_id": "401892884",
-  "start_utc": "2026-12-09T00:30Z",
+  "event_id": "401892901",
+  "start_utc": "2026-12-11T00:00Z",
   "state": "pre",
   "tv": [
    "ESPN+",
    "CHSN"
   ],
-  "odds": {
-   "details": "PIT -218",
-   "over_under": 6.5,
-   "provider": "DraftKings"
-  },
+  "odds": null,
   "teams": {
-   "PIT": {
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/pit.png",
-    "abbr": "PIT",
-    "record": "11-17-2",
+   "WPG": {
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/wpg.png",
+    "abbr": "WPG",
+    "record": "15-13-5",
     "rank": null,
     "home_away": "home"
    },
    "CHI": {
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
     "abbr": "CHI",
-    "record": "12-17-2",
+    "record": "12-18-2",
     "rank": null,
     "home_away": "away"
    }
   },
   "venue": {
-   "name": "PPG Paints Arena",
-   "city": "Pittsburgh",
-   "state": "PA",
+   "name": "Canada Life Centre",
+   "city": "Winnipeg",
+   "state": "MB",
    "indoor": true
   }
  },
  "weather": null,
  "ai": {
-  "overview": "The Chicago Blackhawks arrive in Pittsburgh holding the belt, and the Pittsburgh Penguins have a chance to take it at home on 2026-12-08. The belt has been on the line between these two 24 times, and Pittsburgh have held it 86 times before.",
+  "overview": "The Chicago Blackhawks bring the belt to Winnipeg on 2026-12-10 after winning their last 5 games, the most recent a 3\u20132 win at Winnipeg. The Jets are 14-15 and have lost their last 2, and they need a win to take the belt back. Chicago has defended it 4 times in this reign.",
   "key_matchups": [
-   "Chicago's win streak versus Pittsburgh's home ice: the Blackhawks have won their last 5 games, the most recent a 3\u20132 win at Winnipeg.",
-   "Pittsburgh's offense versus Chicago's recent tight finishes: the Penguins scored 6\u20133 at Buffalo and 3\u20132 against Toronto, while Chicago have won 3\u20132 twice and 2\u20131 once.",
-   "Belt defense: Chicago have defended the belt 4 times in this reign and are trying to make it 5 against a team that wants the belt back."
+   "Chicago's 5-game winning streak against Winnipeg's 2-game losing streak",
+   "A rematch of the 3\u20132 Chicago win in Winnipeg, with the Blackhawks now back in the same building",
+   "Chicago's 12-16 record against Winnipeg's 14-15, with the Jets holding a 37-29 edge in the all-time series"
   ],
-  "betting_angles": "Chicago have the stronger form, with 5 straight wins against Pittsburgh's mixed last 5, and they hold the better record at 12-16 to 9-18. The all-time series favors Chicago 85 to 55 with 17 ties, and Chicago won the most recent meeting 5-3 on 2026-10-13. Even so, our Elo model makes Chicago the underdog here, which suggests the model leans on Pittsburgh's home ice and past results over Chicago's current run.",
+  "betting_angles": "Form favors Chicago, which has won 5 straight, while Winnipeg has dropped its last 2. The all-time series leans Winnipeg at 37 wins to 29 and the Jets have won the 2 of the last 5 meetings in Winnipeg-or-Chicago venues, but Chicago has taken the last 2 of 3 meetings this season. Our Elo model still makes Chicago the underdog, so the model and the recent results point in different directions.",
   "predicted_winner": "Chicago Blackhawks",
-  "predicted_score": "Chicago Blackhawks 4, Pittsburgh Penguins 3",
-  "prediction_writeup": "We are going with Chicago despite the Elo model's lean the other way. The Blackhawks have won their last 5 games, including 3\u20132 at Winnipeg, and they beat Pittsburgh 5-3 in October. Expect a close game where Chicago hold on and keep the belt. This is a for-fun editorial call, not betting advice.",
-  "written": "2026-12-07",
+  "predicted_score": "Chicago Blackhawks 3, Winnipeg Jets 2",
+  "prediction_writeup": "Chicago has won its last 5 games, including a 3\u20132 win at Winnipeg in its latest outing, and that momentum is hard to ignore. Winnipeg has lost its last 2, including a 2\u20133 loss to these same Blackhawks. The Elo model favors the Jets and their 14-15 record is better than Chicago's 12-16, so this is no lock. Still, Chicago has won 2 of the 3 most recent meetings this season, and I lean toward the belt staying in Chicago by a single goal. This is a for-fun editorial call, not betting advice.",
+  "written": "2026-12-09",
   "model": "claude-sonnet-5-5",
   "factcheck": {
-   "attempts": 2,
-   "dropped": [
-    "18"
-   ]
+   "attempts": 1,
+   "dropped": []
   }
  }
 }

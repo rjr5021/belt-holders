@@ -1822,5 +1822,81 @@
   ],
   "written": "2026-12-08",
   "model": "claude-sonnet-5-5"
+ },
+ "HOU|PHX|2026-12-06": {
+  "date": "2026-12-06",
+  "holder": "HOU",
+  "opponent": "PHX",
+  "outcome": "retained",
+  "headline": "Rockets Beat Suns 121-110, Keep the Belt at Toyota Center",
+  "recap": [
+   "The Houston Rockets defended the belt at home, beating the Phoenix Suns 121-110 at Toyota Center. Houston took control early with a 31-25 first quarter, then stretched the gap with a 41-point second quarter that made it 72-51 at halftime.",
+   "Alperen Sengun led the way with a triple-double-flavored line of 35 points, 12 rebounds and 8 assists. Phoenix kept fighting after the break, outscoring Houston 26-22 in the third and 33-27 in the fourth, but the halftime deficit was too large to erase.",
+   "Dillon Brooks paced the Suns with 32 points, Collin Gillespie dished 8 assists, and Miles Bridges grabbed 8 rebounds. It wasn't enough to take the belt, so it stays in Houston, where the Rockets remain the team everyone has to beat."
+  ],
+  "leaders": [
+   {
+    "team": "HOU",
+    "category": "Points",
+    "player": "Alperen Sengun",
+    "line": "35"
+   },
+   {
+    "team": "HOU",
+    "category": "Assists",
+    "player": "Alperen Sengun",
+    "line": "8"
+   },
+   {
+    "team": "HOU",
+    "category": "Rebounds",
+    "player": "Alperen Sengun",
+    "line": "12"
+   },
+   {
+    "team": "PHX",
+    "category": "Points",
+    "player": "Dillon Brooks",
+    "line": "32"
+   },
+   {
+    "team": "PHX",
+    "category": "Assists",
+    "player": "Collin Gillespie",
+    "line": "8"
+   },
+   {
+    "team": "PHX",
+    "category": "Rebounds",
+    "player": "Miles Bridges",
+    "line": "8"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Houston Rockets",
+    "home_away": "home",
+    "periods": [
+     "31",
+     "41",
+     "22",
+     "27"
+    ],
+    "score": "121"
+   },
+   {
+    "team": "Phoenix Suns",
+    "home_away": "away",
+    "periods": [
+     "25",
+     "26",
+     "26",
+     "33"
+    ],
+    "score": "110"
+   }
+  ],
+  "written": "2026-12-09",
+  "model": "claude-sonnet-5-5"
  }
 }
