@@ -1,26 +1,5 @@
 [
  {
-  "id": "espn-401904966",
-  "date": "2026-12-10",
-  "season_type": "regular",
-  "home": "DART",
-  "away": "STONEHILL",
-  "home_id": "159",
-  "away_id": "284",
-  "home_abbr": "DART",
-  "away_abbr": "STONEHILL",
-  "home_loc": "Dartmouth",
-  "away_loc": "Stonehill",
-  "neutral": "",
-  "source": "espn",
-  "season_year": 2027,
-  "stype": 2,
-  "start_et": "18:30",
-  "season": 2026,
-  "home_name": "Dartmouth",
-  "away_name": "Stonehill"
- },
- {
   "id": "espn-401912362",
   "date": "2026-12-10",
   "season_type": "regular",
