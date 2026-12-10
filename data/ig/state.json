@@ -62,6 +62,21 @@
   "2026-12-09 03:06 result nhl|Chicago Blackhawks|Pittsburgh Penguins|2026-12-08 https://www.instagram.com/p/DguHNIils8J/"
  ],
  "pending": {
+  "nba|Houston Rockets|Los Angeles Clippers|2026-12-10": {
+   "belt_name": "The NBA Belt",
+   "date": "2026-12-10",
+   "defenses": 3,
+   "espn_id": "401937117",
+   "espn_path": "basketball/nba",
+   "game_no": 7555,
+   "holder": "Houston Rockets",
+   "holder_short": "Rockets",
+   "lg": "nba",
+   "opponent": "Los Angeles Clippers",
+   "opponent_short": "Clippers",
+   "reign_no": 108,
+   "since": "2026-11-28"
+  },
   "ncaah|Michigan|Michigan State|2026-11-21": {
    "belt_name": "The College Hockey Belt",
    "date": "2026-11-21",
