@@ -62,6 +62,21 @@
   "2026-12-11 01:25 result nhl|Chicago Blackhawks|Winnipeg Jets|2026-12-10 https://www.instagram.com/p/DgzFKp4kVRq/"
  ],
  "pending": {
+  "ncaah|Michigan State|Minnesota|2026-12-11": {
+   "belt_name": "The College Hockey Belt",
+   "date": "2026-12-11",
+   "defenses": 2,
+   "espn_id": "401923171",
+   "espn_path": "hockey/mens-college-hockey",
+   "game_no": 504,
+   "holder": "Michigan State",
+   "holder_short": "Michigan State",
+   "lg": "ncaah",
+   "opponent": "Minnesota",
+   "opponent_short": "Minnesota",
+   "reign_no": 4,
+   "since": "2026-11-21"
+  },
   "ncaah|Michigan|Michigan State|2026-11-21": {
    "belt_name": "The College Hockey Belt",
    "date": "2026-11-21",
