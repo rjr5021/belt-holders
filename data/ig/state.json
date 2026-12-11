@@ -1,6 +1,5 @@
 {
  "log": [
-  "2026-11-15 14:15 preview nhl|Nashville Predators|San Jose Sharks|2026-11-15 https://www.instagram.com/p/DfxgoiTo1Du/",
   "2026-11-15 18:28 result nwsl|Kansas City Current|Gotham FC|2026-11-15 https://www.instagram.com/p/Dfx9j4lFqaD/",
   "2026-11-15 18:28 result intl|Spain|England|2026-11-15 https://www.instagram.com/p/Dfx9nHwltU6/",
   "2026-11-15 23:38 result nhl|Nashville Predators|San Jose Sharks|2026-11-15 https://www.instagram.com/p/DfyhFf1HIXj/",
@@ -59,24 +58,10 @@
   "2026-12-07 21:47 result laliga|Athletic Bilbao|Real Madrid|2026-12-06 https://www.instagram.com/p/Dgq-HLAjL79/",
   "2026-12-07 21:47 result ligue1|Paris FC|Le Mans|2026-12-05 https://www.instagram.com/p/Dgq-JxCjERm/",
   "2026-12-07 21:47 result eredivisie|AZ Alkmaar|PSV Eindhoven|2026-12-05 https://www.instagram.com/p/Dgq-MbpjBE8/",
-  "2026-12-09 03:06 result nhl|Chicago Blackhawks|Pittsburgh Penguins|2026-12-08 https://www.instagram.com/p/DguHNIils8J/"
+  "2026-12-09 03:06 result nhl|Chicago Blackhawks|Pittsburgh Penguins|2026-12-08 https://www.instagram.com/p/DguHNIils8J/",
+  "2026-12-11 01:25 result nba|Houston Rockets|Los Angeles Clippers|2026-12-10 https://www.instagram.com/p/DgzFHtBESak/"
  ],
  "pending": {
-  "nba|Houston Rockets|Los Angeles Clippers|2026-12-10": {
-   "belt_name": "The NBA Belt",
-   "date": "2026-12-10",
-   "defenses": 3,
-   "espn_id": "401937117",
-   "espn_path": "basketball/nba",
-   "game_no": 7555,
-   "holder": "Houston Rockets",
-   "holder_short": "Rockets",
-   "lg": "nba",
-   "opponent": "Los Angeles Clippers",
-   "opponent_short": "Clippers",
-   "reign_no": 108,
-   "since": "2026-11-28"
-  },
   "ncaah|Michigan|Michigan State|2026-11-21": {
    "belt_name": "The College Hockey Belt",
    "date": "2026-11-21",
@@ -186,7 +171,6 @@
   "mls|FC Cincinnati|Nashville SC|2026-11-28"
  ],
  "results": [
-  "epl|Manchester City|Nottingham Forest|2026-11-07",
   "seriea|AS Roma|Sassuolo Calcio|2026-11-07",
   "bundesliga|Bayern Munich|1. FSV Mainz 05|2026-11-07",
   "ligue1|Paris FC|AJ Auxerre|2026-11-07",
@@ -245,7 +229,8 @@
   "laliga|Athletic Bilbao|Real Madrid|2026-12-06",
   "ligue1|Paris FC|Le Mans|2026-12-05",
   "eredivisie|AZ Alkmaar|PSV Eindhoven|2026-12-05",
-  "nhl|Chicago Blackhawks|Pittsburgh Penguins|2026-12-08"
+  "nhl|Chicago Blackhawks|Pittsburgh Penguins|2026-12-08",
+  "nba|Houston Rockets|Los Angeles Clippers|2026-12-10"
  ],
  "token_expires": "2027-02-05",
  "token_refreshed": "2026-12-08"
