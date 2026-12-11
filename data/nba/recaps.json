@@ -1898,5 +1898,81 @@
   ],
   "written": "2026-12-09",
   "model": "claude-sonnet-5-5"
+ },
+ "HOU|LAC|2026-12-10": {
+  "date": "2026-12-10",
+  "holder": "HOU",
+  "opponent": "LAC",
+  "outcome": "retained",
+  "headline": "Rockets Beat Clippers 127-113 and Keep the Belt",
+  "recap": [
+   "Houston arrived at the Intuit Dome holding the belt and left still holding it, beating the Los Angeles Clippers 127-113. The Rockets came out hot with a 40-point first quarter against a Clippers team that scored 28, and that early gap shaped the rest of the night.",
+   "Kevin Durant led Houston with 33 points. Alperen Sengun nearly had a triple-double, with 11 assists and 10 rebounds. The Rockets scored 30 in the second quarter and 34 in the fourth, which kept the Clippers from making a late push even after a 23-point third quarter.",
+   "Los Angeles got 22 points from Darius Garland, 11 rebounds from Rui Hachimura and 8 assists from Brandon Ingram. The Clippers scored 27, 27 and 31 after the opening quarter but never closed the early deficit. The belt stays in Houston, and the Rockets remain the team everyone has to beat."
+  ],
+  "leaders": [
+   {
+    "team": null,
+    "category": "Points",
+    "player": "Darius Garland",
+    "line": "22"
+   },
+   {
+    "team": null,
+    "category": "Assists",
+    "player": "Brandon Ingram",
+    "line": "8"
+   },
+   {
+    "team": null,
+    "category": "Rebounds",
+    "player": "Rui Hachimura",
+    "line": "11"
+   },
+   {
+    "team": "HOU",
+    "category": "Points",
+    "player": "Kevin Durant",
+    "line": "33"
+   },
+   {
+    "team": "HOU",
+    "category": "Assists",
+    "player": "Alperen Sengun",
+    "line": "11"
+   },
+   {
+    "team": "HOU",
+    "category": "Rebounds",
+    "player": "Alperen Sengun",
+    "line": "10"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "LA Clippers",
+    "home_away": "home",
+    "periods": [
+     "28",
+     "27",
+     "27",
+     "31"
+    ],
+    "score": "113"
+   },
+   {
+    "team": "Houston Rockets",
+    "home_away": "away",
+    "periods": [
+     "40",
+     "30",
+     "23",
+     "34"
+    ],
+    "score": "127"
+   }
+  ],
+  "written": "2026-12-11",
+  "model": "claude-sonnet-5-5"
  }
 }
