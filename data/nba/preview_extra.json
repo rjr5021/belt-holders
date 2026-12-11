@@ -1,20 +1,18 @@
 {
- "key": "HOU|LAC|2026-12-10",
- "updated": "2026-12-07T20:06Z",
- "start_utc": "2026-12-11T03:30Z",
+ "key": "HOU|CHI|2026-12-13",
+ "updated": "2026-12-11T05:54Z",
+ "start_utc": "2026-12-13T23:00Z",
  "espn": {
-  "event_id": "401937117",
-  "start_utc": "2026-12-11T03:30Z",
+  "event_id": "401910101",
+  "start_utc": "2026-12-13T23:00Z",
   "state": "pre",
-  "tv": [
-   "ClipperVision"
-  ],
+  "tv": [],
   "odds": null,
   "teams": {
-   "LAC": {
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-    "abbr": "LAC",
-    "record": "5-17",
+   "CHI": {
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+    "abbr": "CHI",
+    "record": "9-14",
     "rank": null,
     "home_away": "home"
    },
@@ -27,31 +25,29 @@
    }
   },
   "venue": {
-   "name": "Intuit Dome",
-   "city": "Inglewood",
-   "state": "CA",
+   "name": "United Center",
+   "city": "Chicago",
+   "state": "IL",
    "indoor": true
   }
  },
  "weather": null,
  "ai": {
-  "overview": "The Houston Rockets arrive in Los Angeles as the belt holders, carrying an 18-5 record against a Clippers team sitting at 5-17. If the Clippers win at home, the belt moves to them for the 66th time in their history, since they have held it 65 times before. Houston is trying to extend a reign in which it has defended the belt 3 times.",
+  "overview": "The Houston Rockets arrive in Chicago as the current belt holders, and the Chicago Bulls have a chance to take the lineal championship belt by beating them on 2026-12-13. Houston are 18-5 this season, while Chicago are 9-14. The Rockets have defended the belt 3 times in this reign, and the Bulls, who have held it 102 times before, want it back.",
   "key_matchups": [
-   "Houston's five-game winning streak, most recently W 121\u2013110 vs Phoenix Suns, against a Clippers team that has lost its last 2 games.",
-   "Close-game luck for the Clippers: they lost 104\u2013105 at Minnesota and 104\u2013105 vs New Orleans, so they have been in games late.",
-   "The recent head to head: Houston won 116-104 on 2026-11-23, but the Clippers took the 2026-02-11 meeting 105-102."
+   "Houston's five-game winning streak against Chicago's streak of just 1 win, a 106\u2013101 result at the Orlando Magic.",
+   "Houston's offense, which scored 131\u201393 against the Philadelphia 76ers and 121\u2013110 against the Phoenix Suns, against a Bulls team that allowed 118 to the Brooklyn Nets and 116 to the Cleveland Cavaliers.",
+   "A tight head-to-head series, with Houston ahead 77 to 74 over 151 games, and the Bulls winning the most recent meeting 132-124 on 2026-03-23."
   ],
-  "betting_angles": "The all-time series favors Houston 138 to 99 over 237 games, and the most recent meeting went Houston's way. Our Elo model makes Houston a clear favorite, which fits the form and record.",
+  "betting_angles": "Houston's form is strong: they have won their last 5 games and carry an 18-5 record against Chicago's 9-14. The head-to-head is close at 77-74 in Houston's favor, and Chicago won the latest meeting 132-124, so the Bulls have shown they can beat this opponent. Our Elo model still makes Houston a clear favorite.",
   "predicted_winner": "Houston Rockets",
-  "predicted_score": "Houston Rockets 115, Los Angeles Clippers 106",
-  "prediction_writeup": "The Rockets already beat Los Angeles 116-104 on 2026-11-23, which suggests they can handle this matchup again. The Clippers have kept several games tight, including 104\u2013105 at Minnesota, so a close stretch is possible. Still, Houston's consistency and the Elo edge point to the belt staying in Houston. This is a for-fun editorial call, not betting advice.",
-  "written": "2026-12-07",
+  "predicted_score": "Houston Rockets 118, Chicago Bulls 109",
+  "prediction_writeup": "Houston come in with 5 straight wins and an 18-5 record, including a 119\u2013114 win over the Toronto Raptors and a 110\u2013105 win over the Los Angeles Lakers. Chicago are 9-14 and lost 91\u2013118 to the Brooklyn Nets and 104\u2013116 to the Cleveland Cavaliers before their 106\u2013101 win at the Orlando Magic. The Bulls did win the last meeting 132-124, so an upset is possible, but the season-long gap and the Elo edge point to Houston. We have the Rockets holding the belt with a comfortable, if not dominant, road win.",
+  "written": "2026-12-11",
   "model": "claude-sonnet-5-5",
   "factcheck": {
-   "attempts": 2,
-   "dropped": [
-    "17"
-   ]
+   "attempts": 1,
+   "dropped": []
   }
  }
 }

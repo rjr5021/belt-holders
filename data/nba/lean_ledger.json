@@ -356,5 +356,15 @@
   "score": "Houston Rockets 115, Los Angeles Clippers 106",
   "made": "2026-12-07",
   "line": null
+ },
+ {
+  "key": "HOU|CHI|2026-12-13",
+  "date": "2026-12-13",
+  "holder": "HOU",
+  "challenger": "CHI",
+  "pick": "HOU",
+  "score": "Houston Rockets 118, Chicago Bulls 109",
+  "made": "2026-12-11",
+  "line": null
  }
 ]
