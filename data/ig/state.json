@@ -62,6 +62,21 @@
   "2026-12-11 01:25 result nhl|Chicago Blackhawks|Winnipeg Jets|2026-12-10 https://www.instagram.com/p/DgzFKp4kVRq/"
  ],
  "pending": {
+  "mls|Charlotte FC|New England Revolution|2026-12-12": {
+   "belt_name": "The MLS Belt",
+   "date": "2026-12-12",
+   "defenses": 0,
+   "espn_id": "401938766",
+   "espn_path": "soccer/usa.1",
+   "game_no": 1133,
+   "holder": "Charlotte FC",
+   "holder_short": "Charlotte",
+   "lg": "mls",
+   "opponent": "New England Revolution",
+   "opponent_short": "New England",
+   "reign_no": 2,
+   "since": "2026-12-06"
+  },
   "ncaah|Michigan State|Minnesota|2026-12-11": {
    "belt_name": "The College Hockey Belt",
    "date": "2026-12-11",
