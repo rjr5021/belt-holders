@@ -1,18 +1,5 @@
 [
  {
-  "id": "espn-401909456",
-  "date": "2026-12-11",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "BOS",
-  "away": "SA",
-  "neutral": "1",
-  "source": "espn",
-  "start_et": "20:00",
-  "venue": "Hinkle Fieldhouse",
-  "spread": -2.5
- },
- {
   "id": "espn-401910090",
   "date": "2026-12-12",
   "season": 2026,
@@ -36,7 +23,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Capital One Arena",
-  "spread": 1.5
+  "spread": -1.5
  },
  {
   "id": "espn-401910092",
@@ -62,7 +49,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "Rocket Arena",
-  "spread": 3.5
+  "spread": 2.5
  },
  {
   "id": "espn-401910094",
@@ -88,7 +75,7 @@
   "source": "espn",
   "start_et": "21:00",
   "venue": "Mortgage Matchup Center",
-  "spread": -2.5
+  "spread": -1.5
  },
  {
   "id": "espn-401910096",
@@ -101,7 +88,7 @@
   "source": "espn",
   "start_et": "21:30",
   "venue": "Delta Center",
-  "spread": -6.5
+  "spread": -5.5
  },
  {
   "id": "espn-401910097",
@@ -572,16 +559,16 @@
   "spread": null
  },
  {
-  "id": "espn-401910134",
+  "id": "espn-401910139",
   "date": "2026-12-18",
   "season": 2026,
   "season_type": "regular",
-  "home": "MIA",
-  "away": "LAC",
+  "home": "TOR",
+  "away": "GS",
   "neutral": "",
   "source": "espn",
   "start_et": "19:00",
-  "venue": "Kaseya Center",
+  "venue": "Scotiabank Arena",
   "spread": null
  },
  {
@@ -637,19 +624,6 @@
   "spread": null
  },
  {
-  "id": "espn-401910139",
-  "date": "2026-12-18",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "TOR",
-  "away": "GS",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "19:30",
-  "venue": "Scotiabank Arena",
-  "spread": null
- },
- {
   "id": "espn-401910137",
   "date": "2026-12-18",
   "season": 2026,
@@ -699,6 +673,19 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "FedExForum",
+  "spread": null
+ },
+ {
+  "id": "espn-401910134",
+  "date": "2026-12-18",
+  "season": 2026,
+  "season_type": "regular",
+  "home": "MIA",
+  "away": "LAC",
+  "neutral": "",
+  "source": "espn",
+  "start_et": "20:00",
+  "venue": "Kaseya Center",
   "spread": null
  },
  {
