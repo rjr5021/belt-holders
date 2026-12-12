@@ -62,6 +62,21 @@
   "2026-12-11 01:25 result nhl|Chicago Blackhawks|Winnipeg Jets|2026-12-10 https://www.instagram.com/p/DgzFKp4kVRq/"
  ],
  "pending": {
+  "epl|Manchester City|Chelsea|2026-12-12": {
+   "belt_name": "The English Football Belt",
+   "date": "2026-12-12",
+   "defenses": 4,
+   "espn_id": "401878742",
+   "espn_path": "soccer/eng.1",
+   "game_no": 4918,
+   "holder": "Manchester City",
+   "holder_short": "Man City",
+   "lg": "epl",
+   "opponent": "Chelsea",
+   "opponent_short": "Chelsea",
+   "reign_no": 62,
+   "since": "2026-08-23"
+  },
   "mls|Charlotte FC|New England Revolution|2026-12-12": {
    "belt_name": "The MLS Belt",
    "date": "2026-12-12",
