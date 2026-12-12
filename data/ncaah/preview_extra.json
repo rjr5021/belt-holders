@@ -1,21 +1,21 @@
 {
- "key": "MSU|MINN|2026-12-11",
- "updated": "2026-12-07T20:08Z",
- "start_utc": "2026-12-12T00:00Z",
+ "key": "MSU|MINN|2026-12-12",
+ "updated": "2026-12-12T14:50Z",
+ "start_utc": "2026-12-13T00:00Z",
  "espn": null,
  "weather": null,
  "ai": {
-  "overview": "Michigan State put the belt on the line at home against Minnesota on 2026-12-11. The Spartans have defended it 2 times in this reign, and Minnesota, who have held the belt 7 times before, are looking to take it back. Michigan State come in at 9-4-1 against Minnesota's 7-6-3.",
+  "overview": "Michigan State holds the belt and hosts Minnesota on 2026-12-12, one day after beating them 3-2 in the previous meeting. The Spartans have defended the belt 3 times in this reign, while Minnesota have held it 7 times before and are looking to take it back. A win by Minnesota would send the belt to them; a Michigan State win extends the reign.",
   "key_matchups": [
-   "Michigan State's 3-game winning streak against Minnesota's 2-game losing streak, which ended with L 5-7 at Notre Dame.",
-   "Goals against: Minnesota allowed 7 and 4 in their last two games at Notre Dame, while Michigan State just won 5-4 and 4-3 at Ohio State.",
-   "Recent head to head: Michigan State won 7-1 on 2026-03-05 and drew 3-3 the next night, though Minnesota still lead the all-time series 33 to 13 with 8 ties."
+   "Michigan State's 4-game winning streak against Minnesota's 3-game losing streak, with the Spartans coming off a 3-2 win in the last meeting.",
+   "Minnesota's defense: they allowed 7 at Notre Dame and 4 in an earlier game there, while Michigan State have scored 5 and 4 in their last two road games at Ohio State.",
+   "A short-turnaround rematch, with Minnesota trying to flip a one-goal loss and Michigan State trying to repeat it."
   ],
-  "betting_angles": "Michigan State have the better form, with 3 straight wins against Minnesota's 2 straight losses, and the better record at 9-4-1 to 7-6-3. Michigan State also won 3 of the last 5 meetings, including 3-2 and 3-1 in January 2026, and the other two were ties. Our Elo model makes Michigan State a clear favorite, though Minnesota's 33-13-8 all-time edge is a reminder the series has swung their way over the long run.",
+  "betting_angles": "Form favors Michigan State, who are 10-4-1 on the season and have won their last 4, while Minnesota at 7-7-3 have lost their last 3. The all-time head to head favors Minnesota, 33 wins to 14 with 8 ties, but recent meetings have gone Michigan State's way, including 3-2 on 2026-12-11 and 7-1 on 2026-03-05. Our Elo model makes Michigan State a clear favorite.",
   "predicted_winner": "Michigan State",
   "predicted_score": "Michigan State 4, Minnesota 2",
-  "prediction_writeup": "Michigan State look like the right side here. They have won 3 straight, including 5-4 and 4-3 at Ohio State, and they are at home. Minnesota have lost 2 straight at Notre Dame, 4-2 and then 7-5, which suggests their defense is under strain. Michigan State also hold the recent head-to-head edge, with wins of 3-2, 3-1 and 7-1 in the last few meetings, and the Elo model agrees. Expect a competitive game that Michigan State close out to defend the belt a third time.",
-  "written": "2026-12-07",
+  "prediction_writeup": "Michigan State come in with a 10-4-1 record and a 4-game winning streak, and they just beat Minnesota 3-2 the night before. Minnesota have lost 3 straight, including 5-7 and 2-4 results at Notre Dame, which points to defensive trouble. The Spartans have also won recent meetings with Minnesota, and the Elo model backs them as a clear favorite. Minnesota's long all-time series lead keeps this from being a lock, but home ice and form tip it toward another belt defense. This is just a for-fun editorial call.",
+  "written": "2026-12-12",
   "model": "claude-sonnet-5-5",
   "factcheck": {
    "attempts": 1,

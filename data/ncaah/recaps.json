@@ -206,5 +206,21 @@
   "linescore": [],
   "written": "2026-12-08",
   "model": "claude-sonnet-5-5"
+ },
+ "MSU|MINN|2026-12-11": {
+  "date": "2026-12-11",
+  "holder": "MSU",
+  "opponent": "MINN",
+  "outcome": "retained",
+  "headline": "Michigan State Beats Minnesota in OT, Keeps the Belt",
+  "recap": [
+   "Michigan State held onto the Belt Holders championship belt with a 3-2 overtime win over Minnesota. The Spartans entered the game as holders, and they left with the belt still in their hands.",
+   "The game went the distance. Minnesota challenged for the belt and forced the extra period, but Michigan State finished it in overtime to take the final result 3-2.",
+   "For the belt, nothing changes hands. Michigan State stays the lineal champion, and Minnesota's bid to take the belt ends one goal short."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-12",
+  "model": "claude-sonnet-5-5"
  }
 }
