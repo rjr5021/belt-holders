@@ -1,6 +1,5 @@
 {
  "log": [
-  "2026-11-15 18:28 result intl|Spain|England|2026-11-15 https://www.instagram.com/p/Dfx9nHwltU6/",
   "2026-11-15 23:38 result nhl|Nashville Predators|San Jose Sharks|2026-11-15 https://www.instagram.com/p/DfyhFf1HIXj/",
   "2026-11-16 17:45 preview nba|Miami Heat|Houston Rockets|2026-11-16 https://www.instagram.com/p/Df0daidFN0f/",
   "2026-11-16 23:49 result nba|Miami Heat|Houston Rockets|2026-11-16 https://www.instagram.com/p/Df1HEl2jmQI/",
@@ -59,7 +58,8 @@
   "2026-12-07 21:47 result eredivisie|AZ Alkmaar|PSV Eindhoven|2026-12-05 https://www.instagram.com/p/Dgq-MbpjBE8/",
   "2026-12-09 03:06 result nhl|Chicago Blackhawks|Pittsburgh Penguins|2026-12-08 https://www.instagram.com/p/DguHNIils8J/",
   "2026-12-11 01:25 result nba|Houston Rockets|Los Angeles Clippers|2026-12-10 https://www.instagram.com/p/DgzFHtBESak/",
-  "2026-12-11 01:25 result nhl|Chicago Blackhawks|Winnipeg Jets|2026-12-10 https://www.instagram.com/p/DgzFKp4kVRq/"
+  "2026-12-11 01:25 result nhl|Chicago Blackhawks|Winnipeg Jets|2026-12-10 https://www.instagram.com/p/DgzFKp4kVRq/",
+  "2026-12-12 01:22 result ncaah|Michigan State|Minnesota|2026-12-11 https://www.instagram.com/p/Dg1prG8EazR/"
  ],
  "pending": {
   "epl|Manchester City|Chelsea|2026-12-12": {
@@ -106,21 +106,6 @@
    "opponent_short": "New England",
    "reign_no": 2,
    "since": "2026-12-06"
-  },
-  "ncaah|Michigan State|Minnesota|2026-12-11": {
-   "belt_name": "The College Hockey Belt",
-   "date": "2026-12-11",
-   "defenses": 2,
-   "espn_id": "401923171",
-   "espn_path": "hockey/mens-college-hockey",
-   "game_no": 504,
-   "holder": "Michigan State",
-   "holder_short": "Michigan State",
-   "lg": "ncaah",
-   "opponent": "Minnesota",
-   "opponent_short": "Minnesota",
-   "reign_no": 4,
-   "since": "2026-11-21"
   },
   "ncaah|Michigan|Michigan State|2026-11-21": {
    "belt_name": "The College Hockey Belt",
@@ -231,7 +216,6 @@
   "mls|FC Cincinnati|Nashville SC|2026-11-28"
  ],
  "results": [
-  "bundesliga|Bayern Munich|1. FSV Mainz 05|2026-11-07",
   "ligue1|Paris FC|AJ Auxerre|2026-11-07",
   "nba|Cleveland Cavaliers|New York Knicks|2026-11-07",
   "nfl|New York Giants|Philadelphia Eagles|2026-11-08",
@@ -290,7 +274,8 @@
   "eredivisie|AZ Alkmaar|PSV Eindhoven|2026-12-05",
   "nhl|Chicago Blackhawks|Pittsburgh Penguins|2026-12-08",
   "nba|Houston Rockets|Los Angeles Clippers|2026-12-10",
-  "nhl|Chicago Blackhawks|Winnipeg Jets|2026-12-10"
+  "nhl|Chicago Blackhawks|Winnipeg Jets|2026-12-10",
+  "ncaah|Michigan State|Minnesota|2026-12-11"
  ],
  "token_expires": "2027-02-05",
  "token_refreshed": "2026-12-08"
