@@ -366,5 +366,15 @@
   "score": "Houston Rockets 118, Chicago Bulls 109",
   "made": "2026-12-11",
   "line": null
+ },
+ {
+  "key": "HOU|NYK|2026-12-14",
+  "date": "2026-12-14",
+  "holder": "HOU",
+  "challenger": "NYK",
+  "pick": "HOU",
+  "score": "Houston Rockets 118, New York Knicks 108",
+  "made": "2026-12-13",
+  "line": null
  }
 ]

@@ -1088,5 +1088,105 @@
   ],
   "written": "2026-12-07",
   "model": "claude-sonnet-5-5"
+ },
+ "TEN|DET|2026-12-13": {
+  "date": "2026-12-13",
+  "holder": "TEN",
+  "opponent": "DET",
+  "outcome": "changed",
+  "headline": "Lions Hold Off Titans 31-24 at Ford Field, Take the Belt",
+  "recap": [
+   "Detroit took the belt from Tennessee with a 31-24 win at Ford Field. Jared Goff opened the scoring with a 1-yard rush in the first quarter, then threw a 3-yard touchdown to Amon-Ra St. Brown early in the second. Carnell Tate answered with a 3-yard catch from Cam Ward, and the teams traded field goals before halftime: Jake Bates hit from 58 yards and Joey Slye from 31, leaving Detroit up 17-10.",
+   "The third quarter belonged to the Lions. Jameson Williams caught an 8-yard touchdown from Goff, then ran in a 3-yard score himself, and Detroit led 31-10. Williams finished with 6 catches for 132 yards. Goff went 24 of 33 for 286 yards and 2 touchdowns, and DJ Wonnum had 2 sacks.",
+   "Tennessee made a push in the fourth. Tony Pollard scored on a 4-yard run, then caught a 4-yard touchdown from Ward with 1:56 left to make it a one-score game. Ward threw for 256 yards and 2 touchdowns, and Tate had 112 yards receiving. The Titans got no closer, and the belt moves to Detroit."
+  ],
+  "leaders": [
+   {
+    "team": "DET",
+    "category": "Passing Yards",
+    "player": "Jared Goff",
+    "line": "24/33, 286 YDS, 2 TD"
+   },
+   {
+    "team": "DET",
+    "category": "Rushing Yards",
+    "player": "Isiah Pacheco",
+    "line": "15 CAR, 57 YDS"
+   },
+   {
+    "team": "DET",
+    "category": "Receiving Yards",
+    "player": "Jameson Williams",
+    "line": "6 REC, 132 YDS, 1 TD"
+   },
+   {
+    "team": "DET",
+    "category": "Sacks",
+    "player": "DJ Wonnum",
+    "line": "2"
+   },
+   {
+    "team": "DET",
+    "category": "Tackles",
+    "player": "Brian Branch",
+    "line": "9"
+   },
+   {
+    "team": "TEN",
+    "category": "Passing Yards",
+    "player": "Cam Ward",
+    "line": "29/40, 256 YDS, 2 TD"
+   },
+   {
+    "team": "TEN",
+    "category": "Rushing Yards",
+    "player": "Tony Pollard",
+    "line": "18 CAR, 62 YDS, 1 TD"
+   },
+   {
+    "team": "TEN",
+    "category": "Receiving Yards",
+    "player": "Carnell Tate",
+    "line": "6 REC, 112 YDS, 1 TD"
+   },
+   {
+    "team": "TEN",
+    "category": "Sacks",
+    "player": "Anthony Hill Jr.",
+    "line": "1"
+   },
+   {
+    "team": "TEN",
+    "category": "Tackles",
+    "player": "Anthony Hill Jr.",
+    "line": "11"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Detroit Lions",
+    "home_away": "home",
+    "periods": [
+     "7",
+     "10",
+     "14",
+     "0"
+    ],
+    "score": "31"
+   },
+   {
+    "team": "Tennessee Titans",
+    "home_away": "away",
+    "periods": [
+     "0",
+     "10",
+     "0",
+     "14"
+    ],
+    "score": "24"
+   }
+  ],
+  "written": "2026-12-13",
+  "model": "claude-sonnet-5-5"
  }
 }

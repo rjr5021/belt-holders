@@ -132,5 +132,19 @@
    "over_under": 54.5,
    "provider": "DraftKings"
   }
+ },
+ {
+  "key": "DET|MIN|2026-12-20",
+  "date": "2026-12-20",
+  "holder": "DET",
+  "challenger": "MIN",
+  "pick": "MIN",
+  "score": "Detroit Lions 20, Minnesota Vikings 24",
+  "made": "2026-12-13",
+  "line": {
+   "details": "MIN -2.5",
+   "over_under": 46.5,
+   "provider": "DraftKings"
+  }
  }
 ]

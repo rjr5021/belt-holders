@@ -1,52 +1,52 @@
 {
- "key": "HOU|CHI|2026-12-13",
- "updated": "2026-12-11T05:54Z",
- "start_utc": "2026-12-13T23:00Z",
+ "key": "HOU|NYK|2026-12-14",
+ "updated": "2026-12-13T23:50Z",
+ "start_utc": "2026-12-15T01:30Z",
  "espn": {
-  "event_id": "401910101",
-  "start_utc": "2026-12-13T23:00Z",
+  "event_id": "401910111",
+  "start_utc": "2026-12-15T01:30Z",
   "state": "pre",
   "tv": [],
   "odds": null,
   "teams": {
-   "CHI": {
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-    "abbr": "CHI",
-    "record": "9-14",
-    "rank": null,
-    "home_away": "home"
-   },
    "HOU": {
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
     "abbr": "HOU",
-    "record": "18-5",
+    "record": "19-5",
+    "rank": null,
+    "home_away": "home"
+   },
+   "NYK": {
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ny.png",
+    "abbr": "NY",
+    "record": "13-12",
     "rank": null,
     "home_away": "away"
    }
   },
   "venue": {
-   "name": "United Center",
-   "city": "Chicago",
-   "state": "IL",
+   "name": "Toyota Center (Houston)",
+   "city": "Houston",
+   "state": "TX",
    "indoor": true
   }
  },
  "weather": null,
  "ai": {
-  "overview": "The Houston Rockets arrive in Chicago as the current belt holders, and the Chicago Bulls have a chance to take the lineal championship belt by beating them on 2026-12-13. Houston are 18-5 this season, while Chicago are 9-14. The Rockets have defended the belt 3 times in this reign, and the Bulls, who have held it 102 times before, want it back.",
+  "overview": "The Houston Rockets put the belt on the line at home against the New York Knicks on 2026-12-14. Houston come in at 19-5 and have won their last 5 games, while New York sit at 13-12. If the Knicks win, they take the belt for the first time since they last held it, adding to the 206 times they have held it before.",
   "key_matchups": [
-   "Houston's five-game winning streak against Chicago's streak of just 1 win, a 106\u2013101 result at the Orlando Magic.",
-   "Houston's offense, which scored 131\u201393 against the Philadelphia 76ers and 121\u2013110 against the Phoenix Suns, against a Bulls team that allowed 118 to the Brooklyn Nets and 116 to the Cleveland Cavaliers.",
-   "A tight head-to-head series, with Houston ahead 77 to 74 over 151 games, and the Bulls winning the most recent meeting 132-124 on 2026-03-23."
+   "Houston's 5-game winning streak against a Knicks team that has lost 4 of its last 5, with the lone win coming 114\u2013103 at Charlotte.",
+   "Houston's scoring form: 127\u2013113 at the Clippers and 131\u201393 against Philadelphia, versus a Knicks side that managed 98\u2013104 at Miami in its latest game.",
+   "A rivalry that is nearly even all-time at 83 for Houston and 84 for New York, with New York winning 108\u2013106 in February before Houston answered 111\u201394 on 2026-03-31."
   ],
-  "betting_angles": "Houston's form is strong: they have won their last 5 games and carry an 18-5 record against Chicago's 9-14. The head-to-head is close at 77-74 in Houston's favor, and Chicago won the latest meeting 132-124, so the Bulls have shown they can beat this opponent. Our Elo model still makes Houston a clear favorite.",
+  "betting_angles": "Houston's form is the clearest signal: 5 straight wins, a 19-5 record, and a 127\u2013113 win in their latest outing. New York are 13-12 and dropped their most recent game 98\u2013104 at Miami. The all-time series is almost level at 83-84, but our Elo model still makes Houston a clear favorite.",
   "predicted_winner": "Houston Rockets",
-  "predicted_score": "Houston Rockets 118, Chicago Bulls 109",
-  "prediction_writeup": "Houston come in with 5 straight wins and an 18-5 record, including a 119\u2013114 win over the Toronto Raptors and a 110\u2013105 win over the Los Angeles Lakers. Chicago are 9-14 and lost 91\u2013118 to the Brooklyn Nets and 104\u2013116 to the Cleveland Cavaliers before their 106\u2013101 win at the Orlando Magic. The Bulls did win the last meeting 132-124, so an upset is possible, but the season-long gap and the Elo edge point to Houston. We have the Rockets holding the belt with a comfortable, if not dominant, road win.",
-  "written": "2026-12-11",
+  "predicted_score": "Houston Rockets 118, New York Knicks 108",
+  "prediction_writeup": "Houston have been the steadier team, with a 19-5 record and 5 consecutive wins, including 127\u2013113 at the Clippers. New York have struggled on the road lately, losing 98\u2013104 at Miami and 103\u2013114 at Milwaukee. The Knicks did win 108\u2013106 in February, so the matchup is not a lopsided one historically, but Houston won the most recent meeting 111\u201394 on 2026-03-31. At home and in form, we expect the Rockets to defend the belt again. This is a for-fun editorial call.",
+  "written": "2026-12-13",
   "model": "claude-sonnet-5-5",
   "factcheck": {
-   "attempts": 1,
+   "attempts": 2,
    "dropped": []
   }
  }

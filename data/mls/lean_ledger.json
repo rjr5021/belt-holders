@@ -162,5 +162,19 @@
    "over_under": 2.5,
    "provider": "DraftKings"
   }
+ },
+ {
+  "key": "NE|VAN|2026-12-18",
+  "date": "2026-12-18",
+  "holder": "NE",
+  "challenger": "VAN",
+  "pick": "VAN",
+  "score": "New England Revolution 1, Vancouver Whitecaps 2",
+  "made": "2026-12-13",
+  "line": {
+   "details": "VAN -190",
+   "over_under": 2.5,
+   "provider": "DraftKings"
+  }
  }
 ]

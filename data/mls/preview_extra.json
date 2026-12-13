@@ -1,55 +1,56 @@
 {
- "key": "CLT|NE|2026-12-12",
- "updated": "2026-12-07T20:07Z",
- "start_utc": "2026-12-12T23:30Z",
+ "key": "NE|VAN|2026-12-18",
+ "updated": "2026-12-13T23:50Z",
+ "start_utc": "2026-12-19T02:00Z",
  "espn": {
-  "event_id": "401938766",
-  "start_utc": "2026-12-12T23:30Z",
+  "event_id": "401938809",
+  "start_utc": "2026-12-19T02:00Z",
   "state": "pre",
   "tv": [
+   "Fox",
    "Apple TV"
   ],
   "odds": {
-   "details": "NE +105",
+   "details": "VAN -190",
    "over_under": 2.5,
    "provider": "DraftKings"
   },
   "teams": {
-   "NE": {
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/189.png",
-    "abbr": "NE",
+   "VAN": {
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9727.png",
+    "abbr": "VAN",
     "record": null,
     "rank": null,
     "home_away": "home"
    },
-   "CLT": {
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21300.png",
-    "abbr": "CLT",
+   "NE": {
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/189.png",
+    "abbr": "NE",
     "record": null,
     "rank": null,
     "home_away": "away"
    }
   },
   "venue": {
-   "name": "Gillette Stadium",
-   "city": "Foxborough, Massachusetts",
+   "name": "BC Place",
+   "city": "Vancouver",
    "state": null,
    "indoor": null
   }
  },
  "weather": null,
  "ai": {
-  "overview": "Charlotte FC bring the belt to New England on 2026-12-12 in a playoff-season game with the title on the line. Charlotte have defended the belt 0 times in this reign, so this is their first defense. New England Revolution have held the belt 28 times before and want it back.",
+  "overview": "The New England Revolution arrive in Vancouver holding the belt, riding a playoff run, while the Whitecaps look to take it with a home win. The Revolution have defended the belt 0 times in this reign, so this is their first test as holders. Vancouver have held the belt 6 times before.",
   "key_matchups": [
-   "Charlotte's 3-game winning streak against New England's 2-game winning streak, with both teams winning their most recent playoff games",
-   "Playoff form: Charlotte beat Chicago Fire twice and FC Cincinnati, while New England beat Philadelphia Union and Columbus Crew after a 0-1 loss",
-   "A tight head-to-head series: New England lead 6 to 4 over 10 games, and the last two meetings were 1-0 results, split one each"
+   "Playoff momentum: New England have won their last 3 games, but Vancouver have won their last 5 games.",
+   "Regular-season pedigree: Vancouver finished 23-8-7 against New England's 22-13-4.",
+   "History: New England lead the all-time head to head 6 wins to 2 with 4 ties, and won the last meeting 3-2 in 2024."
   ],
-  "betting_angles": "Our Elo model sees this as a toss-up, which fits two teams on winning runs. New England have the better season record at 21-13-4 to Charlotte's 18-10-9, and they lead the all-time head to head 6 to 4. Charlotte hold a recent edge, having won 2026-05-23 by 1-0 and 2025-08-30 by 2-1, though New England won 2026-05-02 by 1-0.",
-  "predicted_winner": "Charlotte FC",
-  "predicted_score": "Charlotte FC 2, New England Revolution 1",
-  "prediction_writeup": "This is a close call, and the Elo model agrees it is a toss-up. Charlotte have won their last 3 games, including a 3-1 win vs FC Cincinnati, and they scored 2 or more goals in each of those. They also won the most recent meeting 1-0 on 2026-05-23. New England's better season record of 21-13-4 and their 6-4 series lead keep this tight, so we lean Charlotte to hold the belt in a narrow 2-1 game. It is a for-fun editorial call, not betting advice.",
-  "written": "2026-12-07",
+  "betting_angles": "Form favors Vancouver, who have won their last 5 games including a 2-0 win vs St. Louis City SC, while New England's last 3 wins are the longer-running part of an otherwise mixed run that includes a 0-1 loss at Philadelphia Union. The head-to-head record leans New England at 6 wins to 2, but the most recent meetings are old news in a playoff setting. Our Elo model makes New England a clear underdog in this game.",
+  "predicted_winner": "Vancouver Whitecaps",
+  "predicted_score": "New England Revolution 1, Vancouver Whitecaps 2",
+  "prediction_writeup": "Vancouver have won their last 5 games and carry the better season record at 23-8-7. New England have history on their side with 6 wins in 12 all-time meetings, and their last 3 wins show they can handle playoff pressure. Still, Vancouver at home with that form and the Elo model's clear lean is hard to pick against. Expect a tight game where the Whitecaps take the belt by a goal. This is a for-fun editorial call.",
+  "written": "2026-12-13",
   "model": "claude-sonnet-5-5",
   "factcheck": {
    "attempts": 1,
