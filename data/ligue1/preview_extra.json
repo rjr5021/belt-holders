@@ -1,53 +1,21 @@
 {
- "key": "Paris FC|Paris Saint-Germain|2026-12-12",
- "updated": "2026-12-07T19:59Z",
- "start_utc": "2026-12-12T16:15Z",
- "espn": {
-  "event_id": "401876370",
-  "start_utc": "2026-12-12T16:15Z",
-  "state": "pre",
-  "tv": [],
-  "odds": {
-   "details": "PSG -230",
-   "over_under": 3.5,
-   "provider": "DraftKings"
-  },
-  "teams": {
-   "Paris Saint-Germain": {
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/160.png",
-    "abbr": "PSG",
-    "record": "10-2-1",
-    "rank": null,
-    "home_away": "home"
-   },
-   "Paris FC": {
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/6851.png",
-    "abbr": "PAR",
-    "record": "7-3-3",
-    "rank": null,
-    "home_away": "away"
-   }
-  },
-  "venue": {
-   "name": "Parc des Princes",
-   "city": "Paris",
-   "state": null,
-   "indoor": null
-  }
- },
+ "key": "Paris FC|Le Havre AC|2027-01-02",
+ "updated": "2026-12-13T06:28Z",
+ "start_utc": null,
+ "espn": null,
  "weather": null,
  "ai": {
-  "overview": "Paris FC bring the belt across the city to face Paris Saint-Germain on 2026-12-12, and this is their first defense of this reign (0 so far). The two clubs have never met with the belt on the line, and PSG have held it 36 times before. If PSG win, the belt goes back to them.",
+  "overview": "Paris FC put the belt on the line at home against Le Havre AC on 2027-01-02. Paris FC have defended the belt 0 times in this reign, so this is their first chance at a defense. Le Havre AC have held the belt 8 times before and would take it back with a win.",
   "key_matchups": [
-   "Paris FC beat PSG 2-1 on 2026-05-17, but PSG won the meeting before that, 2-1 on 2026-01-04. The all-time series is level at 1 win each with 2 ties.",
-   "Paris FC are 3-0-2 this season and PSG are 2-1-2. Paris FC have won 3 of their last 5, including a 3-2 win at Olympique Marseille.",
-   "PSG have won their last 2 games, 1-0 at Stade Brest and 2-1 at Olympique Marseille. Before that they lost 1-2 to AS Monaco and drew 2-2 at both Lille OSC and Stade Rennes."
+   "Paris FC's home form against a Le Havre AC side that is 0-3-2 this season.",
+   "Paris FC's attack, which scored 3 at Olympique Marseille and 3 against OGC Nice, against a Le Havre AC defense that conceded 3 at Toulouse FC.",
+   "Their past meetings: Paris FC won 3-2 on 2026-03-22 and the two drew 0-0 on 2025-12-07, so the head-to-head is tight."
   ],
-  "betting_angles": "Our Elo model makes Paris FC a clear underdog despite their 3-0-2 record. PSG come in with a 2-game winning streak, while Paris FC have won only their last 1 game after a 0-0 draw with Olympique Lyon. Head to head is level, and Paris FC won the most recent meeting 2-1 on 2026-05-17, so the series offers them some hope even if the rating favors PSG.",
-  "predicted_winner": "Paris Saint-Germain",
-  "predicted_score": "Paris FC 1, Paris Saint-Germain 2",
-  "prediction_writeup": "We are leaning toward Paris Saint-Germain, mostly because the Elo model sees a clear gap and PSG have won their last 2 games, including 2-1 at Olympique Marseille. Paris FC have real credentials, with a 3-0-2 record and a 2-1 win over RC Strasbourg last time out, and they beat PSG 2-1 on 2026-05-17. But PSG won the meeting before that, 2-1 on 2026-01-04, and the home side should find enough to take the belt back. Expect a close game, with Paris FC scoring at least once. This is a for-fun editorial call, not betting advice.",
-  "written": "2026-12-07",
+  "betting_angles": "Paris FC are 3-0-2 this season and won their last game 2-1 against RC Strasbourg, while Le Havre AC are 0-3-2 and lost 2-3 at Toulouse FC. Paris FC lead the all-time head to head 1-0 with 1 tie, and our Elo model makes them a clear favorite. Both of their last two meetings were low-margin games, so a close result is still possible.",
+  "predicted_winner": "Paris FC",
+  "predicted_score": "Paris FC 2, Le Havre AC 1",
+  "prediction_writeup": "Paris FC are 3-0-2 this season, while Le Havre AC are 0-3-2 and still looking for a first win. Paris FC beat RC Strasbourg 2-1 in their last game, and Le Havre AC lost 2-3 at Toulouse FC. Our Elo model also makes Paris FC a clear favorite. Their last meeting, a 3-2 Paris FC win on 2026-03-22, was close, so I expect Le Havre AC to score. Paris FC should still hold the belt, 2-1.",
+  "written": "2026-12-13",
   "model": "claude-sonnet-5-5",
   "factcheck": {
    "attempts": 1,

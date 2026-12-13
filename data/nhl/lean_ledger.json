@@ -478,5 +478,15 @@
   "score": "Chicago Blackhawks 4, Utah Mammoth 3",
   "made": "2026-12-11",
   "line": null
+ },
+ {
+  "key": "CHI|OTT|2026-12-18",
+  "date": "2026-12-18",
+  "holder": "CHI",
+  "challenger": "OTT",
+  "pick": "OTT",
+  "score": "Chicago Blackhawks 2, Ottawa Senators 3",
+  "made": "2026-12-13",
+  "line": null
  }
 ]

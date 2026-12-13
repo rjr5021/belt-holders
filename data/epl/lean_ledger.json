@@ -120,5 +120,19 @@
    "over_under": 3.5,
    "provider": "DraftKings"
   }
+ },
+ {
+  "key": "Manchester City|Hull City|2026-12-19",
+  "date": "2026-12-19",
+  "holder": "Manchester City",
+  "challenger": "Hull City",
+  "pick": "Manchester City",
+  "score": "Manchester City 2, Hull City 1",
+  "made": "2026-12-13",
+  "line": {
+   "details": "MNC -525",
+   "over_under": 3.5,
+   "provider": "DraftKings"
+  }
  }
 ]

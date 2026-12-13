@@ -168,5 +168,15 @@
   "score": "Michigan State 4, Minnesota 2",
   "made": "2026-12-12",
   "line": null
+ },
+ {
+  "key": "MINN|MICH|2027-01-08",
+  "date": "2027-01-08",
+  "holder": "MINN",
+  "challenger": "MICH",
+  "pick": "MICH",
+  "score": "Minnesota 2, Michigan 4",
+  "made": "2026-12-13",
+  "line": null
  }
 ]

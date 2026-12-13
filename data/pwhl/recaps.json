@@ -14,5 +14,21 @@
   "linescore": [],
   "written": "2026-12-07",
   "model": "claude-sonnet-5-5"
+ },
+ "VAN|VGS|2026-12-12": {
+  "date": "2026-12-12",
+  "holder": "VAN",
+  "opponent": "VGS",
+  "outcome": "retained",
+  "headline": "Goldeneyes Shut Out Las Vegas 2-0, Keep the Belt",
+  "recap": [
+   "Vancouver defended the belt at home, beating PWHL Las Vegas 2-0. The Goldeneyes held Las Vegas scoreless and did enough at the other end to take the win.",
+   "Las Vegas came in as the challenger and left without the belt or a goal. The shutout made the Goldeneyes' title defense a clean one.",
+   "The belt stays in Vancouver, and Las Vegas will have to wait for another shot at the lineal title."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-13",
+  "model": "claude-sonnet-5-5"
  }
 }

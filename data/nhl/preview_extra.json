@@ -1,58 +1,58 @@
 {
- "key": "CHI|UTA|2026-12-12",
- "updated": "2026-12-11T05:55Z",
- "start_utc": "2026-12-13T00:00Z",
+ "key": "CHI|OTT|2026-12-18",
+ "updated": "2026-12-13T06:27Z",
+ "start_utc": "2026-12-18T18:00Z",
  "espn": {
-  "event_id": "401892917",
-  "start_utc": "2026-12-13T00:00Z",
+  "event_id": "401891810",
+  "start_utc": "2026-12-18T18:00Z",
   "state": "pre",
   "tv": [
    "ESPN+",
-   "CHSN",
-   "Utah 16"
+   "NHL Net",
+   "CHSN"
   ],
   "odds": null,
   "teams": {
-   "CHI": {
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
-    "abbr": "CHI",
-    "record": "12-19-2",
+   "OTT": {
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png",
+    "abbr": "OTT",
+    "record": "22-9-4",
     "rank": null,
     "home_away": "home"
    },
-   "UTA": {
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/uta.png",
-    "abbr": "UTA",
-    "record": "17-13-3",
+   "CHI": {
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
+    "abbr": "CHI",
+    "record": "12-20-2",
     "rank": null,
     "home_away": "away"
    }
   },
   "venue": {
-   "name": "United Center",
-   "city": "Chicago",
-   "state": "IL",
+   "name": "PSD Bank Dome",
+   "city": "D\u00fcsseldorf",
+   "state": null,
    "indoor": true
   }
  },
  "weather": null,
  "ai": {
-  "overview": "The Chicago Blackhawks hold the belt and host the Utah Mammoth on 2026-12-12. Chicago have defended the belt 4 times in this reign, while Utah have held it 3 times before and are looking to take it back. The two teams have never met with the belt on the line, so this is a first.",
+  "overview": "Chicago Blackhawks arrive in Ottawa as the belt holder on a 5-game winning streak, with a chance to extend their reign. The two have never met with the belt on the line.",
   "key_matchups": [
-   "Chicago's win streak: the Blackhawks have won their last 5 games, including W 3\u20132 at Winnipeg Jets, against a Utah side that has won only its last 1 game.",
-   "Utah's scoring swings: the Mammoth went W 6\u20135 at Nashville Predators and L 4\u20137 at Dallas Stars, then shut out Montr\u00e9al Canadiens 1\u20130, so their games have been unpredictable.",
-   "Recent head to head: Utah won 6-0 on 2026-10-01, but Chicago won the three meetings before that, including 3-2 on 2026-03-09."
+   "Chicago's 5-game winning streak against Ottawa's mixed recent run of W, L, W, L, W",
+   "Two one-goal wins for Chicago in a row (3-2 at Winnipeg, 3-2 vs Minnesota) against an Ottawa side that just won 3-2 at Nashville",
+   "Chicago's 32-13 all-time edge in the head to head against Ottawa's 6-4 win in the most recent meeting on 2025-12-20"
   ],
-  "betting_angles": "Chicago's recent form is strong, with 5 straight wins, though their 12-16 record trails Utah's 15-14. The all-time head to head favors Chicago 5 to 4 over 9 games, but Utah took the latest meeting 6-0. Our Elo model makes this a toss-up, so the numbers do not separate the teams.",
-  "predicted_winner": "Chicago Blackhawks",
-  "predicted_score": "Chicago Blackhawks 4, Utah Mammoth 3",
-  "prediction_writeup": "This looks like a coin flip on paper, with Elo calling it a toss-up. Chicago get the nod because they have won their last 5 games and are at home with the belt. Still, Chicago's recent run of tight wins, such as 3-2 over Minnesota Wild, suggests they can take another close one. It's a for-fun editorial call, not betting advice.",
-  "written": "2026-12-11",
+  "betting_angles": "The all-time head to head leans Chicago at 32 wins to 13 with 2 ties, though Ottawa won the last meeting 6-4. Chicago has won tight games lately, which makes the numbers a closer call than the record suggests.",
+  "predicted_winner": "Ottawa Senators",
+  "predicted_score": "Chicago Blackhawks 2, Ottawa Senators 3",
+  "prediction_writeup": "We lean Ottawa. Chicago's 5-game winning streak and its 3-2 wins in the last two games say this will not be easy for Ottawa. Still, Ottawa won the most recent meeting 6-4 and has held the belt 39 times before, so we expect the belt to change hands in a tight one. This is a for-fun editorial call, not betting advice.",
+  "written": "2026-12-13",
   "model": "claude-sonnet-5-5",
   "factcheck": {
    "attempts": 2,
    "dropped": [
-    "14"
+    "11"
    ]
   }
  }

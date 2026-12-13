@@ -1,25 +1,27 @@
 {
- "key": "Bayern Munchen|1899 Hoffenheim|2026-12-12",
- "updated": "2026-12-07T20:08Z",
+ "key": "Bayern Munchen|Werder Bremen|2026-12-19",
+ "updated": "2026-12-13T06:28Z",
  "start_utc": null,
  "espn": null,
  "weather": null,
  "ai": {
-  "overview": "Bayern Munich put the belt on the line at TSG Hoffenheim on 2026-12-12. Bayern have defended it 14 times in this reign, while Hoffenheim have held the belt 4 times before and are looking to add a fifth stint. The two have met 12 times with the belt at stake.",
+  "overview": "Bayern have defended the belt 14 times in this reign, while Bremen have held it 45 times before and would love to take it back. The two have met 26 times with the belt on the line.",
   "key_matchups": [
-   "Bayern's attack against a Hoffenheim defense that conceded 3 at SC Paderborn 07, 3 against Borussia Dortmund, 3 at 1. FC K\u00f6ln and 4 at Borussia M\u00f6nchengladbach",
-   "Hoffenheim's 2\u20131 win over VfB Stuttgart as proof they can score, against a Bayern side that beat Stuttgart 5\u20131 and Union Berlin 7\u20130",
-   "Bayern's 0\u20130 draw at FC Schalke 04 as a reminder that their offense can be stifled on the road"
+   "Bayern's momentum: they come in off a 7\u20130 win vs 1. FC Union Berlin and have won their last 2 games.",
+   "Bremen's attack: they beat FC Augsburg 3\u20132 and RB Leipzig 3\u20131 recently, so they can score, but they also lost 1\u20134 at SC Freiburg.",
+   "Head to head: Bayern have won the last meetings by scores like 3\u20130, 4\u20130, 3\u20130 and 5\u20130, with Bremen's last win in the series coming 1\u20130 on 2024-01-21."
   ],
-  "betting_angles": "Bayern come in having won their last 2 games, including a 7\u20130 result against 1. FC Union Berlin, and sit at 3-0-1 this season, while Hoffenheim are 1-3 and have lost their last 1 game. The head-to-head record is lopsided at Bayern 24, Hoffenheim 5, with 7 ties in 36 games, and Bayern won the last 4 meetings, including 5-1 on 2026-02-08. Hoffenheim's last win over Bayern came on 2024-05-18 (4-2), and our Elo model makes Bayern a clear favorite.",
+  "betting_angles": "Bayern's form is strong, including a 7\u20130 win and 5\u20131 results against VfB Stuttgart and 1. FC K\u00f6ln, and their record this season is 3-0-1. The all-time head to head favors Bayern 65 to 27 with 26 ties, and the recent meetings have been lopsided. Our Elo model makes Bayern Munich a clear favorite, though Bremen's 3\u20132 win over FC Augsburg shows they are capable of finding goals.",
   "predicted_winner": "Bayern Munich",
-  "predicted_score": "Bayern Munich 3, TSG Hoffenheim 1",
-  "prediction_writeup": "Bayern bring the stronger form, with wins of 7\u20130 vs 1. FC Union Berlin and 2\u20131 at SV Elversberg in their last 2 games. Hoffenheim are 1-3 this season and have conceded 3 or more in four of their last 5 matches. The history also favors the visitors, who lead the all-time series 24 to 5 and won the last four meetings, including 5-1 on 2026-02-08. Hoffenheim have the ability to score, as their 2\u20131 win over VfB Stuttgart showed, so a goal for the hosts is plausible. Still, I expect Bayern to keep the belt with a comfortable road win.",
-  "written": "2026-12-07",
+  "predicted_score": "Bayern Munich 3, Werder Bremen 1",
+  "prediction_writeup": "Bayern Munich are the pick. They arrive after a 7\u20130 win vs 1. FC Union Berlin and have won their last 2 games. The head to head record of 65 wins to 27 for Bremen, plus a 3\u20130 Bayern win on 2026-02-14, points the same way. Bremen's recent 3\u20132 and 3\u20131 wins show they can score, so I expect them to get one, but Bayern should keep the belt. This is a for-fun editorial call, not betting advice.",
+  "written": "2026-12-13",
   "model": "claude-sonnet-5-5",
   "factcheck": {
-   "attempts": 1,
-   "dropped": []
+   "attempts": 2,
+   "dropped": [
+    "19"
+   ]
   }
  }
 }

@@ -222,5 +222,21 @@
   "linescore": [],
   "written": "2026-12-12",
   "model": "claude-sonnet-5-5"
+ },
+ "MSU|MINN|2026-12-12": {
+  "date": "2026-12-12",
+  "holder": "MSU",
+  "opponent": "MINN",
+  "outcome": "changed",
+  "headline": "Minnesota routs Michigan State 5-1 and takes the belt",
+  "recap": [
+   "Minnesota went into East Lansing and beat Michigan State 5-1, and the lineal belt changed hands as a result. The Golden Gophers were the visitors, and they left with the title.",
+   "Michigan State came in as the holder and scored once. Minnesota scored five, and the four-goal margin left little doubt about who took the belt.",
+   "Minnesota is now the lineal NCAA Hockey belt holder. The next team to beat the Golden Gophers will take it from them."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-13",
+  "model": "claude-sonnet-5-5"
  }
 }

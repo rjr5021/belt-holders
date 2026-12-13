@@ -116,5 +116,15 @@
    "over_under": 3.5,
    "provider": "DraftKings"
   }
+ },
+ {
+  "key": "Paris FC|Le Havre AC|2027-01-02",
+  "date": "2027-01-02",
+  "holder": "Paris FC",
+  "challenger": "Le Havre AC",
+  "pick": "Paris FC",
+  "score": "Paris FC 2, Le Havre AC 1",
+  "made": "2026-12-13",
+  "line": null
  }
 ]
