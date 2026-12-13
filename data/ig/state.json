@@ -1,6 +1,5 @@
 {
  "log": [
-  "2026-11-16 23:49 result nba|Miami Heat|Houston Rockets|2026-11-16 https://www.instagram.com/p/Df1HEl2jmQI/",
   "2026-11-17 16:31 preview nhl|San Jose Sharks|Calgary Flames|2026-11-17 https://www.instagram.com/p/Df25u8DIwqO/",
   "2026-11-18 00:42 result nhl|San Jose Sharks|Calgary Flames|2026-11-17 https://www.instagram.com/p/Df3x785DjWJ/",
   "2026-11-18 16:06 preview nba|Miami Heat|Milwaukee Bucks|2026-11-18 https://www.instagram.com/p/Df5bwFeIPI6/",
@@ -59,24 +58,10 @@
   "2026-12-11 01:25 result nhl|Chicago Blackhawks|Winnipeg Jets|2026-12-10 https://www.instagram.com/p/DgzFKp4kVRq/",
   "2026-12-12 01:22 result ncaah|Michigan State|Minnesota|2026-12-11 https://www.instagram.com/p/Dg1prG8EazR/",
   "2026-12-13 00:04 result nhl|Chicago Blackhawks|Utah Mammoth|2026-12-12 https://www.instagram.com/p/Dg4Ffv1FWvd/",
-  "2026-12-13 00:04 result mls|Charlotte FC|New England Revolution|2026-12-12 https://www.instagram.com/p/Dg4FiyLlShs/"
+  "2026-12-13 00:04 result mls|Charlotte FC|New England Revolution|2026-12-12 https://www.instagram.com/p/Dg4FiyLlShs/",
+  "2026-12-13 00:04 result epl|Manchester City|Chelsea|2026-12-12 https://www.instagram.com/p/Dg4Fle0FSBE/"
  ],
  "pending": {
-  "epl|Manchester City|Chelsea|2026-12-12": {
-   "belt_name": "The English Football Belt",
-   "date": "2026-12-12",
-   "defenses": 4,
-   "espn_id": "401878742",
-   "espn_path": "soccer/eng.1",
-   "game_no": 4918,
-   "holder": "Manchester City",
-   "holder_short": "Man City",
-   "lg": "epl",
-   "opponent": "Chelsea",
-   "opponent_short": "Chelsea",
-   "reign_no": 62,
-   "since": "2026-08-23"
-  },
   "ligue1|Paris FC|Paris Saint-Germain|2026-12-12": {
    "belt_name": "The Ligue 1 Belt",
    "date": "2026-12-12",
@@ -216,7 +201,6 @@
   "mls|FC Cincinnati|Nashville SC|2026-11-28"
  ],
  "results": [
-  "nfl|New York Giants|Philadelphia Eagles|2026-11-08",
   "nhl|Buffalo Sabres|Vegas Golden Knights|2026-11-08",
   "eredivisie|AZ Alkmaar|FC Groningen|2026-11-08",
   "nba|New York Knicks|Milwaukee Bucks|2026-11-10",
@@ -275,7 +259,8 @@
   "nhl|Chicago Blackhawks|Winnipeg Jets|2026-12-10",
   "ncaah|Michigan State|Minnesota|2026-12-11",
   "nhl|Chicago Blackhawks|Utah Mammoth|2026-12-12",
-  "mls|Charlotte FC|New England Revolution|2026-12-12"
+  "mls|Charlotte FC|New England Revolution|2026-12-12",
+  "epl|Manchester City|Chelsea|2026-12-12"
  ],
  "token_expires": "2027-02-05",
  "token_refreshed": "2026-12-08"
