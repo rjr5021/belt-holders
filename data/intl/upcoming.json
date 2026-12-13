@@ -1,16 +1,5 @@
 [
  {
-  "id": "int-espn-401930977",
-  "date": "2026-12-13",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "United States",
-  "away": "Jamaica",
-  "neutral": "",
-  "start_et": "15:30",
-  "tournament": "Friendly"
- },
- {
   "id": "int-espn-401931515",
   "date": "2027-01-02",
   "season": 2027,

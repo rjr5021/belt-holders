@@ -1,32 +1,5 @@
 [
  {
-  "id": "of-2026-135",
-  "date": "2026-12-12",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "FC Utrecht",
-  "away": "Fortuna Sittard",
-  "start_et": "10:30"
- },
- {
-  "id": "of-2026-136",
-  "date": "2026-12-12",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "sc Heerenveen",
-  "away": "Go Ahead Eagles",
-  "start_et": "12:45"
- },
- {
-  "id": "of-2026-137",
-  "date": "2026-12-12",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "PEC Zwolle",
-  "away": "SBV Excelsior",
-  "start_et": "15:00"
- },
- {
   "id": "of-2026-138",
   "date": "2026-12-13",
   "season": 2026,
