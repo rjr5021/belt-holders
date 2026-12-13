@@ -62,6 +62,21 @@
   "2026-12-13 00:04 result epl|Manchester City|Chelsea|2026-12-12 https://www.instagram.com/p/Dg4Fle0FSBE/"
  ],
  "pending": {
+  "laliga|Athletic Bilbao|Deportivo La Coru\u00f1a|2026-12-13": {
+   "belt_name": "The La Liga Belt",
+   "date": "2026-12-13",
+   "defenses": 2,
+   "espn_id": "401882774",
+   "espn_path": "soccer/esp.1",
+   "game_no": 3116,
+   "holder": "Athletic Bilbao",
+   "holder_short": "Athletic",
+   "lg": "laliga",
+   "opponent": "Deportivo La Coru\u00f1a",
+   "opponent_short": "Deportivo",
+   "reign_no": 76,
+   "since": "2026-09-05"
+  },
   "ligue1|Paris FC|Paris Saint-Germain|2026-12-12": {
    "belt_name": "The Ligue 1 Belt",
    "date": "2026-12-12",
