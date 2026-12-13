@@ -62,6 +62,21 @@
   "2026-12-13 00:04 result ligue1|Paris FC|Paris Saint-Germain|2026-12-12 https://www.instagram.com/p/Dg4FqI3FRgd/"
  ],
  "pending": {
+  "eredivisie|AZ Alkmaar|NEC Nijmegen|2026-12-13": {
+   "belt_name": "The Eredivisie Belt",
+   "date": "2026-12-13",
+   "defenses": 11,
+   "espn_id": "401875519",
+   "espn_path": "soccer/ned.1",
+   "game_no": 2263,
+   "holder": "AZ Alkmaar",
+   "holder_short": "AZ",
+   "lg": "eredivisie",
+   "opponent": "NEC Nijmegen",
+   "opponent_short": "NEC",
+   "reign_no": 19,
+   "since": "2026-04-12"
+  },
   "laliga|Athletic Bilbao|Deportivo La Coru\u00f1a|2026-12-13": {
    "belt_name": "The La Liga Belt",
    "date": "2026-12-13",
