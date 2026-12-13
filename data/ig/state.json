@@ -1,6 +1,5 @@
 {
  "log": [
-  "2026-11-15 23:38 result nhl|Nashville Predators|San Jose Sharks|2026-11-15 https://www.instagram.com/p/DfyhFf1HIXj/",
   "2026-11-16 17:45 preview nba|Miami Heat|Houston Rockets|2026-11-16 https://www.instagram.com/p/Df0daidFN0f/",
   "2026-11-16 23:49 result nba|Miami Heat|Houston Rockets|2026-11-16 https://www.instagram.com/p/Df1HEl2jmQI/",
   "2026-11-17 16:31 preview nhl|San Jose Sharks|Calgary Flames|2026-11-17 https://www.instagram.com/p/Df25u8DIwqO/",
@@ -59,7 +58,8 @@
   "2026-12-09 03:06 result nhl|Chicago Blackhawks|Pittsburgh Penguins|2026-12-08 https://www.instagram.com/p/DguHNIils8J/",
   "2026-12-11 01:25 result nba|Houston Rockets|Los Angeles Clippers|2026-12-10 https://www.instagram.com/p/DgzFHtBESak/",
   "2026-12-11 01:25 result nhl|Chicago Blackhawks|Winnipeg Jets|2026-12-10 https://www.instagram.com/p/DgzFKp4kVRq/",
-  "2026-12-12 01:22 result ncaah|Michigan State|Minnesota|2026-12-11 https://www.instagram.com/p/Dg1prG8EazR/"
+  "2026-12-12 01:22 result ncaah|Michigan State|Minnesota|2026-12-11 https://www.instagram.com/p/Dg1prG8EazR/",
+  "2026-12-13 00:04 result nhl|Chicago Blackhawks|Utah Mammoth|2026-12-12 https://www.instagram.com/p/Dg4Ffv1FWvd/"
  ],
  "pending": {
   "epl|Manchester City|Chelsea|2026-12-12": {
@@ -152,21 +152,6 @@
    "reign_no": 9,
    "since": "2026-12-06"
   },
-  "nhl|Chicago Blackhawks|Utah Mammoth|2026-12-12": {
-   "belt_name": "The NHL Belt",
-   "date": "2026-12-12",
-   "defenses": 4,
-   "espn_id": "401892917",
-   "espn_path": "hockey/nhl",
-   "game_no": 8464,
-   "holder": "Chicago Blackhawks",
-   "holder_short": "Blackhawks",
-   "lg": "nhl",
-   "opponent": "Utah Mammoth",
-   "opponent_short": "Mammoth",
-   "reign_no": 242,
-   "since": "2026-11-22"
-  },
   "nwsl|Kansas City Current|Washington Spirit|2026-11-21": {
    "belt_name": "The NWSL Belt",
    "date": "2026-11-21",
@@ -246,7 +231,6 @@
   "mls|FC Cincinnati|Nashville SC|2026-11-28"
  ],
  "results": [
-  "ligue1|Paris FC|AJ Auxerre|2026-11-07",
   "nba|Cleveland Cavaliers|New York Knicks|2026-11-07",
   "nfl|New York Giants|Philadelphia Eagles|2026-11-08",
   "nhl|Buffalo Sabres|Vegas Golden Knights|2026-11-08",
@@ -305,7 +289,8 @@
   "nhl|Chicago Blackhawks|Pittsburgh Penguins|2026-12-08",
   "nba|Houston Rockets|Los Angeles Clippers|2026-12-10",
   "nhl|Chicago Blackhawks|Winnipeg Jets|2026-12-10",
-  "ncaah|Michigan State|Minnesota|2026-12-11"
+  "ncaah|Michigan State|Minnesota|2026-12-11",
+  "nhl|Chicago Blackhawks|Utah Mammoth|2026-12-12"
  ],
  "token_expires": "2027-02-05",
  "token_refreshed": "2026-12-08"
