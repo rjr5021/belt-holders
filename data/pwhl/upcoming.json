@@ -1,45 +1,5 @@
 [
  {
-  "id": "pwhl-373",
-  "date": "2026-12-12",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "10",
-  "away": "4",
-  "neutral": "",
-  "start_et": "12:00"
- },
- {
-  "id": "pwhl-379",
-  "date": "2026-12-12",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "3",
-  "away": "13",
-  "neutral": "",
-  "start_et": "14:00"
- },
- {
-  "id": "pwhl-380",
-  "date": "2026-12-12",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "6",
-  "away": "1",
-  "neutral": "",
-  "start_et": "19:00"
- },
- {
-  "id": "pwhl-381",
-  "date": "2026-12-12",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "9",
-  "away": "12",
-  "neutral": "",
-  "start_et": "21:00"
- },
- {
   "id": "pwhl-374",
   "date": "2026-12-13",
   "season": 2026,
