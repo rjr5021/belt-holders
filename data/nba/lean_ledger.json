@@ -376,5 +376,19 @@
   "score": "Houston Rockets 118, New York Knicks 108",
   "made": "2026-12-13",
   "line": null
+ },
+ {
+  "key": "CHI|MIA|2026-12-14",
+  "date": "2026-12-14",
+  "holder": "CHI",
+  "challenger": "MIA",
+  "pick": "MIA",
+  "score": "Chicago Bulls 104, Miami Heat 111",
+  "made": "2026-12-14",
+  "line": {
+   "details": "MIA -8.5",
+   "over_under": 235.5,
+   "provider": "DraftKings"
+  }
  }
 ]

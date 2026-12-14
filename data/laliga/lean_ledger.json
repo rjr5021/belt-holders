@@ -126,5 +126,15 @@
    "over_under": 2.5,
    "provider": "DraftKings"
   }
+ },
+ {
+  "key": "Athletic Bilbao|Real Betis|2026-12-20",
+  "date": "2026-12-20",
+  "holder": "Athletic Bilbao",
+  "challenger": "Real Betis",
+  "pick": "Real Betis",
+  "score": "Athletic Bilbao 1, Real Betis 2",
+  "made": "2026-12-14",
+  "line": null
  }
 ]

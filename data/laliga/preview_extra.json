@@ -1,61 +1,26 @@
 {
- "key": "Athletic Bilbao|Deportivo La Coruna|2026-12-13",
- "updated": "2026-12-07T19:59Z",
- "start_utc": "2026-12-13T15:15Z",
- "espn": {
-  "event_id": "401882774",
-  "start_utc": "2026-12-13T15:15Z",
-  "state": "pre",
-  "tv": [
-   "ESPN Deportes",
-   "ESPN+"
-  ],
-  "odds": {
-   "details": "ATH +125",
-   "over_under": 2.5,
-   "provider": "DraftKings"
-  },
-  "teams": {
-   "Deportivo La Coruna": {
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-    "abbr": "DEP",
-    "record": "4-6-5",
-    "rank": null,
-    "home_away": "home"
-   },
-   "Athletic Bilbao": {
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
-    "abbr": "ATH",
-    "record": "5-5-4",
-    "rank": null,
-    "home_away": "away"
-   }
-  },
-  "venue": {
-   "name": "Riazor",
-   "city": "La Coru\u00f1a",
-   "state": null,
-   "indoor": null
-  }
- },
+ "key": "Athletic Bilbao|Real Betis|2026-12-20",
+ "updated": "2026-12-14T14:09Z",
+ "start_utc": null,
+ "espn": null,
  "weather": null,
  "ai": {
-  "overview": "Deportivo La Coru\u00f1a have held the belt 29 times before and can take it back with a home win. The two sides have met 9 times with the belt on the line.",
+  "overview": "Bilbao have defended it 2 times in this reign, while Betis have held the belt 41 times before and would take it back with a win. The two have met 11 times with the belt on the line.",
   "key_matchups": [
-   "Athletic's draw streak: they have tied their last 2 games (1\u20131 vs Elche CF, 0\u20130 vs Deportivo Alav\u00e9s) after a 3\u20130 win vs Atl\u00e9tico Madrid.",
-   "Deportivo's form: W 3\u20132 at Villarreal CF and W 3\u20131 vs Valencia CF came before a 0\u20131 loss to Sevilla FC and a 1\u20131 draw vs Real Betis, so which version turns up at home matters.",
-   "Season records: Athletic sit at 2-2-2 and Deportivo at 2-1-4, so the draw is a live outcome for both."
+   "Bilbao's draw-heavy form (T 0\u20130 vs Deportivo Alav\u00e9s, T 1\u20131 vs Elche CF) against a Betis side with a 5-1-1 record this season",
+   "Head-to-head edge: Bilbao won the last meeting 2-1 on 2026-03-22 and also won 2-1 at Betis on 2025-08-31",
+   "Betis' defence, which kept clean sheets in W 1\u20130 vs Real Madrid and W 1\u20130 vs Getafe CF, against a Bilbao attack that scored 3\u20130 vs Atl\u00e9tico Madrid"
   ],
-  "betting_angles": "Form is close to level: both sides are coming off draws, Athletic have tied 2 straight and Deportivo have tied their last 1 game. The all-time head to head favors Deportivo at 35 wins to Athletic's 30, with 27 ties in 92 games, and Deportivo won the last meeting 3-2 on 2018-04-14. Our Elo model makes Athletic Bilbao the underdog in this game, which fits the home side's historical edge.",
-  "predicted_winner": "Deportivo La Coru\u00f1a",
-  "predicted_score": "Athletic Bilbao 1, Deportivo La Coru\u00f1a 2",
-  "prediction_writeup": "This looks like a tight game, but we lean toward Deportivo La Coru\u00f1a to take the belt. Our Elo model makes Athletic Bilbao the underdog, and Deportivo lead the all-time head to head 35 to 30 with 27 ties. Deportivo also won the most recent meeting, 3-2 on 2018-04-14. Athletic have drawn their last 2 games and have a 2-2-2 record, so a third draw is possible. We still give the home side the edge for a narrow win. This is a for-fun editorial call, not betting advice.",
-  "written": "2026-12-07",
+  "betting_angles": "Betis arrive with the better season record at 5-1-1 compared with Bilbao's 2-2-2, and they won 3 of their last 5 games by a single goal or more away and at home. Bilbao have the all-time head-to-head edge at 49 wins to 34 with 37 ties across 120 games, and they won the last meeting. Our Elo model nonetheless makes Athletic Bilbao the underdog in this game.",
+  "predicted_winner": "Real Betis",
+  "predicted_score": "Athletic Bilbao 1, Real Betis 2",
+  "prediction_writeup": "Betis have the stronger season record at 5-1-1, and their recent wins over Real Madrid and Villarreal CF show they can take points against good sides. Bilbao have tied their last 2 games, which suggests an attack that has stalled lately. The Elo model also leans toward Betis, making Bilbao the underdog despite home field. Bilbao's recent head-to-head record keeps this close, so we expect a narrow Betis win that ends the current reign. This is a for-fun editorial call, not betting advice.",
+  "written": "2026-12-14",
   "model": "claude-sonnet-5-5",
   "factcheck": {
    "attempts": 2,
    "dropped": [
-    "13"
+    "20"
    ]
   }
  }

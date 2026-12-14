@@ -1,55 +1,21 @@
 {
- "key": "AS Roma|Lazio Roma|2026-12-13",
- "updated": "2026-12-07T20:07Z",
- "start_utc": "2026-12-13T11:30Z",
- "espn": {
-  "event_id": "401875007",
-  "start_utc": "2026-12-13T11:30Z",
-  "state": "pre",
-  "tv": [
-   "Paramount+"
-  ],
-  "odds": {
-   "details": "ROMA +105",
-   "over_under": 2.5,
-   "provider": "DraftKings"
-  },
-  "teams": {
-   "Lazio Roma": {
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/112.png",
-    "abbr": "LAZ",
-    "record": "11-3-0",
-    "rank": null,
-    "home_away": "home"
-   },
-   "AS Roma": {
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/104.png",
-    "abbr": "ROMA",
-    "record": "10-3-1",
-    "rank": null,
-    "home_away": "away"
-   }
-  },
-  "venue": {
-   "name": "Olimpico",
-   "city": "Roma",
-   "state": null,
-   "indoor": null
-  }
- },
+ "key": "AS Roma|Juventus|2026-12-20",
+ "updated": "2026-12-14T14:09Z",
+ "start_utc": null,
+ "espn": null,
  "weather": null,
  "ai": {
-  "overview": "AS Roma carry the belt into the Rome derby at Lazio on 2026-12-13. Lazio can take it with a win, ending a reign in which Roma have defended 8 times. Both sides sit at 4-0-1 this season, so the belt is up for grabs in a derby between evenly matched teams.",
+  "overview": "AS Roma, the current belt holder, host Juventus at home on 2026-12-20 with the belt on the line. Roma have defended it 8 times in this reign, while Juventus have held the belt 82 times before and want it back. The two have met 45 times with the belt at stake.",
   "key_matchups": [
-   "Roma's attack against Lazio's defense: Roma won 4\u20130 at US Lecce and 4\u20130 vs ACF Fiorentina, while Lazio won 1\u20130 vs Genoa CFC and 1\u20130 at Bologna FC.",
-   "Momentum: Roma come in off a 2\u20132 tie vs Inter Milan, while Lazio won 2\u20130 at AC Venezia in their last game after a 2\u20132 tie vs AC Milan.",
-   "Belt history: the teams have met 20 times with the belt on the line, and Lazio have held it 42 times before."
+   "Roma's home form against Juventus's recent run: Roma are 4-0-1 this season and Juventus are 3-1-1.",
+   "The Roma attack, which scored 4\u20130 twice in its last 5, against a Juventus side that lost 2\u20133 at Sassuolo Calcio but bounced back with a 2\u20130 win over Atalanta.",
+   "A rivalry full of draws: the last meeting was 3-3 on 2026-03-01, and three of the last five meetings ended 1-1 or 0-0 or similar ties."
   ],
-  "betting_angles": "Form is close: both teams are 4-0-1 this season, and each has a 2\u20132 tie in its recent games. Roma own the head-to-head edge at 61 wins to 43 with 62 ties in 166 games, and they won the last meeting 2\u20130 on 2026-05-17. Our Elo model sees the game as a toss-up, so the numbers do not separate the teams much.",
+  "betting_angles": "Roma's 4-0-1 record and our Elo model's favorable view point to a slight edge for the home side. Juventus lead the all-time head to head 88 to 42 with 56 ties in 186 games, but recent meetings have been tight, with 3-3, 1-1, 0-0 and 1-1 results sitting around a 2-1 Juventus win on 2025-12-20. Roma's latest result was a 2\u20132 tie with Inter Milan, so the form picture is good but not flawless.",
   "predicted_winner": "AS Roma",
-  "predicted_score": "AS Roma 2, Lazio 1",
-  "prediction_writeup": "This is a close call, and the Elo model calls it a toss-up. Roma get the nod because of their head-to-head record, which includes a 2\u20130 win in the last meeting on 2026-05-17 and wins in each of the last five meetings listed. Their wins of 4\u20130 over US Lecce and ACF Fiorentina show a scoring ability that Lazio's run of narrow results has not matched. Lazio's 2\u20130 win at AC Venezia keeps them dangerous at home, so I expect a tight derby that Roma edge to keep the belt. This is an editorial call for fun, not betting advice.",
-  "written": "2026-12-07",
+  "predicted_score": "AS Roma 2, Juventus 1",
+  "prediction_writeup": "Roma get the nod because they are 4-0-1 this season, have wins of 4\u20130 and 2\u20130 in their last 5, and our Elo model makes them the favorite. Playing at home as belt holder adds to the case. Juventus have history on their side with 88 all-time wins in the series, and their 2\u20130 win over Atalanta shows they are in form. Still, the recent meetings have been close, so a narrow Roma win that keeps the belt in Rome feels right. This is a for-fun editorial call, not betting advice.",
+  "written": "2026-12-14",
   "model": "claude-sonnet-5-5",
   "factcheck": {
    "attempts": 1,

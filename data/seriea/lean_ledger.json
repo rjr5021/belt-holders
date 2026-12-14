@@ -130,5 +130,15 @@
    "over_under": 2.5,
    "provider": "DraftKings"
   }
+ },
+ {
+  "key": "AS Roma|Juventus|2026-12-20",
+  "date": "2026-12-20",
+  "holder": "AS Roma",
+  "challenger": "Juventus",
+  "pick": "AS Roma",
+  "score": "AS Roma 2, Juventus 1",
+  "made": "2026-12-14",
+  "line": null
  }
 ]

@@ -1974,5 +1974,81 @@
   ],
   "written": "2026-12-11",
   "model": "claude-sonnet-5-5"
+ },
+ "HOU|CHI|2026-12-13": {
+  "date": "2026-12-13",
+  "holder": "HOU",
+  "opponent": "CHI",
+  "outcome": "changed",
+  "headline": "Bulls Beat Rockets 115-107 at United Center, Take the Belt",
+  "recap": [
+   "Chicago Bulls took the belt from the Houston Rockets, winning 115-107 at the United Center. Houston, the holder coming in, lost the title with the defeat.",
+   "Houston led after the first quarter, 29-25, but Chicago won the second 30-24 and took control. The third quarter was a shootout, with Chicago scoring 35 to Houston's 36. In the fourth, Chicago outscored Houston 25-18, and that margin decided the game.",
+   "Jordan Hawkins led Chicago with 19 points. Josh Giddey had 11 assists and Jalen Smith grabbed 10 rebounds. For Houston, Amen Thompson scored 31 points, Alperen Sengun had 11 assists, and Jabari Smith Jr. had 9 rebounds, but it was not enough to keep the belt. Chicago now holds it."
+  ],
+  "leaders": [
+   {
+    "team": "CHI",
+    "category": "Points",
+    "player": "Jordan Hawkins",
+    "line": "19"
+   },
+   {
+    "team": "CHI",
+    "category": "Assists",
+    "player": "Josh Giddey",
+    "line": "11"
+   },
+   {
+    "team": "CHI",
+    "category": "Rebounds",
+    "player": "Jalen Smith",
+    "line": "10"
+   },
+   {
+    "team": "HOU",
+    "category": "Points",
+    "player": "Amen Thompson",
+    "line": "31"
+   },
+   {
+    "team": "HOU",
+    "category": "Assists",
+    "player": "Alperen Sengun",
+    "line": "11"
+   },
+   {
+    "team": "HOU",
+    "category": "Rebounds",
+    "player": "Jabari Smith Jr.",
+    "line": "9"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Chicago Bulls",
+    "home_away": "home",
+    "periods": [
+     "25",
+     "30",
+     "35",
+     "25"
+    ],
+    "score": "115"
+   },
+   {
+    "team": "Houston Rockets",
+    "home_away": "away",
+    "periods": [
+     "29",
+     "24",
+     "36",
+     "18"
+    ],
+    "score": "107"
+   }
+  ],
+  "written": "2026-12-14",
+  "model": "claude-sonnet-5-5"
  }
 }

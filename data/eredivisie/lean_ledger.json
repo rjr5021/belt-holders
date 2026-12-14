@@ -124,5 +124,19 @@
    "over_under": 3.5,
    "provider": "DraftKings"
   }
+ },
+ {
+  "key": "AZ Alkmaar|SBV Excelsior|2026-12-19",
+  "date": "2026-12-19",
+  "holder": "AZ Alkmaar",
+  "challenger": "SBV Excelsior",
+  "pick": "AZ Alkmaar",
+  "score": "AZ Alkmaar 2, SBV Excelsior 1",
+  "made": "2026-12-14",
+  "line": {
+   "details": "AZ -125",
+   "over_under": 3.5,
+   "provider": "DraftKings"
+  }
  }
 ]
