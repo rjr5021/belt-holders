@@ -1,6 +1,5 @@
 {
  "log": [
-  "2026-11-18 23:40 result nba|Miami Heat|Milwaukee Bucks|2026-11-18 https://www.instagram.com/p/Df6PrNpFj-W/",
   "2026-11-19 16:12 preview nhl|Calgary Flames|Minnesota Wild|2026-11-19 https://www.instagram.com/p/Df8BMMiEvqr/",
   "2026-11-19 22:42 result nhl|Calgary Flames|Minnesota Wild|2026-11-19 https://www.instagram.com/p/Df8t3EfjO0D/",
   "2026-11-20 17:30 preview ncaah|Michigan|Michigan State|2026-11-20 https://www.instagram.com/p/Df-u7XQj3M1/",
@@ -59,7 +58,8 @@
   "2026-12-13 00:04 result epl|Manchester City|Chelsea|2026-12-12 https://www.instagram.com/p/Dg4Fle0FSBE/",
   "2026-12-13 00:04 result ligue1|Paris FC|Paris Saint-Germain|2026-12-12 https://www.instagram.com/p/Dg4FqI3FRgd/",
   "2026-12-14 06:09 result nfl|Tennessee Titans|Detroit Lions|2026-12-13 https://www.instagram.com/p/Dg7UDO-kcF7/",
-  "2026-12-14 06:09 result nba|Houston Rockets|Chicago Bulls|2026-12-13 https://www.instagram.com/p/Dg7UGNFESYM/"
+  "2026-12-14 06:09 result nba|Houston Rockets|Chicago Bulls|2026-12-13 https://www.instagram.com/p/Dg7UGNFESYM/",
+  "2026-12-14 06:09 result laliga|Athletic Bilbao|Deportivo La Coru\u00f1a|2026-12-13 https://www.instagram.com/p/Dg7UJLdEec8/"
  ],
  "pending": {
   "eredivisie|AZ Alkmaar|NEC Nijmegen|2026-12-13": {
@@ -76,21 +76,6 @@
    "opponent_short": "NEC",
    "reign_no": 19,
    "since": "2026-04-12"
-  },
-  "laliga|Athletic Bilbao|Deportivo La Coru\u00f1a|2026-12-13": {
-   "belt_name": "The La Liga Belt",
-   "date": "2026-12-13",
-   "defenses": 2,
-   "espn_id": "401882774",
-   "espn_path": "soccer/esp.1",
-   "game_no": 3116,
-   "holder": "Athletic Bilbao",
-   "holder_short": "Athletic",
-   "lg": "laliga",
-   "opponent": "Deportivo La Coru\u00f1a",
-   "opponent_short": "Deportivo",
-   "reign_no": 76,
-   "since": "2026-09-05"
   },
   "nba|Houston Rockets|New York Knicks|2026-12-14": {
    "belt_name": "The NBA Belt",
@@ -216,7 +201,6 @@
   "mls|FC Cincinnati|Nashville SC|2026-11-28"
  ],
  "results": [
-  "nba|New York Knicks|Cleveland Cavaliers|2026-11-11",
   "nhl|Vegas Golden Knights|Utah Mammoth|2026-11-11",
   "nfl|New York Giants|Washington Commanders|2026-11-12",
   "nba|Cleveland Cavaliers|Miami Heat|2026-11-13",
@@ -275,7 +259,8 @@
   "epl|Manchester City|Chelsea|2026-12-12",
   "ligue1|Paris FC|Paris Saint-Germain|2026-12-12",
   "nfl|Tennessee Titans|Detroit Lions|2026-12-13",
-  "nba|Houston Rockets|Chicago Bulls|2026-12-13"
+  "nba|Houston Rockets|Chicago Bulls|2026-12-13",
+  "laliga|Athletic Bilbao|Deportivo La Coru\u00f1a|2026-12-13"
  ],
  "token_expires": "2027-02-05",
  "token_refreshed": "2026-12-08"
