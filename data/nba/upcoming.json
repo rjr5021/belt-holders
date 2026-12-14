@@ -1,31 +1,5 @@
 [
  {
-  "id": "espn-401910102",
-  "date": "2026-12-13",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "SA",
-  "away": "LAC",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "19:00",
-  "venue": "Frost Bank Center",
-  "spread": 9.5
- },
- {
-  "id": "espn-401910103",
-  "date": "2026-12-13",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "SAC",
-  "away": "NO",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "21:00",
-  "venue": "Golden 1 Center",
-  "spread": -4.5
- },
- {
   "id": "espn-401910104",
   "date": "2026-12-14",
   "season": 2026,
@@ -36,7 +10,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Spectrum Center",
-  "spread": null
+  "spread": -1.5
  },
  {
   "id": "espn-401910105",
@@ -49,7 +23,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Little Caesars Arena",
-  "spread": null
+  "spread": 8.5
  },
  {
   "id": "espn-401910106",
@@ -62,7 +36,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Kia Center",
-  "spread": -2.5
+  "spread": -1.5
  },
  {
   "id": "espn-401910107",
@@ -75,7 +49,7 @@
   "source": "espn",
   "start_et": "19:30",
   "venue": "TD Garden",
-  "spread": null
+  "spread": 10.5
  },
  {
   "id": "espn-401910108",
@@ -88,7 +62,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "United Center",
-  "spread": null
+  "spread": -8.5
  },
  {
   "id": "espn-401910109",
@@ -101,7 +75,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "American Airlines Center",
-  "spread": null
+  "spread": 7.5
  },
  {
   "id": "espn-401910110",
@@ -114,7 +88,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "FedExForum",
-  "spread": null
+  "spread": -1.5
  },
  {
   "id": "espn-401910111",
@@ -127,7 +101,7 @@
   "source": "espn",
   "start_et": "20:30",
   "venue": "Toyota Center (Houston)",
-  "spread": null
+  "spread": 4.5
  },
  {
   "id": "espn-401910112",
@@ -140,7 +114,7 @@
   "source": "espn",
   "start_et": "21:00",
   "venue": "Mortgage Matchup Center",
-  "spread": null
+  "spread": 1.5
  },
  {
   "id": "espn-401910113",
@@ -153,7 +127,7 @@
   "source": "espn",
   "start_et": "21:00",
   "venue": "Delta Center",
-  "spread": null
+  "spread": -4.5
  },
  {
   "id": "espn-401910114",
@@ -166,7 +140,7 @@
   "source": "espn",
   "start_et": "22:00",
   "venue": "crypto.com Arena",
-  "spread": null
+  "spread": 7.5
  },
  {
   "id": "espn-401910115",
