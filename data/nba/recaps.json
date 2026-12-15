@@ -2050,5 +2050,81 @@
   ],
   "written": "2026-12-14",
   "model": "claude-sonnet-5-5"
+ },
+ "CHI|MIA|2026-12-14": {
+  "date": "2026-12-14",
+  "holder": "CHI",
+  "opponent": "MIA",
+  "outcome": "changed",
+  "headline": "Heat Outlast Bulls 125-120 in Chicago, Take the Belt",
+  "recap": [
+   "Miami went into the United Center and left with the belt, beating the Chicago Bulls 125-120. The Bulls held it going in, but the Heat took it from them.",
+   "The game turned on a huge second quarter. Chicago led 33-27 after one, then Miami scored 47 in the second to swing the game. The Bulls outscored the Heat 34-28 in the third and 29-23 in the fourth, and it was not enough to erase the gap.",
+   "Bam Adebayo led Miami with 30 points. Davion Mitchell dished out 14 assists, and Giannis Antetokounmpo grabbed 13 rebounds. For Chicago, Norman Powell scored 34 points, and Josh Giddey had 7 assists and 8 rebounds. The belt now goes to Miami, and Chicago will have to win it back from the Heat."
+  ],
+  "leaders": [
+   {
+    "team": "CHI",
+    "category": "Points",
+    "player": "Norman Powell",
+    "line": "34"
+   },
+   {
+    "team": "CHI",
+    "category": "Assists",
+    "player": "Josh Giddey",
+    "line": "7"
+   },
+   {
+    "team": "CHI",
+    "category": "Rebounds",
+    "player": "Josh Giddey",
+    "line": "8"
+   },
+   {
+    "team": "MIA",
+    "category": "Points",
+    "player": "Bam Adebayo",
+    "line": "30"
+   },
+   {
+    "team": "MIA",
+    "category": "Assists",
+    "player": "Davion Mitchell",
+    "line": "14"
+   },
+   {
+    "team": "MIA",
+    "category": "Rebounds",
+    "player": "Giannis Antetokounmpo",
+    "line": "13"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Chicago Bulls",
+    "home_away": "home",
+    "periods": [
+     "33",
+     "24",
+     "34",
+     "29"
+    ],
+    "score": "120"
+   },
+   {
+    "team": "Miami Heat",
+    "home_away": "away",
+    "periods": [
+     "27",
+     "47",
+     "28",
+     "23"
+    ],
+    "score": "125"
+   }
+  ],
+  "written": "2026-12-15",
+  "model": "claude-sonnet-5-5"
  }
 }
