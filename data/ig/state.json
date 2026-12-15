@@ -1,6 +1,5 @@
 {
  "log": [
-  "2026-11-20 17:30 preview ncaah|Michigan|Michigan State|2026-11-20 https://www.instagram.com/p/Df-u7XQj3M1/",
   "2026-11-20 21:33 result ncaah|Michigan|Michigan State|2026-11-20 https://www.instagram.com/p/Df_KuJRGx1a/",
   "2026-11-21 14:56 preview nhl|Minnesota Wild|Vancouver Canucks|2026-11-21 https://www.instagram.com/p/DgBCHuwozyg/",
   "2026-11-21 14:56 preview nwsl|Kansas City Current|Washington Spirit|2026-11-21 https://www.instagram.com/p/DgBCK4HowRF/",
@@ -59,24 +58,10 @@
   "2026-12-14 06:09 result nba|Houston Rockets|Chicago Bulls|2026-12-13 https://www.instagram.com/p/Dg7UGNFESYM/",
   "2026-12-14 06:09 result laliga|Athletic Bilbao|Deportivo La Coru\u00f1a|2026-12-13 https://www.instagram.com/p/Dg7UJLdEec8/",
   "2026-12-14 06:09 result seriea|AS Roma|Lazio|2026-12-13 https://www.instagram.com/p/Dg7ULw9EdTV/",
-  "2026-12-14 06:09 result eredivisie|AZ Alkmaar|NEC Nijmegen|2026-12-13 https://www.instagram.com/p/Dg7UPJTkdaT/"
+  "2026-12-14 06:09 result eredivisie|AZ Alkmaar|NEC Nijmegen|2026-12-13 https://www.instagram.com/p/Dg7UPJTkdaT/",
+  "2026-12-15 05:34 result nba|Houston Rockets|New York Knicks|2026-12-14 https://www.instagram.com/p/Dg905RYISfh/"
  ],
  "pending": {
-  "nba|Houston Rockets|New York Knicks|2026-12-14": {
-   "belt_name": "The NBA Belt",
-   "date": "2026-12-14",
-   "defenses": 4,
-   "espn_id": "401910111",
-   "espn_path": "basketball/nba",
-   "game_no": 7556,
-   "holder": "Houston Rockets",
-   "holder_short": "Rockets",
-   "lg": "nba",
-   "opponent": "New York Knicks",
-   "opponent_short": "Knicks",
-   "reign_no": 108,
-   "since": "2026-11-28"
-  },
   "ncaah|Michigan|Michigan State|2026-11-21": {
    "belt_name": "The College Hockey Belt",
    "date": "2026-11-21",
@@ -171,7 +156,6 @@
   "mls|FC Cincinnati|Nashville SC|2026-11-28"
  ],
  "results": [
-  "nba|Cleveland Cavaliers|Miami Heat|2026-11-13",
   "nhl|Vegas Golden Knights|Nashville Predators|2026-11-13",
   "ncaah|Michigan|Penn State|2026-11-13",
   "ncaah|Michigan|Penn State|2026-11-14",
@@ -230,7 +214,8 @@
   "nba|Houston Rockets|Chicago Bulls|2026-12-13",
   "laliga|Athletic Bilbao|Deportivo La Coru\u00f1a|2026-12-13",
   "seriea|AS Roma|Lazio|2026-12-13",
-  "eredivisie|AZ Alkmaar|NEC Nijmegen|2026-12-13"
+  "eredivisie|AZ Alkmaar|NEC Nijmegen|2026-12-13",
+  "nba|Houston Rockets|New York Knicks|2026-12-14"
  ],
  "token_expires": "2027-02-13",
  "token_refreshed": "2026-12-15"
