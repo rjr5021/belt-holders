@@ -1,3 +1,25 @@
 {
- "key": null
+ "key": "NEC|AME|2027-01-09",
+ "updated": "2026-12-16T17:16Z",
+ "start_utc": "2027-01-10T01:00Z",
+ "espn": null,
+ "weather": null,
+ "ai": {
+  "overview": "Necaxa arrive at Club Am\u00e9rica on 2027-01-09 as the current belt holders, and they have already defended the belt 1 times in this reign. Club Am\u00e9rica have held the belt 18 times before and will try to take it back at home. Necaxa come in with a 3-9-5 record this season against Am\u00e9rica's 8-4-7.",
+  "key_matchups": [
+   "Necaxa's tied streak: they drew 2\u20132 at Quer\u00e9taro, and the belt holders have scored in only some of their recent games, with a 1\u20130 win over Tijuana in between.",
+   "Am\u00e9rica's scoring drought: they lost 0\u20132 vs Monterrey, drew 0\u20130 at Monterrey and lost 0\u20131 at Tigres UANL before that.",
+   "Recent head to head: Club Am\u00e9rica won the last meeting 4-2 on 2026-09-27 (Necaxa 2-4 Club Am\u00e9rica), while Necaxa won 3-2 at Am\u00e9rica on 2025-02-14."
+  ],
+  "betting_angles": "The Elo model makes Necaxa a clear underdog, and the all-time head to head backs that up with Club Am\u00e9rica ahead 10 wins to 5 with 8 ties in 23 games. Club Am\u00e9rica's recent form is shaky, with a loss in their last game and only one win-free stretch of results in their last 5, while Necaxa have just tied 2\u20132 at Quer\u00e9taro. Necaxa's 3-9-5 season record trails Am\u00e9rica's 8-4-7, which leans toward the hosts despite their scoring struggles.",
+  "predicted_winner": "Club Am\u00e9rica",
+  "predicted_score": "Necaxa 1, Club Am\u00e9rica 2",
+  "prediction_writeup": "Club Am\u00e9rica get the nod because the season records (8-4-7 against 3-9-5), the head to head history and the Elo model all point their way. They also won the most recent meeting 4-2 over Necaxa on 2026-09-27. Necaxa have shown they can score and can cause problems, as the 3-2 win at Am\u00e9rica in 2025-02-14 shows, so this should not be a blowout. Look for the hosts to edge it and take the belt back, a for-fun call rather than betting advice.",
+  "written": "2026-12-16",
+  "model": "claude-sonnet-5-5",
+  "factcheck": {
+   "attempts": 1,
+   "dropped": []
+  }
+ }
 }
