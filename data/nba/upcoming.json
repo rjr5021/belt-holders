@@ -49,7 +49,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Gainbridge Fieldhouse",
-  "spread": 1.5
+  "spread": 3.5
  },
  {
   "id": "espn-401910121",
@@ -62,7 +62,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Kia Center",
-  "spread": null
+  "spread": 4.5
  },
  {
   "id": "espn-401910122",
@@ -88,7 +88,7 @@
   "source": "espn",
   "start_et": "19:30",
   "venue": "Scotiabank Arena",
-  "spread": -1.5
+  "spread": 1.5
  },
  {
   "id": "espn-401910124",
@@ -101,7 +101,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "United Center",
-  "spread": 2.5
+  "spread": 1.5
  },
  {
   "id": "espn-401910125",
@@ -114,7 +114,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "FedExForum",
-  "spread": -2.5
+  "spread": -1.5
  },
  {
   "id": "espn-401910126",
@@ -166,7 +166,7 @@
   "source": "espn",
   "start_et": "21:30",
   "venue": "Target Center",
-  "spread": 2.5
+  "spread": 3.5
  },
  {
   "id": "espn-401910130",
