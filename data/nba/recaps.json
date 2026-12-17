@@ -2126,5 +2126,81 @@
   ],
   "written": "2026-12-15",
   "model": "claude-sonnet-5-5"
+ },
+ "MIA|MEM|2026-12-16": {
+  "date": "2026-12-16",
+  "holder": "MIA",
+  "opponent": "MEM",
+  "outcome": "changed",
+  "headline": "Grizzlies Beat Heat 113-106 and Take the Belt in Memphis",
+  "recap": [
+   "The Memphis Grizzlies took the belt at FedExForum, beating the Miami Heat 113-106. Miami was the holder coming in, and Memphis ended its reign.",
+   "Miami jumped out fast with a 36-29 first quarter, but Memphis answered with 28 in the second to trail only 59-57 at the half. The third quarter swung the game in a different direction for Miami's offense, which managed just 16 points while Memphis added 23. The Grizzlies then outscored the Heat 33-31 in the fourth to close it out.",
+   "Cedric Coward led Memphis with 27 points and 10 rebounds, and Cam Spencer dished out 11 assists. For Miami, Bam Adebayo scored 30, Giannis Antetokounmpo pulled down 20 rebounds, and Davion Mitchell had 10 assists. It was not enough to keep the belt, which now belongs to Memphis."
+  ],
+  "leaders": [
+   {
+    "team": "MEM",
+    "category": "Points",
+    "player": "Cedric Coward",
+    "line": "27"
+   },
+   {
+    "team": "MEM",
+    "category": "Assists",
+    "player": "Cam Spencer",
+    "line": "11"
+   },
+   {
+    "team": "MEM",
+    "category": "Rebounds",
+    "player": "Cedric Coward",
+    "line": "10"
+   },
+   {
+    "team": "MIA",
+    "category": "Points",
+    "player": "Bam Adebayo",
+    "line": "30"
+   },
+   {
+    "team": "MIA",
+    "category": "Assists",
+    "player": "Davion Mitchell",
+    "line": "10"
+   },
+   {
+    "team": "MIA",
+    "category": "Rebounds",
+    "player": "Giannis Antetokounmpo",
+    "line": "20"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Memphis Grizzlies",
+    "home_away": "home",
+    "periods": [
+     "29",
+     "28",
+     "23",
+     "33"
+    ],
+    "score": "113"
+   },
+   {
+    "team": "Miami Heat",
+    "home_away": "away",
+    "periods": [
+     "36",
+     "23",
+     "16",
+     "31"
+    ],
+    "score": "106"
+   }
+  ],
+  "written": "2026-12-17",
+  "model": "claude-sonnet-5-5"
  }
 }
