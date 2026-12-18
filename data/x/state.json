@@ -159,6 +159,7 @@
   "mls|2026-11-22|nashville|cincinnati": {},
   "mls|2026-11-28|cincinnati|nashville": {},
   "mls|2026-12-12|charlotte|newenglandrevolution": {},
+  "mls|2026-12-18|newenglandrevolution|vancouverwhitecaps": {},
   "nba|2026-10-20|newyorkknicks|philadelphia76ers": {
    "danger": "2026-10-20T21:42-04:00",
    "end": "2026-10-20T22:00-04:00"
@@ -203,6 +204,7 @@
    "danger": "2026-12-16T22:09-05:00",
    "end": "2026-12-16T22:32-05:00"
   },
+  "nba|2026-12-18|memphisgrizzlies|houstonrockets": {},
   "ncaah|2026-10-16|denver|michigan": {
    "danger": "2026-10-16T23:22-04:00",
    "end": "2026-10-17T00:13-04:00"
@@ -309,6 +311,9 @@
   "nhl|2026-11-22|vancouvercanucks|chicagoblackhawks": {},
   "nhl|2026-12-06|chicagoblackhawks|edmontonoilers": {},
   "nhl|2026-12-12|chicagoblackhawks|utahmammoth": {},
+  "nhl|2026-12-18|chicagoblackhawks|ottawasenators": {
+   "end": "2026-12-18T16:00-05:00"
+  },
   "nrl|2026-10-04|sydneyroosters|newcastleknights": {
    "end": "2026-10-04T16:25-04:00"
   },
@@ -344,13 +349,6 @@
   }
  },
  "log": [
-  [
-   "2026-10-20T22:48-04:00",
-   "nhl",
-   "defense",
-   3,
-   2
-  ],
   [
    "2026-10-21T09:12-04:00",
    "digest",
@@ -739,6 +737,13 @@
    "2026-12-18T12:58-05:00",
    "digest",
    3
+  ],
+  [
+   "2026-12-18T16:00-05:00",
+   "nhl",
+   "defense",
+   5,
+   1
   ]
  ],
  "today": {
