@@ -1,44 +1,5 @@
 [
  {
-  "id": "espn-401910130",
-  "date": "2026-12-17",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "IND",
-  "away": "POR",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "19:00",
-  "venue": "Gainbridge Fieldhouse",
-  "spread": -1.5
- },
- {
-  "id": "espn-401910131",
-  "date": "2026-12-17",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "PHI",
-  "away": "DAL",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "19:00",
-  "venue": "Xfinity Mobile Arena",
-  "spread": 8.5
- },
- {
-  "id": "espn-401910132",
-  "date": "2026-12-17",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "DEN",
-  "away": "ATL",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "21:00",
-  "venue": "Ball Arena",
-  "spread": 4.5
- },
- {
   "id": "espn-401910133",
   "date": "2026-12-18",
   "season": 2026,
@@ -49,7 +10,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Spectrum Center",
-  "spread": -3.5
+  "spread": -4.5
  },
  {
   "id": "espn-401910135",
@@ -62,7 +23,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Capital One Arena",
-  "spread": -7.5
+  "spread": -6.5
  },
  {
   "id": "espn-401910139",
@@ -75,7 +36,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Scotiabank Arena",
-  "spread": null
+  "spread": 1.5
  },
  {
   "id": "espn-401910136",
@@ -88,7 +49,7 @@
   "source": "espn",
   "start_et": "19:30",
   "venue": "TD Garden",
-  "spread": null
+  "spread": 13.5
  },
  {
   "id": "espn-401910137",
@@ -114,7 +75,7 @@
   "source": "espn",
   "start_et": "19:30",
   "venue": "Little Caesars Arena",
-  "spread": null
+  "spread": 1.5
  },
  {
   "id": "espn-401910134",
@@ -140,7 +101,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "FedExForum",
-  "spread": -3.5
+  "spread": -4.5
  },
  {
   "id": "espn-401910141",
@@ -153,7 +114,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "Fiserv Forum",
-  "spread": null
+  "spread": -7.5
  },
  {
   "id": "espn-401910142",
@@ -179,7 +140,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "Smoothie King Center",
-  "spread": null
+  "spread": 8.5
  },
  {
   "id": "espn-401910144",
@@ -192,7 +153,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "Frost Bank Center",
-  "spread": null
+  "spread": 13.5
  },
  {
   "id": "espn-401910145",
@@ -377,6 +338,19 @@
   "spread": null
  },
  {
+  "id": "espn-401910159",
+  "date": "2026-12-21",
+  "season": 2026,
+  "season_type": "regular",
+  "home": "CHA",
+  "away": "PHI",
+  "neutral": "",
+  "source": "espn",
+  "start_et": "19:00",
+  "venue": "Spectrum Center",
+  "spread": null
+ },
+ {
   "id": "espn-401910160",
   "date": "2026-12-21",
   "season": 2026,
@@ -403,16 +377,16 @@
   "spread": null
  },
  {
-  "id": "espn-401910159",
+  "id": "espn-401910162",
   "date": "2026-12-21",
   "season": 2026,
   "season_type": "regular",
-  "home": "CHA",
-  "away": "PHI",
+  "home": "BKN",
+  "away": "POR",
   "neutral": "",
   "source": "espn",
-  "start_et": "19:00",
-  "venue": "Spectrum Center",
+  "start_et": "19:30",
+  "venue": "Barclays Center",
   "spread": null
  },
  {
@@ -429,16 +403,16 @@
   "spread": null
  },
  {
-  "id": "espn-401910162",
+  "id": "espn-401910164",
   "date": "2026-12-21",
   "season": 2026,
   "season_type": "regular",
-  "home": "BKN",
-  "away": "POR",
+  "home": "MIN",
+  "away": "PHX",
   "neutral": "",
   "source": "espn",
-  "start_et": "19:30",
-  "venue": "Barclays Center",
+  "start_et": "20:00",
+  "venue": "Target Center",
   "spread": null
  },
  {
@@ -465,19 +439,6 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "Frost Bank Center",
-  "spread": null
- },
- {
-  "id": "espn-401910164",
-  "date": "2026-12-21",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "MIN",
-  "away": "PHX",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "20:00",
-  "venue": "Target Center",
   "spread": null
  },
  {
