@@ -1,20 +1,20 @@
 {
- "key": "VAN|DET|2026-12-19",
- "updated": "2026-12-18T05:26Z",
- "start_utc": "2026-12-19T19:00Z",
+ "key": "MIN|MTL|2026-12-20",
+ "updated": "2026-12-18T12:48Z",
+ "start_utc": "2026-12-20T19:00Z",
  "espn": null,
  "weather": null,
  "ai": {
-  "overview": "Vancouver Goldeneyes arrive in Detroit as the belt holder, and this is the first time these two have met with the belt on the line. Vancouver have defended it 3 times in this reign, while PWHL Detroit have never held it. A win for Detroit would put the belt on their r\u00e9sum\u00e9 for the first time.",
+  "overview": "Minnesota Frost host Montr\u00e9al Victoire on 2026-12-20 with the belt on the line, and the Frost arrive as the current holder. Minnesota have defended the belt 0 times in this reign, so this is their first chance to do it. Montr\u00e9al have held the belt 8 times before and would take it again with a win.",
   "key_matchups": [
-   "Vancouver's winning streak: they have won their last 5 games, most recently W 2\u20130 vs PWHL Las Vegas.",
-   "Detroit's recent scoring: they scored 5 in a L 4\u20135 at PWHL Las Vegas and 3 in a W 3\u20132 vs New York Sirens, so they can put up goals.",
-   "Close games: Vancouver won 4\u20133, 4\u20133 and 3\u20132 in recent outings, so Detroit may get chances to stay in this one late."
+   "Minnesota's first belt defense: the Frost have defended the belt 0 times in this reign, and Montr\u00e9al are a familiar challenger.",
+   "Recent history in this series: Montr\u00e9al won 2-1 on 2026-05-12 and lead the all-time head to head 14 to 6 over 20 games.",
+   "Frost defense versus Victoire offense: Minnesota won 2\u20130 vs Vancouver Goldeneyes last time out, while Montr\u00e9al scored 4\u20130 vs PWHL San Jose and 1\u20130 vs PWHL Hamilton in recent wins."
   ],
-  "betting_angles": "Vancouver's form is strong, with 5 straight wins and a 2-0 record this season, while Detroit are 1-1 and have won their last 1 game. Our Elo model nonetheless makes Vancouver the underdog, so the numbers disagree with the recent results. There is no head-to-head belt history to lean on, since they have never met with the belt on the line.",
-  "predicted_winner": "Vancouver Goldeneyes",
-  "predicted_score": "Vancouver Goldeneyes 3, PWHL Detroit 2",
-  "prediction_writeup": "This is a for-fun pick that favors the results over the model. Vancouver have won their last 5 games, including a W 2\u20130 vs PWHL Las Vegas, and have already defended the belt 3 times in this reign. Detroit are 1-1 and gave up 5 in their L 4\u20135 at PWHL Las Vegas, which gives Vancouver room to score. The Elo model leans Detroit, so expect a tight game, but we are taking Vancouver to edge it and keep the belt.",
+  "betting_angles": "Our Elo model sees this as a toss-up, so the numbers don't separate the teams on rating alone. Montr\u00e9al hold a clear all-time head-to-head edge at 14 wins to 6, and they won the 2026-05-12 meeting 2-1. Form is mixed on both sides: Minnesota are 2-2 this season with a 2\u20130 win in their last game, while Montr\u00e9al are 2-1 and coming off a 2\u20133 loss at Boston Fleet.",
+  "predicted_winner": "Montr\u00e9al Victoire",
+  "predicted_score": "Minnesota Frost 2, Montr\u00e9al Victoire 3",
+  "prediction_writeup": "This one looks very close, and the Elo model agrees by calling it a toss-up. I lean Montr\u00e9al Victoire because of the 14-6 all-time head-to-head record and the 2-1 win in the most recent meeting on 2026-05-12. Montr\u00e9al also sit at 2-1 this season compared with Minnesota's 2-2. Minnesota's 2\u20130 win vs Vancouver Goldeneyes keeps the Frost dangerous at home, so I expect a tight, low-scoring game that Montr\u00e9al edge. This is a for-fun editorial call, not betting advice.",
   "written": "2026-12-18",
   "model": "claude-sonnet-5-5",
   "factcheck": {

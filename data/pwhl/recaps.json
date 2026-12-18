@@ -30,5 +30,21 @@
   "linescore": [],
   "written": "2026-12-13",
   "model": "claude-sonnet-5-5"
+ },
+ "VAN|MIN|2026-12-17": {
+  "date": "2026-12-17",
+  "holder": "VAN",
+  "opponent": "MIN",
+  "outcome": "changed",
+  "headline": "Minnesota Frost shut out Vancouver 2-0, take the belt",
+  "recap": [
+   "The Minnesota Frost beat the Vancouver Goldeneyes 2-0 and took the lineal belt. Vancouver came in as the holder, and Minnesota ended its hold with a shutout.",
+   "Vancouver did not score, and Minnesota finished with two goals. That was enough to flip the belt in a game that stayed in the Frost's control on the scoreboard.",
+   "The belt moves to Minnesota, and the chain now runs through the Frost. The next team to beat them will take it from them."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-18",
+  "model": "claude-sonnet-5-5"
  }
 }
