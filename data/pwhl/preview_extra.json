@@ -1,27 +1,25 @@
 {
- "key": "VAN|MIN|2026-12-17",
- "updated": "2026-12-13T06:27Z",
- "start_utc": "2026-12-18T00:00Z",
+ "key": "VAN|DET|2026-12-19",
+ "updated": "2026-12-18T05:26Z",
+ "start_utc": "2026-12-19T19:00Z",
  "espn": null,
  "weather": null,
  "ai": {
-  "overview": "Minnesota Frost have held the belt 8 times before and would love to take it back at home. The two teams have met once with the belt on the line.",
+  "overview": "Vancouver Goldeneyes arrive in Detroit as the belt holder, and this is the first time these two have met with the belt on the line. Vancouver have defended it 3 times in this reign, while PWHL Detroit have never held it. A win for Detroit would put the belt on their r\u00e9sum\u00e9 for the first time.",
   "key_matchups": [
-   "Vancouver's winning streak: the Goldeneyes have won their last 5 games, most recently W 2\u20130 vs PWHL Las Vegas, against a Frost side coming off L 1\u20132 at PWHL Las Vegas.",
-   "Head-to-head history: Minnesota leads the all-time series 4 to 1, but the one Vancouver win came in the most recent meeting, 4-3 on 2026-04-25.",
-   "Close games: Vancouver's last 5 include W 4\u20133 vs Minnesota Frost and W 3\u20132 vs Seattle Torrent, while Minnesota's last 5 feature three 1\u20132 losses, so one-goal margins could decide this."
+   "Vancouver's winning streak: they have won their last 5 games, most recently W 2\u20130 vs PWHL Las Vegas.",
+   "Detroit's recent scoring: they scored 5 in a L 4\u20135 at PWHL Las Vegas and 3 in a W 3\u20132 vs New York Sirens, so they can put up goals.",
+   "Close games: Vancouver won 4\u20133, 4\u20133 and 3\u20132 in recent outings, so Detroit may get chances to stay in this one late."
   ],
-  "betting_angles": "Vancouver arrives in strong form, at 2-0 this season with a win streak of 5 games, while Minnesota sits at 1-1 after losing its last 1 game. The all-time head to head favors Minnesota 4 to 1, and our Elo model still makes Vancouver the underdog in this game. The numbers point in two directions: recent form for the visitors, history and the Elo view for the hosts.",
+  "betting_angles": "Vancouver's form is strong, with 5 straight wins and a 2-0 record this season, while Detroit are 1-1 and have won their last 1 game. Our Elo model nonetheless makes Vancouver the underdog, so the numbers disagree with the recent results. There is no head-to-head belt history to lean on, since they have never met with the belt on the line.",
   "predicted_winner": "Vancouver Goldeneyes",
-  "predicted_score": "Vancouver Goldeneyes 3, Minnesota Frost 2",
-  "prediction_writeup": "We are leaning toward Vancouver, even though the Elo model sees them as the underdog. The Goldeneyes have won their last 5 games and beat Minnesota 4-3 in the most recent meeting on 2026-04-25. Minnesota's last result was L 1\u20132 at PWHL Las Vegas, and the Frost have scored just 1 goal in several recent losses. Expect another tight one-goal game with Vancouver defending the belt again. This is a for-fun editorial call, not betting advice.",
-  "written": "2026-12-13",
+  "predicted_score": "Vancouver Goldeneyes 3, PWHL Detroit 2",
+  "prediction_writeup": "This is a for-fun pick that favors the results over the model. Vancouver have won their last 5 games, including a W 2\u20130 vs PWHL Las Vegas, and have already defended the belt 3 times in this reign. Detroit are 1-1 and gave up 5 in their L 4\u20135 at PWHL Las Vegas, which gives Vancouver room to score. The Elo model leans Detroit, so expect a tight game, but we are taking Vancouver to edge it and keep the belt.",
+  "written": "2026-12-18",
   "model": "claude-sonnet-5-5",
   "factcheck": {
-   "attempts": 2,
-   "dropped": [
-    "17"
-   ]
+   "attempts": 1,
+   "dropped": []
   }
  }
 }
