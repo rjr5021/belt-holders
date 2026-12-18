@@ -1,5 +1,5 @@
 {
- "digest": "2026-12-16",
+ "digest": "2026-12-18",
  "games": {
   "bundesliga|2026-10-10|bayernmunich|augsburg": {
    "danger": "2026-10-10T10:15-04:00",
@@ -344,13 +344,6 @@
   }
  },
  "log": [
-  [
-   "2026-10-20T22:00-04:00",
-   "nba",
-   "change",
-   100,
-   106
-  ],
   [
    "2026-10-20T22:48-04:00",
    "nhl",
@@ -741,33 +734,84 @@
    "change",
    106,
    113
+  ],
+  [
+   "2026-12-18T12:58-05:00",
+   "digest",
+   3
   ]
  ],
  "today": {
-  "day": "2026-12-16",
+  "day": "2026-12-18",
   "games": [
    {
     "belt": "NBA",
     "colors": [
-     "#98002e",
-     "#f9a01b"
+     "#5d76a9",
+     "#12173f"
     ],
     "defenses": 0,
-    "holder": "Miami Heat",
-    "holder_short": "Heat",
-    "home": false,
+    "holder": "Memphis Grizzlies",
+    "holder_short": "Grizzlies",
+    "home": true,
     "lg": "nba",
     "name": "The NBA Belt",
     "neutral": false,
     "next_url": "https://beltholders.com/nba/next/",
-    "opponent": "Memphis Grizzlies",
-    "opponent_short": "Grizzlies",
-    "reign_no": 78,
-    "since": "2026-12-14",
+    "opponent": "Houston Rockets",
+    "opponent_short": "Rockets",
+    "reign_no": 33,
+    "since": "2026-12-16",
     "time_et": "20:00",
-    "tv": null,
+    "tv": "DAZN MEM",
     "url": "https://beltholders.com/nba/",
-    "win_prob": 0.512
+    "win_prob": 0.443
+   },
+   {
+    "belt": "NHL",
+    "colors": [
+     "#cf0a2c",
+     "#111111"
+    ],
+    "defenses": 4,
+    "holder": "Chicago Blackhawks",
+    "holder_short": "Blackhawks",
+    "home": false,
+    "lg": "nhl",
+    "name": "The NHL Belt",
+    "neutral": false,
+    "next_url": "https://beltholders.com/nhl/next/",
+    "opponent": "Ottawa Senators",
+    "opponent_short": "Senators",
+    "reign_no": 242,
+    "since": "2026-11-22",
+    "time_et": "13:00",
+    "tv": "ESPN+ \u00b7 NHL Net \u00b7 CHSN",
+    "url": "https://beltholders.com/nhl/",
+    "win_prob": 0.323
+   },
+   {
+    "belt": "MLS",
+    "colors": [
+     "#0a2240",
+     "#ce0e2d"
+    ],
+    "defenses": 0,
+    "holder": "New England Revolution",
+    "holder_short": "New England",
+    "home": false,
+    "lg": "mls",
+    "name": "The MLS Belt",
+    "neutral": false,
+    "next_url": "https://beltholders.com/mls/next/",
+    "opponent": "Vancouver Whitecaps",
+    "opponent_short": "Vancouver",
+    "reign_no": 29,
+    "since": "2026-12-12",
+    "time_et": "21:00",
+    "tv": "Fox \u00b7 Apple TV",
+    "url": "https://beltholders.com/mls/",
+    "win_prob": 0.335
    }
   ]
  }
