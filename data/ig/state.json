@@ -1,6 +1,5 @@
 {
  "log": [
-  "2026-11-21 14:56 result seriea|AS Roma|Parma FC|2026-11-21 https://www.instagram.com/p/DgBCRChI9KD/",
   "2026-11-21 14:56 preview ncaah|Michigan|Michigan State|2026-11-21 https://www.instagram.com/p/DgBCUKzo3ua/",
   "2026-11-22 00:40 result nwsl|Kansas City Current|Washington Spirit|2026-11-21 https://www.instagram.com/p/DgCE8DTkRYn/",
   "2026-11-22 00:40 result ncaah|Michigan|Michigan State|2026-11-21 https://www.instagram.com/p/DgCE_e-kfKC/",
@@ -59,7 +58,8 @@
   "2026-12-16 16:31 preview nba|Miami Heat|Memphis Grizzlies|2026-12-16 https://www.instagram.com/p/DhBk5nAgfjR/",
   "2026-12-16 22:32 result nba|Miami Heat|Memphis Grizzlies|2026-12-16 https://www.instagram.com/p/DhCOJnTlucx/",
   "2026-12-18 16:00 preview nba|Memphis Grizzlies|Houston Rockets|2026-12-18 https://www.instagram.com/p/DhGq5MYGW1Z/",
-  "2026-12-18 16:00 result nhl|Chicago Blackhawks|Ottawa Senators|2026-12-18 https://www.instagram.com/p/DhGq7-cGRTY/"
+  "2026-12-18 16:00 result nhl|Chicago Blackhawks|Ottawa Senators|2026-12-18 https://www.instagram.com/p/DhGq7-cGRTY/",
+  "2026-12-18 16:00 preview mls|New England Revolution|Vancouver Whitecaps|2026-12-18 https://www.instagram.com/p/DhGq-t-GTgR/"
  ],
  "pending": {
   "mls|New England Revolution|Vancouver Whitecaps|2026-12-18": {
@@ -124,7 +124,6 @@
   }
  },
  "previews": [
-  "ligamx|Santos Laguna|Pumas UNAM|2026-10-21",
   "nba|Philadelphia 76ers|Cleveland Cavaliers|2026-10-22",
   "nhl|Dallas Stars|Winnipeg Jets|2026-10-22",
   "ncaah|Michigan|Western Michigan|2026-10-23",
@@ -183,7 +182,8 @@
   "nba|Philadelphia 76ers|Houston Rockets|2026-11-28",
   "mls|FC Cincinnati|Nashville SC|2026-11-28",
   "nba|Miami Heat|Memphis Grizzlies|2026-12-16",
-  "nba|Memphis Grizzlies|Houston Rockets|2026-12-18"
+  "nba|Memphis Grizzlies|Houston Rockets|2026-12-18",
+  "mls|New England Revolution|Vancouver Whitecaps|2026-12-18"
  ],
  "results": [
   "ncaah|Michigan|Penn State|2026-11-14",
