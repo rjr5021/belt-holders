@@ -62,6 +62,21 @@
   "2026-12-16 22:32 result nba|Miami Heat|Memphis Grizzlies|2026-12-16 https://www.instagram.com/p/DhCOJnTlucx/"
  ],
  "pending": {
+  "mls|New England Revolution|Vancouver Whitecaps|2026-12-18": {
+   "belt_name": "The MLS Belt",
+   "date": "2026-12-18",
+   "defenses": 0,
+   "espn_id": "401938809",
+   "espn_path": "soccer/usa.1",
+   "game_no": 1134,
+   "holder": "New England Revolution",
+   "holder_short": "New England",
+   "lg": "mls",
+   "opponent": "Vancouver Whitecaps",
+   "opponent_short": "Vancouver",
+   "reign_no": 29,
+   "since": "2026-12-12"
+  },
   "nba|Memphis Grizzlies|Houston Rockets|2026-12-18": {
    "belt_name": "The NBA Belt",
    "date": "2026-12-18",
