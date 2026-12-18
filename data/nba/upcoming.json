@@ -10,7 +10,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Spectrum Center",
-  "spread": -4.5
+  "spread": -3.5
  },
  {
   "id": "espn-401910135",
@@ -23,7 +23,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Capital One Arena",
-  "spread": -6.5
+  "spread": -7.5
  },
  {
   "id": "espn-401910139",
@@ -36,7 +36,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Scotiabank Arena",
-  "spread": 1.5
+  "spread": -2.5
  },
  {
   "id": "espn-401910136",
@@ -101,7 +101,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "FedExForum",
-  "spread": -4.5
+  "spread": -5.5
  },
  {
   "id": "espn-401910141",
@@ -127,7 +127,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "Target Center",
-  "spread": 2.5
+  "spread": 3.5
  },
  {
   "id": "espn-401910143",
