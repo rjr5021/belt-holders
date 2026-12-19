@@ -1,6 +1,5 @@
 {
  "log": [
-  "2026-11-21 14:56 preview ncaah|Michigan|Michigan State|2026-11-21 https://www.instagram.com/p/DgBCUKzo3ua/",
   "2026-11-22 00:40 result nwsl|Kansas City Current|Washington Spirit|2026-11-21 https://www.instagram.com/p/DgCE8DTkRYn/",
   "2026-11-22 00:40 result ncaah|Michigan|Michigan State|2026-11-21 https://www.instagram.com/p/DgCE_e-kfKC/",
   "2026-11-03 14:59 preview nhl|Colorado Avalanche|Columbus Blue Jackets|2026-11-03 https://www.instagram.com/p/DfSsFx1gZKf/",
@@ -59,7 +58,8 @@
   "2026-12-16 22:32 result nba|Miami Heat|Memphis Grizzlies|2026-12-16 https://www.instagram.com/p/DhCOJnTlucx/",
   "2026-12-18 16:00 preview nba|Memphis Grizzlies|Houston Rockets|2026-12-18 https://www.instagram.com/p/DhGq5MYGW1Z/",
   "2026-12-18 16:00 result nhl|Chicago Blackhawks|Ottawa Senators|2026-12-18 https://www.instagram.com/p/DhGq7-cGRTY/",
-  "2026-12-18 16:00 preview mls|New England Revolution|Vancouver Whitecaps|2026-12-18 https://www.instagram.com/p/DhGq-t-GTgR/"
+  "2026-12-18 16:00 preview mls|New England Revolution|Vancouver Whitecaps|2026-12-18 https://www.instagram.com/p/DhGq-t-GTgR/",
+  "2026-12-18 23:19 result nba|Memphis Grizzlies|Houston Rockets|2026-12-18 https://www.instagram.com/p/DhHdGOGjW7Y/"
  ],
  "pending": {
   "mls|New England Revolution|Vancouver Whitecaps|2026-12-18": {
@@ -76,21 +76,6 @@
    "opponent_short": "Vancouver",
    "reign_no": 29,
    "since": "2026-12-12"
-  },
-  "nba|Memphis Grizzlies|Houston Rockets|2026-12-18": {
-   "belt_name": "The NBA Belt",
-   "date": "2026-12-18",
-   "defenses": 0,
-   "espn_id": "401910140",
-   "espn_path": "basketball/nba",
-   "game_no": 7559,
-   "holder": "Memphis Grizzlies",
-   "holder_short": "Grizzlies",
-   "lg": "nba",
-   "opponent": "Houston Rockets",
-   "opponent_short": "Rockets",
-   "reign_no": 33,
-   "since": "2026-12-16"
   },
   "ncaah|Michigan|Michigan State|2026-11-21": {
    "belt_name": "The College Hockey Belt",
@@ -186,7 +171,6 @@
   "mls|New England Revolution|Vancouver Whitecaps|2026-12-18"
  ],
  "results": [
-  "ncaah|Michigan|Penn State|2026-11-14",
   "nba|Miami Heat|Detroit Pistons|2026-11-14",
   "nwsl|Kansas City Current|Gotham FC|2026-11-15",
   "intl|Spain|England|2026-11-15",
@@ -245,7 +229,8 @@
   "eredivisie|AZ Alkmaar|NEC Nijmegen|2026-12-13",
   "nba|Houston Rockets|New York Knicks|2026-12-14",
   "nba|Miami Heat|Memphis Grizzlies|2026-12-16",
-  "nhl|Chicago Blackhawks|Ottawa Senators|2026-12-18"
+  "nhl|Chicago Blackhawks|Ottawa Senators|2026-12-18",
+  "nba|Memphis Grizzlies|Houston Rockets|2026-12-18"
  ],
  "token_expires": "2027-02-13",
  "token_refreshed": "2026-12-15"
