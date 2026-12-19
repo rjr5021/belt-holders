@@ -47,6 +47,9 @@
   },
   "epl|2026-12-05|manchestercity|brentford": {},
   "epl|2026-12-12|manchestercity|chelsea": {},
+  "epl|2026-12-19|manchestercity|hullcity": {
+   "end": "2026-12-19T12:28-05:00"
+  },
   "eredivisie|2026-10-10|azalkmaar|feyenoord": {
    "danger": "2026-10-10T13:33-04:00",
    "end": "2026-10-10T14:42-04:00"
@@ -355,13 +358,6 @@
   }
  },
  "log": [
-  [
-   "2026-10-22T03:29-04:00",
-   "ligamx",
-   "defense",
-   2,
-   0
-  ],
   [
    "2026-10-22T09:05-04:00",
    "digest",
@@ -752,79 +748,86 @@
    "change",
    0,
    1
+  ],
+  [
+   "2026-12-19T12:28-05:00",
+   "epl",
+   "defense",
+   2,
+   1
   ]
  ],
  "today": {
-  "day": "2026-12-18",
+  "day": "2026-12-19",
   "games": [
    {
-    "belt": "NBA",
+    "belt": "Premier League",
     "colors": [
-     "#5d76a9",
-     "#12173f"
-    ],
-    "defenses": 0,
-    "holder": "Memphis Grizzlies",
-    "holder_short": "Grizzlies",
-    "home": true,
-    "lg": "nba",
-    "name": "The NBA Belt",
-    "neutral": false,
-    "next_url": "https://beltholders.com/nba/next/",
-    "opponent": "Houston Rockets",
-    "opponent_short": "Rockets",
-    "reign_no": 33,
-    "since": "2026-12-16",
-    "time_et": "20:00",
-    "tv": "DAZN MEM",
-    "url": "https://beltholders.com/nba/",
-    "win_prob": 0.443
-   },
-   {
-    "belt": "NHL",
-    "colors": [
-     "#cf0a2c",
-     "#111111"
+     "#6cabdd",
+     "#1c2c5b"
     ],
     "defenses": 4,
-    "holder": "Chicago Blackhawks",
-    "holder_short": "Blackhawks",
-    "home": false,
-    "lg": "nhl",
-    "name": "The NHL Belt",
+    "holder": "Manchester City",
+    "holder_short": "Man City",
+    "home": true,
+    "lg": "epl",
+    "name": "The English Football Belt",
     "neutral": false,
-    "next_url": "https://beltholders.com/nhl/next/",
-    "opponent": "Ottawa Senators",
-    "opponent_short": "Senators",
-    "reign_no": 242,
-    "since": "2026-11-22",
-    "time_et": "13:00",
-    "tv": "ESPN+ \u00b7 NHL Net \u00b7 CHSN",
-    "url": "https://beltholders.com/nhl/",
-    "win_prob": 0.323
+    "next_url": "https://beltholders.com/epl/next/",
+    "opponent": "Hull City",
+    "opponent_short": "Hull",
+    "reign_no": 62,
+    "since": "2026-08-23",
+    "time_et": "10:00",
+    "tv": null,
+    "url": "https://beltholders.com/epl/",
+    "win_prob": 0.753
    },
    {
-    "belt": "MLS",
+    "belt": "Bundesliga",
     "colors": [
-     "#0a2240",
-     "#ce0e2d"
+     "#dc052d",
+     "#0066b2"
     ],
-    "defenses": 0,
-    "holder": "New England Revolution",
-    "holder_short": "New England",
-    "home": false,
-    "lg": "mls",
-    "name": "The MLS Belt",
+    "defenses": 14,
+    "holder": "Bayern Munich",
+    "holder_short": "Bayern",
+    "home": true,
+    "lg": "bundesliga",
+    "name": "The Bundesliga Belt",
     "neutral": false,
-    "next_url": "https://beltholders.com/mls/next/",
-    "opponent": "Vancouver Whitecaps",
-    "opponent_short": "Vancouver",
-    "reign_no": 29,
-    "since": "2026-12-12",
-    "time_et": "21:00",
-    "tv": "Fox \u00b7 Apple TV",
-    "url": "https://beltholders.com/mls/",
-    "win_prob": 0.335
+    "next_url": "https://beltholders.com/bundesliga/next/",
+    "opponent": "Werder Bremen",
+    "opponent_short": "Bremen",
+    "reign_no": 57,
+    "since": "2026-02-28",
+    "time_et": null,
+    "tv": null,
+    "url": "https://beltholders.com/bundesliga/",
+    "win_prob": 0.821
+   },
+   {
+    "belt": "Eredivisie",
+    "colors": [
+     "#e30613",
+     "#ffffff"
+    ],
+    "defenses": 11,
+    "holder": "AZ Alkmaar",
+    "holder_short": "AZ",
+    "home": false,
+    "lg": "eredivisie",
+    "name": "The Eredivisie Belt",
+    "neutral": false,
+    "next_url": "https://beltholders.com/eredivisie/next/",
+    "opponent": "SBV Excelsior",
+    "opponent_short": "Excelsior",
+    "reign_no": 19,
+    "since": "2026-04-12",
+    "time_et": "10:30",
+    "tv": "ESPN+",
+    "url": "https://beltholders.com/eredivisie/",
+    "win_prob": 0.564
    }
   ]
  }
