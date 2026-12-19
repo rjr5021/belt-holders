@@ -1,6 +1,5 @@
 {
  "log": [
-  "2026-11-03 14:59 preview nhl|Colorado Avalanche|Columbus Blue Jackets|2026-11-03 https://www.instagram.com/p/DfSsFx1gZKf/",
   "2026-11-03 21:38 result nhl|Colorado Avalanche|Columbus Blue Jackets|2026-11-03 https://www.instagram.com/p/DfTZxRClQlL/",
   "2026-11-22 00:56 result nhl|Minnesota Wild|Vancouver Canucks|2026-11-21 https://www.instagram.com/p/DgCGyPZFe2q/",
   "2026-11-22 15:09 preview nba|Miami Heat|Oklahoma City Thunder|2026-11-22 https://www.instagram.com/p/DgDocAfH3-Z/",
@@ -59,24 +58,10 @@
   "2026-12-18 16:00 preview mls|New England Revolution|Vancouver Whitecaps|2026-12-18 https://www.instagram.com/p/DhGq-t-GTgR/",
   "2026-12-18 23:19 result nba|Memphis Grizzlies|Houston Rockets|2026-12-18 https://www.instagram.com/p/DhHdGOGjW7Y/",
   "2026-12-18 23:19 result mls|New England Revolution|Vancouver Whitecaps|2026-12-18 https://www.instagram.com/p/DhHdI0fjVKt/",
-  "2026-12-19 12:28 result epl|Manchester City|Hull City|2026-12-19 https://www.instagram.com/p/DhI3X3-oDek/"
+  "2026-12-19 12:28 result epl|Manchester City|Hull City|2026-12-19 https://www.instagram.com/p/DhI3X3-oDek/",
+  "2026-12-19 12:28 result eredivisie|AZ Alkmaar|SBV Excelsior|2026-12-19 https://www.instagram.com/p/DhI3apNoO68/"
  ],
  "pending": {
-  "eredivisie|AZ Alkmaar|SBV Excelsior|2026-12-19": {
-   "belt_name": "The Eredivisie Belt",
-   "date": "2026-12-19",
-   "defenses": 11,
-   "espn_id": "401875511",
-   "espn_path": "soccer/ned.1",
-   "game_no": 2263,
-   "holder": "AZ Alkmaar",
-   "holder_short": "AZ",
-   "lg": "eredivisie",
-   "opponent": "SBV Excelsior",
-   "opponent_short": "Excelsior",
-   "reign_no": 19,
-   "since": "2026-04-12"
-  },
   "ncaah|Michigan|Michigan State|2026-11-21": {
    "belt_name": "The College Hockey Belt",
    "date": "2026-11-21",
@@ -171,7 +156,6 @@
   "mls|New England Revolution|Vancouver Whitecaps|2026-12-18"
  ],
  "results": [
-  "intl|Spain|England|2026-11-15",
   "nhl|Nashville Predators|San Jose Sharks|2026-11-15",
   "nba|Miami Heat|Houston Rockets|2026-11-16",
   "nhl|San Jose Sharks|Calgary Flames|2026-11-17",
@@ -230,7 +214,8 @@
   "nhl|Chicago Blackhawks|Ottawa Senators|2026-12-18",
   "nba|Memphis Grizzlies|Houston Rockets|2026-12-18",
   "mls|New England Revolution|Vancouver Whitecaps|2026-12-18",
-  "epl|Manchester City|Hull City|2026-12-19"
+  "epl|Manchester City|Hull City|2026-12-19",
+  "eredivisie|AZ Alkmaar|SBV Excelsior|2026-12-19"
  ],
  "token_expires": "2027-02-13",
  "token_refreshed": "2026-12-15"
