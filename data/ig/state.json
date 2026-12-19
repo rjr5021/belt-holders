@@ -77,6 +77,21 @@
    "reign_no": 62,
    "since": "2026-08-23"
   },
+  "eredivisie|AZ Alkmaar|SBV Excelsior|2026-12-19": {
+   "belt_name": "The Eredivisie Belt",
+   "date": "2026-12-19",
+   "defenses": 11,
+   "espn_id": "401875511",
+   "espn_path": "soccer/ned.1",
+   "game_no": 2263,
+   "holder": "AZ Alkmaar",
+   "holder_short": "AZ",
+   "lg": "eredivisie",
+   "opponent": "SBV Excelsior",
+   "opponent_short": "Excelsior",
+   "reign_no": 19,
+   "since": "2026-04-12"
+  },
   "ncaah|Michigan|Michigan State|2026-11-21": {
    "belt_name": "The College Hockey Belt",
    "date": "2026-11-21",
