@@ -1,10 +1,10 @@
 {
- "key": "CHI|OTT|2026-12-18",
- "updated": "2026-12-13T06:27Z",
- "start_utc": "2026-12-18T18:00Z",
+ "key": "CHI|OTT|2026-12-20",
+ "updated": "2026-12-19T05:16Z",
+ "start_utc": "2026-12-20T13:00Z",
  "espn": {
-  "event_id": "401891810",
-  "start_utc": "2026-12-18T18:00Z",
+  "event_id": "401891811",
+  "start_utc": "2026-12-20T13:00Z",
   "state": "pre",
   "tv": [
    "ESPN+",
@@ -16,14 +16,14 @@
    "OTT": {
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png",
     "abbr": "OTT",
-    "record": "22-9-4",
+    "record": "22-10-5",
     "rank": null,
     "home_away": "home"
    },
    "CHI": {
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
     "abbr": "CHI",
-    "record": "12-20-2",
+    "record": "13-20-2",
     "rank": null,
     "home_away": "away"
    }
@@ -37,17 +37,16 @@
  },
  "weather": null,
  "ai": {
-  "overview": "Chicago Blackhawks arrive in Ottawa as the belt holder on a 5-game winning streak, with a chance to extend their reign. The two have never met with the belt on the line.",
+  "overview": "The Chicago Blackhawks put the belt on the line at home against the Ottawa Senators on 2026-12-20. Chicago has defended the belt 4 times in this reign and arrives having won their last 5 games. Ottawa has held the belt 39 times before, though the two teams have never met with the belt on the line, so the winner takes it or keeps it for the first time in this series.",
   "key_matchups": [
-   "Chicago's 5-game winning streak against Ottawa's mixed recent run of W, L, W, L, W",
-   "Two one-goal wins for Chicago in a row (3-2 at Winnipeg, 3-2 vs Minnesota) against an Ottawa side that just won 3-2 at Nashville",
-   "Chicago's 32-13 all-time edge in the head to head against Ottawa's 6-4 win in the most recent meeting on 2025-12-20"
+   "Close-game habits: Chicago's last four wins came by 3\u20132, 3\u20132, 2\u20131 and 3\u20131, while Ottawa has traded results with L 3\u20135 at Florida and L 2\u20133 at Carolina in its last 5.",
+   "A rematch of recent history: Ottawa won 6-4 on 2025-12-20, but Chicago answered with a 7-3 win on 2025-10-28."
   ],
-  "betting_angles": "The all-time head to head leans Chicago at 32 wins to 13 with 2 ties, though Ottawa won the last meeting 6-4. Chicago has won tight games lately, which makes the numbers a closer call than the record suggests.",
-  "predicted_winner": "Ottawa Senators",
-  "predicted_score": "Chicago Blackhawks 2, Ottawa Senators 3",
-  "prediction_writeup": "We lean Ottawa. Chicago's 5-game winning streak and its 3-2 wins in the last two games say this will not be easy for Ottawa. Still, Ottawa won the most recent meeting 6-4 and has held the belt 39 times before, so we expect the belt to change hands in a tight one. This is a for-fun editorial call, not betting advice.",
-  "written": "2026-12-13",
+  "betting_angles": "Chicago's form is the strongest on the page, with wins in each of its last 5 games, and the all-time head to head favors the Blackhawks 32 to 13 with 2 ties. The numbers point to a game where recent form and season-long quality pull in opposite directions.",
+  "predicted_winner": "Chicago Blackhawks",
+  "predicted_score": "Chicago Blackhawks 3, Ottawa Senators 2",
+  "prediction_writeup": "This is a for-fun call, and it leans on momentum. Chicago has won its last 5 games, including W 3\u20132 at Winnipeg Jets and W 3\u20132 vs Minnesota Wild, so they have shown they can win tight ones. The Elo model favors the Senators, which makes this a real upset risk, but home ice and the streak tip it narrowly to the Blackhawks keeping the belt.",
+  "written": "2026-12-19",
   "model": "claude-sonnet-5-5",
   "factcheck": {
    "attempts": 2,

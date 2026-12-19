@@ -488,5 +488,15 @@
   "score": "Chicago Blackhawks 2, Ottawa Senators 3",
   "made": "2026-12-13",
   "line": null
+ },
+ {
+  "key": "CHI|OTT|2026-12-20",
+  "date": "2026-12-20",
+  "holder": "CHI",
+  "challenger": "OTT",
+  "pick": "CHI",
+  "score": "Chicago Blackhawks 3, Ottawa Senators 2",
+  "made": "2026-12-19",
+  "line": null
  }
 ]

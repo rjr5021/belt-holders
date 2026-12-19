@@ -420,5 +420,15 @@
   "score": "Memphis Grizzlies 111, Houston Rockets 116",
   "made": "2026-12-17",
   "line": null
+ },
+ {
+  "key": "HOU|TOR|2026-12-20",
+  "date": "2026-12-20",
+  "holder": "HOU",
+  "challenger": "TOR",
+  "pick": "HOU",
+  "score": "Houston Rockets 118, Toronto Raptors 110",
+  "made": "2026-12-19",
+  "line": null
  }
 ]

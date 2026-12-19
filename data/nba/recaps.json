@@ -2202,5 +2202,81 @@
   ],
   "written": "2026-12-17",
   "model": "claude-sonnet-5-5"
+ },
+ "MEM|HOU|2026-12-18": {
+  "date": "2026-12-18",
+  "holder": "MEM",
+  "opponent": "HOU",
+  "outcome": "changed",
+  "headline": "Rockets Rout Grizzlies 131-104 and Seize the Belt in Memphis",
+  "recap": [
+   "Houston walked into FedExForum holding nothing and left with the lineal belt. The Rockets beat the Memphis Grizzlies 131-104, taking the title from the previous holder in a game that was largely decided early.",
+   "Houston jumped out to a 35-19 first quarter and never let Memphis get close. The Rockets added 32 in the second and 36 in the third, while the Grizzlies scored 30, 27 and 28 in their last three quarters but could not erase the opening gap. Both teams scored 28 in the fourth, so the margin held.",
+   "Alperen Sengun led the way for Houston with 25 points and 7 assists, and Tari Eason grabbed 7 rebounds. For Memphis, Cam Spencer scored 25, Javon Small had 5 assists and Zach Edey pulled down 6 boards. The belt now goes to Houston, and Memphis will have to win it back."
+  ],
+  "leaders": [
+   {
+    "team": "MEM",
+    "category": "Points",
+    "player": "Cam Spencer",
+    "line": "25"
+   },
+   {
+    "team": "MEM",
+    "category": "Assists",
+    "player": "Javon Small",
+    "line": "5"
+   },
+   {
+    "team": "MEM",
+    "category": "Rebounds",
+    "player": "Zach Edey",
+    "line": "6"
+   },
+   {
+    "team": "HOU",
+    "category": "Points",
+    "player": "Alperen Sengun",
+    "line": "25"
+   },
+   {
+    "team": "HOU",
+    "category": "Assists",
+    "player": "Alperen Sengun",
+    "line": "7"
+   },
+   {
+    "team": "HOU",
+    "category": "Rebounds",
+    "player": "Tari Eason",
+    "line": "7"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Memphis Grizzlies",
+    "home_away": "home",
+    "periods": [
+     "19",
+     "30",
+     "27",
+     "28"
+    ],
+    "score": "104"
+   },
+   {
+    "team": "Houston Rockets",
+    "home_away": "away",
+    "periods": [
+     "35",
+     "32",
+     "36",
+     "28"
+    ],
+    "score": "131"
+   }
+  ],
+  "written": "2026-12-19",
+  "model": "claude-sonnet-5-5"
  }
 }
