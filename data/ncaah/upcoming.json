@@ -651,27 +651,6 @@
   "away_name": "Vermont"
  },
  {
-  "id": "espn-401945584",
-  "date": "2027-01-02",
-  "season_type": "regular",
-  "home": "QUIN",
-  "away": "MAR",
-  "home_id": "2514",
-  "away_id": "132633",
-  "home_abbr": "QUIN",
-  "away_abbr": "MAR",
-  "home_loc": "Quinnipiac",
-  "away_loc": "Maryville (Mo)",
-  "neutral": "",
-  "source": "espn",
-  "season_year": 2027,
-  "stype": 2,
-  "start_et": "16:00",
-  "season": 2026,
-  "home_name": "Quinnipiac",
-  "away_name": "Maryville (Mo)"
- },
- {
   "id": "espn-401904421",
   "date": "2027-01-02",
   "season_type": "regular",
