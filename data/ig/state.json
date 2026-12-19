@@ -62,6 +62,21 @@
   "2026-12-18 23:19 result mls|New England Revolution|Vancouver Whitecaps|2026-12-18 https://www.instagram.com/p/DhHdI0fjVKt/"
  ],
  "pending": {
+  "epl|Manchester City|Hull City|2026-12-19": {
+   "belt_name": "The English Football Belt",
+   "date": "2026-12-19",
+   "defenses": 4,
+   "espn_id": "401879199",
+   "espn_path": "soccer/eng.1",
+   "game_no": 4918,
+   "holder": "Manchester City",
+   "holder_short": "Man City",
+   "lg": "epl",
+   "opponent": "Hull City",
+   "opponent_short": "Hull",
+   "reign_no": 62,
+   "since": "2026-08-23"
+  },
   "ncaah|Michigan|Michigan State|2026-11-21": {
    "belt_name": "The College Hockey Belt",
    "date": "2026-11-21",
