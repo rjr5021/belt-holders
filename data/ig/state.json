@@ -77,6 +77,21 @@
    "reign_no": 6,
    "since": "2026-11-01"
   },
+  "nfl|Detroit Lions|Minnesota Vikings|2026-12-20": {
+   "belt_name": "The NFL Belt",
+   "date": "2026-12-20",
+   "defenses": 0,
+   "espn_id": "401873138",
+   "espn_path": "football/nfl",
+   "game_no": 1656,
+   "holder": "Detroit Lions",
+   "holder_short": "Lions",
+   "lg": "nfl",
+   "opponent": "Minnesota Vikings",
+   "opponent_short": "Vikings",
+   "reign_no": 22,
+   "since": "2026-12-13"
+  },
   "nwsl|Kansas City Current|Washington Spirit|2026-11-21": {
    "belt_name": "The NWSL Belt",
    "date": "2026-11-21",
