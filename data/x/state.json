@@ -26,7 +26,9 @@
   "bundesliga|2026-12-12|bayernmunich|tsghoffenheim": {
    "end": "not-on-espn"
   },
-  "bundesliga|2026-12-19|bayernmunich|werderbremen": {},
+  "bundesliga|2026-12-19|bayernmunich|werderbremen": {
+   "end": "not-on-espn"
+  },
   "epl|2026-10-11|manchestercity|liverpool": {
    "end": "2026-10-11T13:39-04:00"
   },
