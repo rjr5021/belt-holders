@@ -1,59 +1,57 @@
 {
- "key": "Manchester City|Hull City|2026-12-19",
- "updated": "2026-12-13T06:27Z",
- "start_utc": "2026-12-19T15:00Z",
+ "key": "Manchester City|Newcastle United|2026-12-26",
+ "updated": "2026-12-20T01:00Z",
+ "start_utc": "2026-12-26T20:00Z",
  "espn": {
-  "event_id": "401879199",
-  "start_utc": "2026-12-19T15:00Z",
+  "event_id": "401878732",
+  "start_utc": "2026-12-26T20:00Z",
   "state": "pre",
   "tv": [],
   "odds": {
-   "details": "MNC -525",
+   "details": "MNC -125",
    "over_under": 3.5,
    "provider": "DraftKings"
   },
   "teams": {
-   "Manchester City": {
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
-    "abbr": "MNC",
-    "record": "8-4-3",
+   "Newcastle United": {
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+    "abbr": "NEW",
+    "record": "7-4-5",
     "rank": null,
     "home_away": "home"
    },
-   "Hull City": {
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-    "abbr": "HUL",
-    "record": "5-6-3",
+   "Manchester City": {
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+    "abbr": "MNC",
+    "record": "9-4-3",
     "rank": null,
     "home_away": "away"
    }
   },
   "venue": {
-   "name": "Etihad Stadium",
-   "city": "Manchester",
+   "name": "St. James' Park",
+   "city": "Newcastle-upon-Tyne",
    "state": null,
    "indoor": null
   }
  },
  "weather": null,
  "ai": {
-  "overview": "City are the current holder and have defended it 4 times in this reign. Hull have held the belt 1 times before and would love to take it back, but the two clubs have never met with the belt at stake.",
+  "overview": "Manchester City arrive at St James' Park on 2026-12-26 as belt holders and will lose the belt if Newcastle United win. Newcastle have held the belt 55 times before, while City have defended it 4 times in this reign. The two have met 13 times with the belt on the line.",
   "key_matchups": [
-   "City's winning run: they have won their last 5 games, most recently W 5\u20133 vs Sunderland, against a Hull side coming off L 1\u20132 at Newcastle United.",
-   "Hull's resilience: T 2\u20132 at Chelsea and T 0\u20130 vs Aston Villa show they can hold stronger sides, and they beat Manchester United 2\u20130 earlier in that run.",
-   "Defense versus attack: City conceded 3 in their latest win, while Hull scored only 1 in their most recent game."
+   "City's perfect run: five straight wins, including W 5\u20133 vs Sunderland, against a Newcastle side that has won only its last 1 game.",
+   "Newcastle's inconsistency: T 2\u20132 vs Liverpool, W 2\u20130 at Tottenham Hotspur and T 2\u20132 vs AFC Bournemouth, then L 1\u20134 at Leeds United before W 2\u20131 vs Hull City.",
+   "Recent meetings have swung both ways: Newcastle United won 2-1 on 2025-11-22, and Manchester City won 2-1 on 2026-02-21."
   ],
-  "betting_angles": "City come in at 5-0 this season against Hull's 2-1-2, and they have won their last 5 games. The all-time head to head favors City, 6 wins to Hull's 1 with 3 ties across 10 games, and the last meeting was a 3-1 City win on 2017-04-08. Our Elo model makes Manchester City a clear favorite, which fits the form and history.",
+  "betting_angles": "Manchester City's form is hard to ignore: a 5-0 record this season and five straight wins, against Newcastle's 2-1-2. The all-time head to head favors City at 66 wins to 54, with 36 ties, though the last meetings at St James' Park have been tight. Our Elo model also makes Manchester City the favorite.",
   "predicted_winner": "Manchester City",
-  "predicted_score": "Manchester City 2, Hull City 1",
-  "prediction_writeup": "Manchester City arrive unbeaten at 5-0 this season, with wins in each of their last 5 games. Hull have shown grit with draws against Chelsea and Aston Villa, but they have lost their last 1 game and have only 1 win against City in 10 meetings. The Elo model also points to City as a clear favorite. Hull's defensive discipline should keep it close, but City's quality should carry the belt through another defense. This is a for-fun editorial call, not betting advice.",
-  "written": "2026-12-13",
+  "predicted_score": "Manchester City 2, Newcastle United 1",
+  "prediction_writeup": "Manchester City come in with five straight wins and a 5-0 league record this season, which is the strongest form on display. Newcastle United have shown some resilience, with W 2\u20131 vs Hull City and draws against Liverpool and AFC Bournemouth, but the L 1\u20134 at Leeds United shows they can be exposed. The recent head to head is close, with Newcastle winning 2-1 on 2025-11-22 and City winning 2-1 on 2026-02-21. With the Elo model also leaning City, we expect them to edge a tight one and keep the belt. This is a for-fun editorial call.",
+  "written": "2026-12-20",
   "model": "claude-sonnet-5-5",
   "factcheck": {
-   "attempts": 2,
-   "dropped": [
-    "19"
-   ]
+   "attempts": 1,
+   "dropped": []
   }
  }
 }

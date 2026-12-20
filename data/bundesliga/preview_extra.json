@@ -1,27 +1,57 @@
 {
- "key": "Bayern Munchen|Werder Bremen|2026-12-19",
- "updated": "2026-12-13T06:28Z",
- "start_utc": null,
- "espn": null,
+ "key": "Bayern Munchen|Bor. Monchengladbach|2027-01-09",
+ "updated": "2026-12-20T01:00Z",
+ "start_utc": "2027-01-09T17:30Z",
+ "espn": {
+  "event_id": "401884687",
+  "start_utc": "2027-01-09T17:30Z",
+  "state": "pre",
+  "tv": [],
+  "odds": {
+   "details": "MUN -350",
+   "over_under": 3.5,
+   "provider": "DraftKings"
+  },
+  "teams": {
+   "Bor. Monchengladbach": {
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+    "abbr": "BMG",
+    "record": "1-3-9",
+    "rank": null,
+    "home_away": "home"
+   },
+   "Bayern Munchen": {
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+    "abbr": "MUN",
+    "record": "8-5-1",
+    "rank": null,
+    "home_away": "away"
+   }
+  },
+  "venue": {
+   "name": "BORUSSIA-PARK",
+   "city": "M\u00f6nchengladbach",
+   "state": null,
+   "indoor": null
+  }
+ },
  "weather": null,
  "ai": {
-  "overview": "Bayern have defended the belt 14 times in this reign, while Bremen have held it 45 times before and would love to take it back. The two have met 26 times with the belt on the line.",
+  "overview": "Bayern Munich arrive at Borussia M\u00f6nchengladbach as the current belt holders, with the belt on the line in this Bundesliga game on 2027-01-09. If Gladbach win, the belt passes to them; if Bayern win, they extend their reign. Bayern have defended the belt 14 times in this reign, while Gladbach have held the belt 35 times before.",
   "key_matchups": [
-   "Bayern's momentum: they come in off a 7\u20130 win vs 1. FC Union Berlin and have won their last 2 games.",
-   "Bremen's attack: they beat FC Augsburg 3\u20132 and RB Leipzig 3\u20131 recently, so they can score, but they also lost 1\u20134 at SC Freiburg.",
-   "Head to head: Bayern have won the last meetings by scores like 3\u20130, 4\u20130, 3\u20130 and 5\u20130, with Bremen's last win in the series coming 1\u20130 on 2024-01-21."
+   "Bayern's most recent result, a W 7\u20130 vs 1. FC Union Berlin, against a Gladbach side that has lost its last 4 games.",
+   "Gladbach's defense: they allowed 4 in L 3\u20134 vs 1. FSV Mainz 05, 5 in L 0\u20135 at SC Freiburg and 4 in L 3\u20134 vs SV Elversberg.",
+   "Belt history: they have met 29 times with the belt on the line, and Bayern won the last meeting 4-1 on 2026-03-06."
   ],
-  "betting_angles": "Bayern's form is strong, including a 7\u20130 win and 5\u20131 results against VfB Stuttgart and 1. FC K\u00f6ln, and their record this season is 3-0-1. The all-time head to head favors Bayern 65 to 27 with 26 ties, and the recent meetings have been lopsided. Our Elo model makes Bayern Munich a clear favorite, though Bremen's 3\u20132 win over FC Augsburg shows they are capable of finding goals.",
+  "betting_angles": "Form points heavily one way: Bayern are 3-0-1 this season and have won their last 2 games, while Gladbach are 0-4 and have lost their last 4. In the head to head, Bayern lead 57 to 28 with 31 ties over 116 games, and they won all of the last five meetings listed. Our Elo model also makes Bayern a clear favorite, which matches the form and history.",
   "predicted_winner": "Bayern Munich",
-  "predicted_score": "Bayern Munich 3, Werder Bremen 1",
-  "prediction_writeup": "Bayern Munich are the pick. They arrive after a 7\u20130 win vs 1. FC Union Berlin and have won their last 2 games. The head to head record of 65 wins to 27 for Bremen, plus a 3\u20130 Bayern win on 2026-02-14, points the same way. Bremen's recent 3\u20132 and 3\u20131 wins show they can score, so I expect them to get one, but Bayern should keep the belt. This is a for-fun editorial call, not betting advice.",
-  "written": "2026-12-13",
+  "predicted_score": "Bayern Munich 3, Borussia M\u00f6nchengladbach 1",
+  "prediction_writeup": "Bayern look like the right pick on nearly every line in the stats. They are 3-0-1 this season and coming off a W 7\u20130 vs 1. FC Union Berlin, while Gladbach are 0-4 and have lost their last 4 games. Gladbach have scored in some of those losses, including 3\u20134 vs 1. FSV Mainz 05, so a goal for the home side is plausible. Bayern have also won all five of the listed meetings, most recently 4-1 on 2026-03-06, so I expect them to keep the belt with a win. This is a for-fun editorial call, not betting advice.",
+  "written": "2026-12-20",
   "model": "claude-sonnet-5-5",
   "factcheck": {
-   "attempts": 2,
-   "dropped": [
-    "19"
-   ]
+   "attempts": 1,
+   "dropped": []
   }
  }
 }

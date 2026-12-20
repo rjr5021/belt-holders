@@ -134,5 +134,19 @@
    "over_under": 3.5,
    "provider": "DraftKings"
   }
+ },
+ {
+  "key": "Manchester City|Newcastle United|2026-12-26",
+  "date": "2026-12-26",
+  "holder": "Manchester City",
+  "challenger": "Newcastle United",
+  "pick": "Manchester City",
+  "score": "Manchester City 2, Newcastle United 1",
+  "made": "2026-12-20",
+  "line": {
+   "details": "MNC -125",
+   "over_under": 3.5,
+   "provider": "DraftKings"
+  }
  }
 ]
