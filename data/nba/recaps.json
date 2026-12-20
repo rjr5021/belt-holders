@@ -2278,5 +2278,81 @@
   ],
   "written": "2026-12-19",
   "model": "claude-sonnet-5-5"
+ },
+ "HOU|TOR|2026-12-20": {
+  "date": "2026-12-20",
+  "holder": "HOU",
+  "opponent": "TOR",
+  "outcome": "changed",
+  "headline": "Raptors Edge Rockets 108-106 to Take the Belt",
+  "recap": [
+   "Toronto took the belt at Scotiabank Arena, beating Houston 108-106 in a game that stayed tight to the end. The Rockets led early, winning the first quarter 32-29 and stretching it to 59-51 at the half after a 27-22 second quarter.",
+   "The Raptors turned it around in the third, outscoring Houston 31-20 to move ahead. Houston pushed back with a 27-26 fourth, but Toronto held on for the two-point win. Collin Murray-Boyles led Toronto with 20 points, RJ Barrett grabbed 9 rebounds, and Immanuel Quickley handed out 7 assists.",
+   "Alperen Sengun did nearly everything for Houston, finishing with 26 points, 10 rebounds and 7 assists, but it was not enough. The Rockets lose the belt, and Toronto becomes the new holder."
+  ],
+  "leaders": [
+   {
+    "team": "TOR",
+    "category": "Points",
+    "player": "Collin Murray-Boyles",
+    "line": "20"
+   },
+   {
+    "team": "TOR",
+    "category": "Assists",
+    "player": "Immanuel Quickley",
+    "line": "7"
+   },
+   {
+    "team": "TOR",
+    "category": "Rebounds",
+    "player": "RJ Barrett",
+    "line": "9"
+   },
+   {
+    "team": "HOU",
+    "category": "Points",
+    "player": "Alperen Sengun",
+    "line": "26"
+   },
+   {
+    "team": "HOU",
+    "category": "Assists",
+    "player": "Alperen Sengun",
+    "line": "7"
+   },
+   {
+    "team": "HOU",
+    "category": "Rebounds",
+    "player": "Alperen Sengun",
+    "line": "10"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Toronto Raptors",
+    "home_away": "home",
+    "periods": [
+     "29",
+     "22",
+     "31",
+     "26"
+    ],
+    "score": "108"
+   },
+   {
+    "team": "Houston Rockets",
+    "home_away": "away",
+    "periods": [
+     "32",
+     "27",
+     "20",
+     "27"
+    ],
+    "score": "106"
+   }
+  ],
+  "written": "2026-12-20",
+  "model": "claude-sonnet-5-5"
  }
 }

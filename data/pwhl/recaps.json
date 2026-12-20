@@ -46,5 +46,21 @@
   "linescore": [],
   "written": "2026-12-18",
   "model": "claude-sonnet-5-5"
+ },
+ "MIN|MTL|2026-12-20": {
+  "date": "2026-12-20",
+  "holder": "MIN",
+  "opponent": "MTL",
+  "outcome": "retained",
+  "headline": "Frost Beat Victoire 5-3 and Keep the Belt in Minnesota",
+  "recap": [
+   "Minnesota Frost held onto the PWHL lineal belt with a 5-3 win over the Montr\u00e9al Victoire. Playing at home with the belt on the line, the Frost outscored the visitors by two goals to defend their title.",
+   "Montr\u00e9al came in as the challenger and put three goals on the board, but it was not enough to take the belt away. Minnesota's five goals made the difference, and the Victoire left without the championship.",
+   "The belt stays with the Frost, who remain the holder in the chain of wins that runs back to the league's first game. The next challenger will have to beat Minnesota to take it."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-20",
+  "model": "claude-sonnet-5-5"
  }
 }

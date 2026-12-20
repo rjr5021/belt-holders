@@ -430,5 +430,15 @@
   "score": "Houston Rockets 118, Toronto Raptors 110",
   "made": "2026-12-19",
   "line": null
+ },
+ {
+  "key": "TOR|WAS|2026-12-22",
+  "date": "2026-12-22",
+  "holder": "TOR",
+  "challenger": "WAS",
+  "pick": "TOR",
+  "score": "Toronto Raptors 110, Washington Wizards 105",
+  "made": "2026-12-20",
+  "line": null
  }
 ]

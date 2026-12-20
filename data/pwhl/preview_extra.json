@@ -1,25 +1,27 @@
 {
- "key": "MIN|MTL|2026-12-20",
- "updated": "2026-12-18T12:48Z",
- "start_utc": "2026-12-20T19:00Z",
+ "key": "MIN|SEA|2026-12-27",
+ "updated": "2026-12-20T23:36Z",
+ "start_utc": "2026-12-28T00:00Z",
  "espn": null,
  "weather": null,
  "ai": {
-  "overview": "Minnesota Frost host Montr\u00e9al Victoire on 2026-12-20 with the belt on the line, and the Frost arrive as the current holder. Minnesota have defended the belt 0 times in this reign, so this is their first chance to do it. Montr\u00e9al have held the belt 8 times before and would take it again with a win.",
+  "overview": "The two teams have never met with the belt on the line, so this is the first time it is at stake between them. Minnesota have defended the belt 1 times in this reign, and a Seattle win would hand the Torrent their first lineal title.",
   "key_matchups": [
-   "Minnesota's first belt defense: the Frost have defended the belt 0 times in this reign, and Montr\u00e9al are a familiar challenger.",
-   "Recent history in this series: Montr\u00e9al won 2-1 on 2026-05-12 and lead the all-time head to head 14 to 6 over 20 games.",
-   "Frost defense versus Victoire offense: Minnesota won 2\u20130 vs Vancouver Goldeneyes last time out, while Montr\u00e9al scored 4\u20130 vs PWHL San Jose and 1\u20130 vs PWHL Hamilton in recent wins."
+   "Seattle's 5\u20131 win at Minnesota on 2026-12-13 against the Frost's bounce-back form, including their 5\u20133 win over Montr\u00e9al Victoire",
+   "Both teams have won their last 2 games, so something has to give",
+   "Minnesota's 3-2 record against Seattle's 2-1 record, with the Frost holding a 3-2 edge in the all-time head to head"
   ],
-  "betting_angles": "Our Elo model sees this as a toss-up, so the numbers don't separate the teams on rating alone. Montr\u00e9al hold a clear all-time head-to-head edge at 14 wins to 6, and they won the 2026-05-12 meeting 2-1. Form is mixed on both sides: Minnesota are 2-2 this season with a 2\u20130 win in their last game, while Montr\u00e9al are 2-1 and coming off a 2\u20133 loss at Boston Fleet.",
-  "predicted_winner": "Montr\u00e9al Victoire",
-  "predicted_score": "Minnesota Frost 2, Montr\u00e9al Victoire 3",
-  "prediction_writeup": "This one looks very close, and the Elo model agrees by calling it a toss-up. I lean Montr\u00e9al Victoire because of the 14-6 all-time head-to-head record and the 2-1 win in the most recent meeting on 2026-05-12. Montr\u00e9al also sit at 2-1 this season compared with Minnesota's 2-2. Minnesota's 2\u20130 win vs Vancouver Goldeneyes keeps the Frost dangerous at home, so I expect a tight, low-scoring game that Montr\u00e9al edge. This is a for-fun editorial call, not betting advice.",
-  "written": "2026-12-18",
+  "betting_angles": "The numbers point to a close game: our Elo model makes it a toss-up, and both teams arrive on 2-game winning streaks. Minnesota lead the all-time head to head 3 to 2, but Seattle took the last meeting 5\u20131 and also won 5\u20134 on 2026-04-22. Seattle's recent results are mixed, with 2 losses in the stretch before their current run, so neither side has a clear form advantage.",
+  "predicted_winner": "Seattle Torrent",
+  "predicted_score": "Minnesota Frost 2, Seattle Torrent 3",
+  "prediction_writeup": "This is a coin-flip game on paper, and I lean slightly toward Seattle. The Torrent have won the last 2 meetings, including 5\u20131 at Minnesota on 2026-12-13, and they also won 5\u20134 on 2026-04-22. Their 5\u20131 win at PWHL San Jose shows the offense is working, and they are riding a 2-game winning streak as well. Minnesota's 3-2 all-time edge and their recent wins keep this close, but I give Seattle the narrow upset and the first belt in team history. It's a for-fun call, not betting advice.",
+  "written": "2026-12-20",
   "model": "claude-sonnet-5-5",
   "factcheck": {
-   "attempts": 1,
-   "dropped": []
+   "attempts": 2,
+   "dropped": [
+    "27"
+   ]
   }
  }
 }
