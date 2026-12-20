@@ -10,7 +10,7 @@
   "source": "espn",
   "start_et": "15:00",
   "venue": "Barclays Center",
-  "spread": 3.5
+  "spread": 1.5
  },
  {
   "id": "espn-401910150",
@@ -101,7 +101,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "TD Garden",
-  "spread": 7.5
+  "spread": 9.5
  },
  {
   "id": "espn-401910157",
@@ -114,7 +114,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "Fiserv Forum",
-  "spread": -5.5
+  "spread": -3.5
  },
  {
   "id": "espn-401910158",
