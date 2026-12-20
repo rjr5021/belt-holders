@@ -1,6 +1,5 @@
 {
  "log": [
-  "2026-11-03 21:38 result nhl|Colorado Avalanche|Columbus Blue Jackets|2026-11-03 https://www.instagram.com/p/DfTZxRClQlL/",
   "2026-11-22 00:56 result nhl|Minnesota Wild|Vancouver Canucks|2026-11-21 https://www.instagram.com/p/DgCGyPZFe2q/",
   "2026-11-22 15:09 preview nba|Miami Heat|Oklahoma City Thunder|2026-11-22 https://www.instagram.com/p/DgDocAfH3-Z/",
   "2026-11-22 15:09 preview nhl|Vancouver Canucks|Chicago Blackhawks|2026-11-22 https://www.instagram.com/p/DgDoe3jn6z3/",
@@ -59,7 +58,8 @@
   "2026-12-18 23:19 result nba|Memphis Grizzlies|Houston Rockets|2026-12-18 https://www.instagram.com/p/DhHdGOGjW7Y/",
   "2026-12-18 23:19 result mls|New England Revolution|Vancouver Whitecaps|2026-12-18 https://www.instagram.com/p/DhHdI0fjVKt/",
   "2026-12-19 12:28 result epl|Manchester City|Hull City|2026-12-19 https://www.instagram.com/p/DhI3X3-oDek/",
-  "2026-12-19 12:28 result eredivisie|AZ Alkmaar|SBV Excelsior|2026-12-19 https://www.instagram.com/p/DhI3apNoO68/"
+  "2026-12-19 12:28 result eredivisie|AZ Alkmaar|SBV Excelsior|2026-12-19 https://www.instagram.com/p/DhI3apNoO68/",
+  "2026-12-20 12:36 preview nfl|Detroit Lions|Minnesota Vikings|2026-12-20 https://www.instagram.com/p/DhLdLbMllXX/"
  ],
  "pending": {
   "nba|Houston Rockets|Toronto Raptors|2026-12-20": {
@@ -139,7 +139,6 @@
   }
  },
  "previews": [
-  "nba|Philadelphia 76ers|Cleveland Cavaliers|2026-10-22",
   "nhl|Dallas Stars|Winnipeg Jets|2026-10-22",
   "ncaah|Michigan|Western Michigan|2026-10-23",
   "nba|Philadelphia 76ers|Milwaukee Bucks|2026-10-24",
@@ -198,7 +197,8 @@
   "mls|FC Cincinnati|Nashville SC|2026-11-28",
   "nba|Miami Heat|Memphis Grizzlies|2026-12-16",
   "nba|Memphis Grizzlies|Houston Rockets|2026-12-18",
-  "mls|New England Revolution|Vancouver Whitecaps|2026-12-18"
+  "mls|New England Revolution|Vancouver Whitecaps|2026-12-18",
+  "nfl|Detroit Lions|Minnesota Vikings|2026-12-20"
  ],
  "results": [
   "nhl|Nashville Predators|San Jose Sharks|2026-11-15",
