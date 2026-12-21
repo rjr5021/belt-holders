@@ -23,7 +23,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Rocket Arena",
-  "spread": 2.5
+  "spread": 1.5
  },
  {
   "id": "espn-401910161",
@@ -36,7 +36,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Kia Center",
-  "spread": 10.5
+  "spread": 12.5
  },
  {
   "id": "espn-401910162",
@@ -49,7 +49,7 @@
   "source": "espn",
   "start_et": "19:30",
   "venue": "Barclays Center",
-  "spread": -6.5
+  "spread": -7.5
  },
  {
   "id": "espn-401910163",
@@ -75,7 +75,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "Target Center",
-  "spread": 9.5
+  "spread": 8.5
  },
  {
   "id": "espn-401910165",
@@ -88,7 +88,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "Smoothie King Center",
-  "spread": -3.5
+  "spread": -4.5
  },
  {
   "id": "espn-401910166",
@@ -114,7 +114,7 @@
   "source": "espn",
   "start_et": "22:00",
   "venue": "crypto.com Arena",
-  "spread": 10.5
+  "spread": 9.5
  },
  {
   "id": "espn-401910168",
@@ -127,7 +127,7 @@
   "source": "espn",
   "start_et": "22:30",
   "venue": "Intuit Dome",
-  "spread": -8.5
+  "spread": -9.5
  },
  {
   "id": "espn-401910169",
