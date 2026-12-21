@@ -1,58 +1,56 @@
 {
- "key": "CHI|OTT|2026-12-20",
- "updated": "2026-12-19T05:16Z",
- "start_utc": "2026-12-20T13:00Z",
+ "key": "CHI|PHI|2026-12-27",
+ "updated": "2026-12-21T05:43Z",
+ "start_utc": "2026-12-27T20:00Z",
  "espn": {
-  "event_id": "401891811",
-  "start_utc": "2026-12-20T13:00Z",
+  "event_id": "401893005",
+  "start_utc": "2026-12-27T20:00Z",
   "state": "pre",
   "tv": [
    "ESPN+",
-   "NHL Net",
+   "NBC Sports Phil",
    "CHSN"
   ],
   "odds": null,
   "teams": {
-   "OTT": {
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/ott.png",
-    "abbr": "OTT",
-    "record": "22-10-5",
-    "rank": null,
-    "home_away": "home"
-   },
    "CHI": {
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
     "abbr": "CHI",
-    "record": "13-20-2",
+    "record": "13-21-2",
+    "rank": null,
+    "home_away": "home"
+   },
+   "PHI": {
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png",
+    "abbr": "PHI",
+    "record": "15-17-6",
     "rank": null,
     "home_away": "away"
    }
   },
   "venue": {
-   "name": "PSD Bank Dome",
-   "city": "D\u00fcsseldorf",
-   "state": null,
+   "name": "United Center",
+   "city": "Chicago",
+   "state": "IL",
    "indoor": true
   }
  },
  "weather": null,
  "ai": {
-  "overview": "The Chicago Blackhawks put the belt on the line at home against the Ottawa Senators on 2026-12-20. Chicago has defended the belt 4 times in this reign and arrives having won their last 5 games. Ottawa has held the belt 39 times before, though the two teams have never met with the belt on the line, so the winner takes it or keeps it for the first time in this series.",
+  "overview": "The Chicago Blackhawks hold the belt and host the Philadelphia Flyers on 2026-12-27. Chicago arrives having won their last 5 games, most recently 3\u20132 at the Winnipeg Jets. Philadelphia has lost their last 2 games and is looking to take the belt, which would add to the 131 times they have held it before.",
   "key_matchups": [
-   "Close-game habits: Chicago's last four wins came by 3\u20132, 3\u20132, 2\u20131 and 3\u20131, while Ottawa has traded results with L 3\u20135 at Florida and L 2\u20133 at Carolina in its last 5.",
-   "A rematch of recent history: Ottawa won 6-4 on 2025-12-20, but Chicago answered with a 7-3 win on 2025-10-28."
+   "Chicago's 5-game winning streak against Philadelphia's 2 straight losses, the latest a 2\u20133 defeat at Toronto.",
+   "Recent head to head favors Philadelphia, who won 5-1 on 2026-03-26 and 3-1 on 2025-12-23 against Chicago."
   ],
-  "betting_angles": "Chicago's form is the strongest on the page, with wins in each of its last 5 games, and the all-time head to head favors the Blackhawks 32 to 13 with 2 ties. The numbers point to a game where recent form and season-long quality pull in opposite directions.",
+  "betting_angles": "Our Elo model sees this as a toss-up, so the numbers do not separate the teams on rating alone. Chicago has the stronger recent form, while Philadelphia leads the all-time series 73 to 59 with 30 ties and won the last two meetings. Chicago's last 5 wins include several one-goal games, such as 3\u20132 and 2\u20131, which suggests tight margins.",
   "predicted_winner": "Chicago Blackhawks",
-  "predicted_score": "Chicago Blackhawks 3, Ottawa Senators 2",
-  "prediction_writeup": "This is a for-fun call, and it leans on momentum. Chicago has won its last 5 games, including W 3\u20132 at Winnipeg Jets and W 3\u20132 vs Minnesota Wild, so they have shown they can win tight ones. The Elo model favors the Senators, which makes this a real upset risk, but home ice and the streak tip it narrowly to the Blackhawks keeping the belt.",
-  "written": "2026-12-19",
+  "predicted_score": "Chicago Blackhawks 3, Philadelphia Flyers 2",
+  "prediction_writeup": "Chicago is winning right now, with 5 straight wins, while Philadelphia has dropped their last 2, including a 1\u20132 loss to the New York Islanders and a 2\u20133 loss at Toronto. Chicago also has the better record this season, 12-16 against 10-20. The Flyers have won the recent meetings, and the Elo model calls this even, so it should be close. We lean toward Chicago keeping the belt at home by a single goal. This is just a for-fun editorial call.",
+  "written": "2026-12-21",
   "model": "claude-sonnet-5-5",
   "factcheck": {
    "attempts": 2,
-   "dropped": [
-    "11"
-   ]
+   "dropped": []
   }
  }
 }

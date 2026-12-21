@@ -1,25 +1,27 @@
 {
- "key": "AS Roma|Juventus|2026-12-20",
- "updated": "2026-12-14T14:09Z",
+ "key": "AS Roma|Frosinone Calcio|2027-01-03",
+ "updated": "2026-12-21T05:43Z",
  "start_utc": null,
  "espn": null,
  "weather": null,
  "ai": {
-  "overview": "AS Roma, the current belt holder, host Juventus at home on 2026-12-20 with the belt on the line. Roma have defended it 8 times in this reign, while Juventus have held the belt 82 times before and want it back. The two have met 45 times with the belt at stake.",
+  "overview": "Roma have defended it 8 times in this reign, while Frosinone have never held it. The two have never met with the belt at stake, so this is a first.",
   "key_matchups": [
-   "Roma's home form against Juventus's recent run: Roma are 4-0-1 this season and Juventus are 3-1-1.",
-   "The Roma attack, which scored 4\u20130 twice in its last 5, against a Juventus side that lost 2\u20133 at Sassuolo Calcio but bounced back with a 2\u20130 win over Atalanta.",
-   "A rivalry full of draws: the last meeting was 3-3 on 2026-03-01, and three of the last five meetings ended 1-1 or 0-0 or similar ties."
+   "Roma's defense against Frosinone's recent scoring: Roma kept clean sheets in 2\u20130 at Torino FC and two 4\u20130 wins, but conceded twice in the 2\u20132 draw with Inter Milan.",
+   "Frosinone's form: they won 2\u20130 vs Como Calcio and 3\u20130 at ACF Fiorentina, but drew 1\u20131 at Genoa CFC in between.",
+   "History: Roma are 6 for 6 against Frosinone all-time, including 3\u20130 in the most recent meeting on 2024-02-18."
   ],
-  "betting_angles": "Roma's 4-0-1 record and our Elo model's favorable view point to a slight edge for the home side. Juventus lead the all-time head to head 88 to 42 with 56 ties in 186 games, but recent meetings have been tight, with 3-3, 1-1, 0-0 and 1-1 results sitting around a 2-1 Juventus win on 2025-12-20. Roma's latest result was a 2\u20132 tie with Inter Milan, so the form picture is good but not flawless.",
+  "betting_angles": "Roma's record this season is 4-0-1 against Frosinone's 3-1-1, and Roma hold a 6-0 edge in the all-time head to head. Frosinone have shown they can score, but Roma's recent results include 4\u20130 and 2\u20130 wins. Our Elo model makes Roma a clear favorite.",
   "predicted_winner": "AS Roma",
-  "predicted_score": "AS Roma 2, Juventus 1",
-  "prediction_writeup": "Roma get the nod because they are 4-0-1 this season, have wins of 4\u20130 and 2\u20130 in their last 5, and our Elo model makes them the favorite. Playing at home as belt holder adds to the case. Juventus have history on their side with 88 all-time wins in the series, and their 2\u20130 win over Atalanta shows they are in form. Still, the recent meetings have been close, so a narrow Roma win that keeps the belt in Rome feels right. This is a for-fun editorial call, not betting advice.",
-  "written": "2026-12-14",
+  "predicted_score": "AS Roma 2, Frosinone Calcio 1",
+  "prediction_writeup": "Roma are the pick on the strength of a 4-0-1 record and a perfect 6-0 history against Frosinone. Their last outing was a 2\u20132 draw with Inter Milan, which is a mild blemish, but earlier wins of 4\u20130 and 2\u20130 show the team's ceiling. Frosinone arrive with a 2\u20130 win over Como Calcio and are no pushovers, so I expect them to find a goal. Roma should still do enough to defend the belt for the ninth time. This is a for-fun editorial call.",
+  "written": "2026-12-21",
   "model": "claude-sonnet-5-5",
   "factcheck": {
-   "attempts": 1,
-   "dropped": []
+   "attempts": 2,
+   "dropped": [
+    "03"
+   ]
   }
  }
 }

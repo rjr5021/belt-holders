@@ -140,5 +140,15 @@
   "score": "AS Roma 2, Juventus 1",
   "made": "2026-12-14",
   "line": null
+ },
+ {
+  "key": "AS Roma|Frosinone Calcio|2027-01-03",
+  "date": "2027-01-03",
+  "holder": "AS Roma",
+  "challenger": "Frosinone Calcio",
+  "pick": "AS Roma",
+  "score": "AS Roma 2, Frosinone Calcio 1",
+  "made": "2026-12-21",
+  "line": null
  }
 ]

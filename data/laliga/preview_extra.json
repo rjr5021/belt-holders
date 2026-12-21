@@ -1,27 +1,59 @@
 {
- "key": "Athletic Bilbao|Real Betis|2026-12-20",
- "updated": "2026-12-14T14:09Z",
- "start_utc": null,
- "espn": null,
+ "key": "Athletic Bilbao|Racing Santander|2027-01-03",
+ "updated": "2026-12-21T05:43Z",
+ "start_utc": "2027-01-03T17:30Z",
+ "espn": {
+  "event_id": "401882751",
+  "start_utc": "2027-01-03T17:30Z",
+  "state": "pre",
+  "tv": [
+   "ESPN+"
+  ],
+  "odds": {
+   "details": "ATH -140",
+   "over_under": 3.5,
+   "provider": "DraftKings"
+  },
+  "teams": {
+   "Racing Santander": {
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/87.png",
+    "abbr": "RAC",
+    "record": "6-3-8",
+    "rank": null,
+    "home_away": "home"
+   },
+   "Athletic Bilbao": {
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
+    "abbr": "ATH",
+    "record": "6-6-4",
+    "rank": null,
+    "home_away": "away"
+   }
+  },
+  "venue": {
+   "name": "El Sardineros",
+   "city": "Santander",
+   "state": null,
+   "indoor": null
+  }
+ },
  "weather": null,
  "ai": {
-  "overview": "Bilbao have defended it 2 times in this reign, while Betis have held the belt 41 times before and would take it back with a win. The two have met 11 times with the belt on the line.",
+  "overview": "Athletic Bilbao carry the belt to Racing Santander on 2027-01-03, and a loss would hand the title to a club that has held it 31 times before. Bilbao have defended the belt 2 times in this reign. Racing arrive on a two-game losing run, but the belt has been theirs before.",
   "key_matchups": [
-   "Bilbao's draw-heavy form (T 0\u20130 vs Deportivo Alav\u00e9s, T 1\u20131 vs Elche CF) against a Betis side with a 5-1-1 record this season",
-   "Head-to-head edge: Bilbao won the last meeting 2-1 on 2026-03-22 and also won 2-1 at Betis on 2025-08-31",
-   "Betis' defence, which kept clean sheets in W 1\u20130 vs Real Madrid and W 1\u20130 vs Getafe CF, against a Bilbao attack that scored 3\u20130 vs Atl\u00e9tico Madrid"
+   "Bilbao's defense against a Racing side that conceded 0\u20135 at Celta Vigo and 2\u20137 at FC Barcelona in its last two games.",
+   "Bilbao's two straight ties (1\u20131 vs Elche CF, 0\u20130 vs Deportivo Alav\u00e9s) against Racing's need to stop a slide of 2 straight losses.",
+   "History in the series: Bilbao lead the all-time head to head 49 to 23 with 18 ties, and won the last meeting 1-0 on 2012-04-22."
   ],
-  "betting_angles": "Betis arrive with the better season record at 5-1-1 compared with Bilbao's 2-2-2, and they won 3 of their last 5 games by a single goal or more away and at home. Bilbao have the all-time head-to-head edge at 49 wins to 34 with 37 ties across 120 games, and they won the last meeting. Our Elo model nonetheless makes Athletic Bilbao the underdog in this game.",
-  "predicted_winner": "Real Betis",
-  "predicted_score": "Athletic Bilbao 1, Real Betis 2",
-  "prediction_writeup": "Betis have the stronger season record at 5-1-1, and their recent wins over Real Madrid and Villarreal CF show they can take points against good sides. Bilbao have tied their last 2 games, which suggests an attack that has stalled lately. The Elo model also leans toward Betis, making Bilbao the underdog despite home field. Bilbao's recent head-to-head record keeps this close, so we expect a narrow Betis win that ends the current reign. This is a for-fun editorial call, not betting advice.",
-  "written": "2026-12-14",
+  "betting_angles": "Form is mixed for both sides. Bilbao are unbeaten in their last 4 (T, T, W, W), while Racing have lost their last 2 and sit at 2-4-1 this season. The head-to-head record strongly favors Bilbao, with 49 wins in 90 games. Even so, our Elo model makes Bilbao the underdog, so the numbers disagree with each other here.",
+  "predicted_winner": "Athletic Bilbao",
+  "predicted_score": "Athletic Bilbao 2, Racing Santander 1",
+  "prediction_writeup": "We lean toward Athletic Bilbao keeping the belt, even with the Elo model pointing the other way. Bilbao have not lost since the 0\u20132 at FC Barcelona, and their 3\u20130 win over Atl\u00e9tico Madrid shows they can score. Racing have lost their last 2 and conceded 0\u20135 at Celta Vigo in the latest one. The history is lopsided too, with Bilbao ahead 49 to 23 across 90 games. Expect Racing to make it tight at home, but Bilbao should edge it. This is a for-fun call, not betting advice.",
+  "written": "2026-12-21",
   "model": "claude-sonnet-5-5",
   "factcheck": {
-   "attempts": 2,
-   "dropped": [
-    "20"
-   ]
+   "attempts": 1,
+   "dropped": []
   }
  }
 }

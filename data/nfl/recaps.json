@@ -1188,5 +1188,105 @@
   ],
   "written": "2026-12-13",
   "model": "claude-sonnet-5-5"
+ },
+ "DET|MIN|2026-12-20": {
+  "date": "2026-12-20",
+  "holder": "DET",
+  "opponent": "MIN",
+  "outcome": "retained",
+  "headline": "Lions Edge Vikings 27-24 in Minnesota, Keep the Belt",
+  "recap": [
+   "Detroit arrived at U.S. Bank Stadium as the belt holder and left with it, beating Minnesota 27-24. Jake Bates hit a 36-yard field goal in the first quarter, and Jordan Addison answered with a 28-yard touchdown catch from Kirk Cousins. Jahmyr Gibbs ran in from 14 yards early in the second quarter. Will Reichard's 49-yard field goal as the half expired made it 13-10 Minnesota.",
+   "Gibbs broke free for a 57-yard touchdown run in the third quarter, and Justin Jefferson caught a 7-yard score from Cousins to tie it back up. Early in the fourth, D.J. Reed returned an interception 32 yards for a touchdown, and Bates added a 53-yard field goal to push Detroit's lead to 10. Cousins threw three touchdown passes, with the last a 1-yarder to T.J. Hockenson with 2:04 left, but he also threw two interceptions, and Minnesota could not finish the comeback.",
+   "Gibbs finished with 133 yards and two touchdowns on 26 carries. Jared Goff was efficient, going 19 of 26 for 167 yards. Derrick Barnes had two sacks, and Devin White led Detroit with 10 tackles. Cousins went 35 of 44 for 262 yards, and Addison had 7 catches for 91 yards. The Lions keep the belt and will carry it into their next defense."
+  ],
+  "leaders": [
+   {
+    "team": "MIN",
+    "category": "Passing Yards",
+    "player": "Kirk Cousins",
+    "line": "35/44, 262 YDS, 3 TD, 2 INT"
+   },
+   {
+    "team": "MIN",
+    "category": "Rushing Yards",
+    "player": "Aaron Jones Sr.",
+    "line": "8 CAR, 32 YDS"
+   },
+   {
+    "team": "MIN",
+    "category": "Receiving Yards",
+    "player": "Jordan Addison",
+    "line": "7 REC, 91 YDS, 1 TD"
+   },
+   {
+    "team": "MIN",
+    "category": "Sacks",
+    "player": "Eric Wilson",
+    "line": "0.5"
+   },
+   {
+    "team": "MIN",
+    "category": "Tackles",
+    "player": "Blake Cashman",
+    "line": "10"
+   },
+   {
+    "team": "DET",
+    "category": "Passing Yards",
+    "player": "Jared Goff",
+    "line": "19/26, 167 YDS"
+   },
+   {
+    "team": "DET",
+    "category": "Rushing Yards",
+    "player": "Jahmyr Gibbs",
+    "line": "26 CAR, 133 YDS, 2 TD"
+   },
+   {
+    "team": "DET",
+    "category": "Receiving Yards",
+    "player": "Jameson Williams",
+    "line": "6 REC, 78 YDS"
+   },
+   {
+    "team": "DET",
+    "category": "Sacks",
+    "player": "Derrick Barnes",
+    "line": "2"
+   },
+   {
+    "team": "DET",
+    "category": "Tackles",
+    "player": "Devin White",
+    "line": "10"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Minnesota Vikings",
+    "home_away": "home",
+    "periods": [
+     "7",
+     "3",
+     "7",
+     "7"
+    ],
+    "score": "24"
+   },
+   {
+    "team": "Detroit Lions",
+    "home_away": "away",
+    "periods": [
+     "3",
+     "7",
+     "7",
+     "10"
+    ],
+    "score": "27"
+   }
+  ],
+  "written": "2026-12-21",
+  "model": "claude-sonnet-5-5"
  }
 }

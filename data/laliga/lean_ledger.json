@@ -136,5 +136,19 @@
   "score": "Athletic Bilbao 1, Real Betis 2",
   "made": "2026-12-14",
   "line": null
+ },
+ {
+  "key": "Athletic Bilbao|Racing Santander|2027-01-03",
+  "date": "2027-01-03",
+  "holder": "Athletic Bilbao",
+  "challenger": "Racing Santander",
+  "pick": "Athletic Bilbao",
+  "score": "Athletic Bilbao 2, Racing Santander 1",
+  "made": "2026-12-21",
+  "line": {
+   "details": "ATH -140",
+   "over_under": 3.5,
+   "provider": "DraftKings"
+  }
  }
 ]

@@ -498,5 +498,15 @@
   "score": "Chicago Blackhawks 3, Ottawa Senators 2",
   "made": "2026-12-19",
   "line": null
+ },
+ {
+  "key": "CHI|PHI|2026-12-27",
+  "date": "2026-12-27",
+  "holder": "CHI",
+  "challenger": "PHI",
+  "pick": "CHI",
+  "score": "Chicago Blackhawks 3, Philadelphia Flyers 2",
+  "made": "2026-12-21",
+  "line": null
  }
 ]

@@ -146,5 +146,19 @@
    "over_under": 46.5,
    "provider": "DraftKings"
   }
+ },
+ {
+  "key": "DET|NYG|2026-12-28",
+  "date": "2026-12-28",
+  "holder": "DET",
+  "challenger": "NYG",
+  "pick": "DET",
+  "score": "Detroit Lions 27, New York Giants 20",
+  "made": "2026-12-21",
+  "line": {
+   "details": "DET -6.5",
+   "over_under": 49.5,
+   "provider": "DraftKings"
+  }
  }
 ]
