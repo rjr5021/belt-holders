@@ -265,6 +265,7 @@
   },
   "nfl|2026-11-12|newyorkgiants|washingtoncommanders": {},
   "nfl|2026-12-20|detroitlions|minnesotavikings": {
+   "end": "2026-12-20T23:17-05:00",
    "start": "2026-12-20T20:23-05:00"
   },
   "nhl|2026-10-01|floridapanthers|sanjosesharks": {
@@ -380,11 +381,6 @@
   }
  },
  "log": [
-  [
-   "2026-10-23T13:44-04:00",
-   "digest",
-   1
-  ],
   [
    "2026-10-23T21:22-04:00",
    "ncaah",
@@ -779,6 +775,13 @@
    "change",
    106,
    108
+  ],
+  [
+   "2026-12-20T23:17-05:00",
+   "nfl",
+   "defense",
+   27,
+   24
   ]
  ],
  "today": {
