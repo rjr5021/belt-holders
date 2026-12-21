@@ -1,61 +1,59 @@
 {
- "key": "AZ Alkmaar|SBV Excelsior|2026-12-19",
- "updated": "2026-12-14T14:09Z",
- "start_utc": "2026-12-19T15:30Z",
+ "key": "AZ Alkmaar|sc Heerenveen|2027-01-09",
+ "updated": "2026-12-21T23:02Z",
+ "start_utc": "2027-01-09T20:00Z",
  "espn": {
-  "event_id": "401875511",
-  "start_utc": "2026-12-19T15:30Z",
+  "event_id": "401875498",
+  "start_utc": "2027-01-09T20:00Z",
   "state": "pre",
   "tv": [
    "ESPN+"
   ],
   "odds": {
-   "details": "AZ -125",
+   "details": "AZ -120",
    "over_under": 3.5,
    "provider": "DraftKings"
   },
   "teams": {
-   "SBV Excelsior": {
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
-    "abbr": "EXC",
-    "record": "6-2-7",
-    "rank": null,
-    "home_away": "home"
-   },
    "AZ Alkmaar": {
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
     "abbr": "AZ",
-    "record": "8-3-5",
+    "record": "9-3-5",
+    "rank": null,
+    "home_away": "home"
+   },
+   "sc Heerenveen": {
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
+    "abbr": "HEE",
+    "record": "10-4-3",
     "rank": null,
     "home_away": "away"
    }
   },
   "venue": {
-   "name": "Stadion Woudestein",
-   "city": "Rotterdam",
+   "name": "AFAS Stadion",
+   "city": "Alkmaar",
    "state": null,
    "indoor": null
   }
  },
  "weather": null,
  "ai": {
-  "overview": "Excelsior have held the belt 3 times before and would love to take it back. The two have met 2 times with the belt on the line.",
+  "overview": "AZ Alkmaar host sc Heerenveen on 2027-01-09 with the belt on the line, having defended it 11 times in this reign. Heerenveen have held the belt 14 times before and would love to take it back. The two have met 6 times with the belt at stake.",
   "key_matchups": [
-   "AZ Alkmaar's 6-0-1 record against Excelsior's 3-2-2 record, with the belt as the prize.",
-   "Excelsior's draws at AFC Ajax (2\u20132) and at NEC Nijmegen (2\u20132) against AZ Alkmaar's 1\u20130 win over Telstar in their latest game.",
-   "The head-to-head history: AZ Alkmaar lead 14 wins to 5 with 9 ties, and won the most recent meeting 2\u20131 at Excelsior on 2026-02-14."
+   "AZ Alkmaar's 6-0-1 season record against Heerenveen's 2-2-3 mark",
+   "Heerenveen's 4-0 win at Sparta Rotterdam against AZ's 1-0 win vs Telstar as the form going in",
+   "The last meeting, a 3-2 AZ win at Heerenveen on 2026-09-06, and whether Heerenveen can turn it around this time"
   ],
-  "betting_angles": "The form numbers lean toward AZ Alkmaar, who have won 4 of their last 5 and sit at 6-0-1 this season. Excelsior have been hard to beat lately but have also given up goals, including a 1\u20132 loss to FC Utrecht. The all-time series of 14 wins to 5 and the Elo model both point the same way, toward AZ Alkmaar.",
+  "betting_angles": "AZ Alkmaar's 6-0-1 record and the Elo model's clear preference for them point to a strong home side. Head to head, AZ lead 26 to 21 with 12 ties across 59 games, and they won the last two meetings (3-2 and 3-0). Heerenveen arrive off a 4-0 win, but their 2-2-3 record shows less consistency.",
   "predicted_winner": "AZ Alkmaar",
-  "predicted_score": "AZ Alkmaar 2, SBV Excelsior 1",
-  "prediction_writeup": "AZ Alkmaar are 6-0-1 this season and come in off a 1\u20130 win over Telstar, so they look like the safer pick. Excelsior have scored in each of their last 5 games, including 2\u20132 draws at AFC Ajax and NEC Nijmegen, so they should find a goal at home. AZ Alkmaar won the last meeting 2\u20131 at Excelsior and lead the all-time series 14 to 5. The Elo model also favors AZ Alkmaar, so a narrow win that keeps the belt in Alkmaar is the call. This is a for-fun editorial pick, not betting advice.",
-  "written": "2026-12-14",
+  "predicted_score": "AZ Alkmaar 2, sc Heerenveen 1",
+  "prediction_writeup": "AZ Alkmaar are 6-0-1 this season and are the clear Elo favorite, so they get the nod at home. They beat Heerenveen 3-2 on 2026-09-06 and 3-0 on 2026-04-12, which shows they have had the edge in recent meetings. Heerenveen's 4-0 win at Sparta Rotterdam suggests they can score, so expect them to get a goal. AZ should still do enough to hold on to the belt for a 12th defense.",
+  "written": "2026-12-21",
   "model": "claude-sonnet-5-5",
   "factcheck": {
-   "attempts": 2,
-   "dropped": [
-    "19"
-   ]
+   "attempts": 1,
+   "dropped": []
   }
  }
 }

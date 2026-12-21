@@ -138,5 +138,19 @@
    "over_under": 3.5,
    "provider": "DraftKings"
   }
+ },
+ {
+  "key": "AZ Alkmaar|sc Heerenveen|2027-01-09",
+  "date": "2027-01-09",
+  "holder": "AZ Alkmaar",
+  "challenger": "sc Heerenveen",
+  "pick": "AZ Alkmaar",
+  "score": "AZ Alkmaar 2, sc Heerenveen 1",
+  "made": "2026-12-21",
+  "line": {
+   "details": "AZ -120",
+   "over_under": 3.5,
+   "provider": "DraftKings"
+  }
  }
 ]
