@@ -36,7 +36,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Kia Center",
-  "spread": 12.5
+  "spread": 11.5
  },
  {
   "id": "espn-401910162",
@@ -49,7 +49,7 @@
   "source": "espn",
   "start_et": "19:30",
   "venue": "Barclays Center",
-  "spread": -7.5
+  "spread": -9.5
  },
  {
   "id": "espn-401910163",
@@ -101,7 +101,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "Frost Bank Center",
-  "spread": 15.5
+  "spread": 11.5
  },
  {
   "id": "espn-401910167",
@@ -127,7 +127,7 @@
   "source": "espn",
   "start_et": "22:30",
   "venue": "Intuit Dome",
-  "spread": -9.5
+  "spread": -11.5
  },
  {
   "id": "espn-401910169",
