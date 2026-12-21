@@ -375,7 +375,9 @@
   "seriea|2026-12-06|asroma|bologna": {
    "end": "not-on-espn"
   },
-  "seriea|2026-12-20|asroma|juventus": {}
+  "seriea|2026-12-20|asroma|juventus": {
+   "end": "not-on-espn"
+  }
  },
  "log": [
   [
