@@ -1,6 +1,5 @@
 {
  "log": [
-  "2026-11-22 15:09 result ligue1|Paris FC|Angers SCO|2026-11-22 https://www.instagram.com/p/DgDoh3sHwOk/",
   "2026-11-22 15:09 result eredivisie|AZ Alkmaar|Sparta Rotterdam|2026-11-22 https://www.instagram.com/p/DgDokSnH6EB/",
   "2026-11-22 15:09 preview ligamx|Necaxa|Quer\u00e9taro|2026-11-22 https://www.instagram.com/p/DgDom1IHzvs/",
   "2026-11-22 22:45 result nba|Miami Heat|Oklahoma City Thunder|2026-11-22 https://www.instagram.com/p/DgEcnLfoSIS/",
@@ -59,24 +58,10 @@
   "2026-12-20 12:36 preview nfl|Detroit Lions|Minnesota Vikings|2026-12-20 https://www.instagram.com/p/DhLdLbMllXX/",
   "2026-12-20 12:36 preview nba|Houston Rockets|Toronto Raptors|2026-12-20 https://www.instagram.com/p/DhLdOPLls96/",
   "2026-12-20 12:36 result nhl|Chicago Blackhawks|Ottawa Senators|2026-12-20 https://www.instagram.com/p/DhLdQw9lh7y/",
-  "2026-12-20 23:17 result nfl|Detroit Lions|Minnesota Vikings|2026-12-20 https://www.instagram.com/p/DhMmdeQjts3/"
+  "2026-12-20 23:17 result nfl|Detroit Lions|Minnesota Vikings|2026-12-20 https://www.instagram.com/p/DhMmdeQjts3/",
+  "2026-12-20 23:17 result nba|Houston Rockets|Toronto Raptors|2026-12-20 https://www.instagram.com/p/DhMmgLaDsC8/"
  ],
  "pending": {
-  "nba|Houston Rockets|Toronto Raptors|2026-12-20": {
-   "belt_name": "The NBA Belt",
-   "date": "2026-12-20",
-   "defenses": 0,
-   "espn_id": "401910150",
-   "espn_path": "basketball/nba",
-   "game_no": 7560,
-   "holder": "Houston Rockets",
-   "holder_short": "Rockets",
-   "lg": "nba",
-   "opponent": "Toronto Raptors",
-   "opponent_short": "Raptors",
-   "reign_no": 109,
-   "since": "2026-12-18"
-  },
   "ncaah|Michigan|Michigan State|2026-11-21": {
    "belt_name": "The College Hockey Belt",
    "date": "2026-11-21",
@@ -171,7 +156,6 @@
   "nba|Houston Rockets|Toronto Raptors|2026-12-20"
  ],
  "results": [
-  "nhl|San Jose Sharks|Calgary Flames|2026-11-17",
   "nba|Miami Heat|Milwaukee Bucks|2026-11-18",
   "nhl|Calgary Flames|Minnesota Wild|2026-11-19",
   "ncaah|Michigan|Michigan State|2026-11-20",
@@ -230,7 +214,8 @@
   "epl|Manchester City|Hull City|2026-12-19",
   "eredivisie|AZ Alkmaar|SBV Excelsior|2026-12-19",
   "nhl|Chicago Blackhawks|Ottawa Senators|2026-12-20",
-  "nfl|Detroit Lions|Minnesota Vikings|2026-12-20"
+  "nfl|Detroit Lions|Minnesota Vikings|2026-12-20",
+  "nba|Houston Rockets|Toronto Raptors|2026-12-20"
  ],
  "token_expires": "2027-02-13",
  "token_refreshed": "2026-12-15"
