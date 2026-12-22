@@ -1,5 +1,5 @@
 {
- "digest": "2026-12-18",
+ "digest": "2026-12-22",
  "games": {
   "bundesliga|2026-10-10|bayernmunich|augsburg": {
    "danger": "2026-10-10T10:15-04:00",
@@ -381,13 +381,6 @@
   }
  },
  "log": [
-  [
-   "2026-10-23T21:22-04:00",
-   "ncaah",
-   "defense",
-   3,
-   2
-  ],
   [
    "2026-10-24T09:23-04:00",
    "epl",
@@ -782,34 +775,16 @@
    "defense",
    27,
    24
+  ],
+  [
+   "2026-12-22T14:49-05:00",
+   "digest",
+   1
   ]
  ],
  "today": {
-  "day": "2026-12-20",
+  "day": "2026-12-22",
   "games": [
-   {
-    "belt": "NFL",
-    "colors": [
-     "#0076b6",
-     "#b0b7bc"
-    ],
-    "defenses": 0,
-    "holder": "Detroit Lions",
-    "holder_short": "Lions",
-    "home": false,
-    "lg": "nfl",
-    "name": "The NFL Belt",
-    "neutral": false,
-    "next_url": "https://beltholders.com/nfl/next/",
-    "opponent": "Minnesota Vikings",
-    "opponent_short": "Vikings",
-    "reign_no": 22,
-    "since": "2026-12-13",
-    "time_et": "20:20",
-    "tv": "NBC",
-    "url": "https://beltholders.com/nfl/",
-    "win_prob": 0.447
-   },
    {
     "belt": "NBA",
     "colors": [
@@ -817,90 +792,21 @@
      "#111111"
     ],
     "defenses": 0,
-    "holder": "Houston Rockets",
-    "holder_short": "Rockets",
+    "holder": "Toronto Raptors",
+    "holder_short": "Raptors",
     "home": false,
     "lg": "nba",
     "name": "The NBA Belt",
     "neutral": false,
     "next_url": "https://beltholders.com/nba/next/",
-    "opponent": "Toronto Raptors",
-    "opponent_short": "Raptors",
-    "reign_no": 109,
-    "since": "2026-12-18",
-    "time_et": "15:30",
-    "tv": "NBA League Pass",
+    "opponent": "Washington Wizards",
+    "opponent_short": "Wizards",
+    "reign_no": 28,
+    "since": "2026-12-20",
+    "time_et": "19:00",
+    "tv": "NBA League Pass \u00b7 MNMT",
     "url": "https://beltholders.com/nba/",
-    "win_prob": 0.603
-   },
-   {
-    "belt": "NHL",
-    "colors": [
-     "#cf0a2c",
-     "#111111"
-    ],
-    "defenses": 4,
-    "holder": "Chicago Blackhawks",
-    "holder_short": "Blackhawks",
-    "home": true,
-    "lg": "nhl",
-    "name": "The NHL Belt",
-    "neutral": false,
-    "next_url": "https://beltholders.com/nhl/next/",
-    "opponent": "Ottawa Senators",
-    "opponent_short": "Senators",
-    "reign_no": 242,
-    "since": "2026-11-22",
-    "time_et": "08:00",
-    "tv": "ESPN+ \u00b7 NHL Net \u00b7 CHSN",
-    "url": "https://beltholders.com/nhl/",
-    "win_prob": 0.416
-   },
-   {
-    "belt": "La Liga",
-    "colors": [
-     "#ee2523",
-     "#ffffff"
-    ],
-    "defenses": 2,
-    "holder": "Athletic Bilbao",
-    "holder_short": "Athletic",
-    "home": true,
-    "lg": "laliga",
-    "name": "The La Liga Belt",
-    "neutral": false,
-    "next_url": "https://beltholders.com/laliga/next/",
-    "opponent": "Real Betis",
-    "opponent_short": "Betis",
-    "reign_no": 76,
-    "since": "2026-09-05",
-    "time_et": null,
-    "tv": null,
-    "url": "https://beltholders.com/laliga/",
-    "win_prob": 0.445
-   },
-   {
-    "belt": "Serie A",
-    "colors": [
-     "#8e1f2f",
-     "#f0bc42"
-    ],
-    "defenses": 8,
-    "holder": "AS Roma",
-    "holder_short": "Roma",
-    "home": true,
-    "lg": "seriea",
-    "name": "The Serie A Belt",
-    "neutral": false,
-    "next_url": "https://beltholders.com/seriea/next/",
-    "opponent": "Juventus",
-    "opponent_short": "Juventus",
-    "reign_no": 66,
-    "since": "2026-05-04",
-    "time_et": null,
-    "tv": null,
-    "url": "https://beltholders.com/seriea/",
-    "win_prob": 0.613
+    "win_prob": 0.611
    }
   ]
  }
