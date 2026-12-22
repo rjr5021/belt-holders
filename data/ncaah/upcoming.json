@@ -1260,27 +1260,6 @@
   "away_name": "Denver"
  },
  {
-  "id": "espn-401904970",
-  "date": "2027-01-08",
-  "season_type": "regular",
-  "home": "BC",
-  "away": "STONEHILL",
-  "home_id": "103",
-  "away_id": "284",
-  "home_abbr": "BC",
-  "away_abbr": "STONEHILL",
-  "home_loc": "Boston College",
-  "away_loc": "Stonehill",
-  "neutral": "",
-  "source": "espn",
-  "season_year": 2027,
-  "stype": 2,
-  "start_et": "19:00",
-  "season": 2026,
-  "home_name": "Boston College",
-  "away_name": "Stonehill"
- },
- {
   "id": "espn-401904993",
   "date": "2027-01-08",
   "season_type": "regular",
