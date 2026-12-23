@@ -1,31 +1,5 @@
 [
  {
-  "id": "espn-401910169",
-  "date": "2026-12-22",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "WSH",
-  "away": "TOR",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "19:00",
-  "venue": "Capital One Arena",
-  "spread": 1.5
- },
- {
-  "id": "espn-401910170",
-  "date": "2026-12-22",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "OKC",
-  "away": "DET",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "20:00",
-  "venue": "Paycom Center",
-  "spread": 1.5
- },
- {
   "id": "espn-401910171",
   "date": "2026-12-22",
   "season": 2026,
@@ -36,7 +10,7 @@
   "source": "espn",
   "start_et": "22:30",
   "venue": "Chase Center",
-  "spread": -2.5
+  "spread": -3.5
  },
  {
   "id": "espn-401910172",
@@ -62,7 +36,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Kia Center",
-  "spread": null
+  "spread": 2.5
  },
  {
   "id": "espn-401910174",
@@ -88,7 +62,7 @@
   "source": "espn",
   "start_et": "19:30",
   "venue": "TD Garden",
-  "spread": null
+  "spread": 9.5
  },
  {
   "id": "espn-401910176",
@@ -101,7 +75,7 @@
   "source": "espn",
   "start_et": "19:30",
   "venue": "Barclays Center",
-  "spread": null
+  "spread": -11.5
  },
  {
   "id": "espn-401910177",
@@ -114,7 +88,7 @@
   "source": "espn",
   "start_et": "19:30",
   "venue": "Kaseya Center",
-  "spread": null
+  "spread": 8.5
  },
  {
   "id": "espn-401910178",
@@ -127,7 +101,7 @@
   "source": "espn",
   "start_et": "19:30",
   "venue": "Madison Square Garden",
-  "spread": null
+  "spread": 8.5
  },
  {
   "id": "espn-401910179",
@@ -140,7 +114,7 @@
   "source": "espn",
   "start_et": "19:30",
   "venue": "Xfinity Mobile Arena",
-  "spread": null
+  "spread": -5.5
  },
  {
   "id": "espn-401910180",
@@ -166,7 +140,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "Fiserv Forum",
-  "spread": null
+  "spread": -10.5
  },
  {
   "id": "espn-401910182",
@@ -192,7 +166,7 @@
   "source": "espn",
   "start_et": "21:00",
   "venue": "Mortgage Matchup Center",
-  "spread": null
+  "spread": 3.5
  },
  {
   "id": "espn-401910184",
@@ -205,7 +179,7 @@
   "source": "espn",
   "start_et": "22:00",
   "venue": "crypto.com Arena",
-  "spread": null
+  "spread": 4.5
  },
  {
   "id": "espn-401910185",
