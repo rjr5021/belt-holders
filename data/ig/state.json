@@ -62,6 +62,21 @@
   "2026-12-22 21:57 result nba|Toronto Raptors|Washington Wizards|2026-12-22 https://www.instagram.com/p/DhRm6iIjYoo/"
  ],
  "pending": {
+  "nba|Toronto Raptors|Memphis Grizzlies|2026-12-23": {
+   "belt_name": "The NBA Belt",
+   "date": "2026-12-23",
+   "defenses": 0,
+   "espn_id": "401910180",
+   "espn_path": "basketball/nba",
+   "game_no": 7561,
+   "holder": "Toronto Raptors",
+   "holder_short": "Raptors",
+   "lg": "nba",
+   "opponent": "Memphis Grizzlies",
+   "opponent_short": "Grizzlies",
+   "reign_no": 28,
+   "since": "2026-12-20"
+  },
   "ncaah|Michigan|Michigan State|2026-11-21": {
    "belt_name": "The College Hockey Belt",
    "date": "2026-11-21",
