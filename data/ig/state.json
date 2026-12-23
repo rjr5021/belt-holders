@@ -77,6 +77,21 @@
    "reign_no": 28,
    "since": "2026-12-20"
   },
+  "nba|Washington Wizards|Cleveland Cavaliers|2026-12-23": {
+   "belt_name": "The NBA Belt",
+   "date": "2026-12-23",
+   "defenses": 0,
+   "espn_id": "401910174",
+   "espn_path": "basketball/nba",
+   "game_no": 7562,
+   "holder": "Washington Wizards",
+   "holder_short": "Wizards",
+   "lg": "nba",
+   "opponent": "Cleveland Cavaliers",
+   "opponent_short": "Cavaliers",
+   "reign_no": 106,
+   "since": "2026-12-22"
+  },
   "ncaah|Michigan|Michigan State|2026-11-21": {
    "belt_name": "The College Hockey Belt",
    "date": "2026-11-21",
