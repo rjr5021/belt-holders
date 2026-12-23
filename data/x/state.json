@@ -1,5 +1,5 @@
 {
- "digest": "2026-12-22",
+ "digest": "2026-12-23",
  "games": {
   "bundesliga|2026-10-10|bayernmunich|augsburg": {
    "danger": "2026-10-10T10:15-04:00",
@@ -385,13 +385,6 @@
   }
  },
  "log": [
-  [
-   "2026-10-24T13:56-04:00",
-   "seriea",
-   "defense",
-   3,
-   3
-  ],
   [
    "2026-10-24T15:51-04:00",
    "mls",
@@ -784,33 +777,38 @@
    "change",
    102,
    109
+  ],
+  [
+   "2026-12-23T14:27-05:00",
+   "digest",
+   1
   ]
  ],
  "today": {
-  "day": "2026-12-22",
+  "day": "2026-12-23",
   "games": [
    {
     "belt": "NBA",
     "colors": [
-     "#ce1141",
-     "#111111"
+     "#002b5c",
+     "#e31837"
     ],
     "defenses": 0,
-    "holder": "Toronto Raptors",
-    "holder_short": "Raptors",
-    "home": false,
+    "holder": "Washington Wizards",
+    "holder_short": "Wizards",
+    "home": true,
     "lg": "nba",
     "name": "The NBA Belt",
     "neutral": false,
     "next_url": "https://beltholders.com/nba/next/",
-    "opponent": "Washington Wizards",
-    "opponent_short": "Wizards",
-    "reign_no": 28,
-    "since": "2026-12-20",
+    "opponent": "Cleveland Cavaliers",
+    "opponent_short": "Cavaliers",
+    "reign_no": 106,
+    "since": "2026-12-22",
     "time_et": "19:00",
     "tv": "NBA League Pass \u00b7 MNMT",
     "url": "https://beltholders.com/nba/",
-    "win_prob": 0.611
+    "win_prob": 0.388
    }
   ]
  }
