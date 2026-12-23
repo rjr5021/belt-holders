@@ -1,57 +1,60 @@
 {
- "key": "TOR|MEM|2026-12-23",
- "updated": "2026-12-23T02:23Z",
- "start_utc": "2026-12-24T01:00Z",
+ "key": "WAS|CLE|2026-12-23",
+ "updated": "2026-12-23T11:31Z",
+ "start_utc": "2026-12-24T00:00Z",
  "espn": {
-  "event_id": "401910180",
-  "start_utc": "2026-12-24T01:00Z",
+  "event_id": "401910174",
+  "start_utc": "2026-12-24T00:00Z",
   "state": "pre",
   "tv": [
-   "NBA League Pass"
+   "NBA League Pass",
+   "MNMT"
   ],
-  "odds": null,
+  "odds": {
+   "details": "CLE -7.5",
+   "over_under": 227.5,
+   "provider": "Draft Kings"
+  },
   "teams": {
-   "MEM": {
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
-    "abbr": "MEM",
-    "record": "20-11",
+   "WAS": {
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+    "abbr": "WSH",
+    "record": "11-19",
     "rank": null,
     "home_away": "home"
    },
-   "TOR": {
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
-    "abbr": "TOR",
-    "record": "12-16",
+   "CLE": {
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+    "abbr": "CLE",
+    "record": "13-17",
     "rank": null,
     "home_away": "away"
    }
   },
   "venue": {
-   "name": "FedExForum",
-   "city": "Memphis",
-   "state": "TN",
+   "name": "Capital One Arena",
+   "city": "Washington",
+   "state": "DC",
    "indoor": true
   }
  },
  "weather": null,
  "ai": {
-  "overview": "Memphis have held the belt 33 times before and would take it back with a win. Toronto are 12-16 on the season, while Memphis sit at 20-11.",
+  "overview": "The Washington Wizards, current holders of the belt, host the Cleveland Cavaliers on 2026-12-23. Washington has defended the belt 0 times in this reign, so this is the first test of the current run. Cleveland has held the belt 86 times before and would take it back with a win.",
   "key_matchups": [
-   "Toronto's two straight wins, most recently W 108\u2013106 vs Houston Rockets, against Memphis's latest result, W 102\u201390 at New Orleans Pelicans.",
-   "The recent meetings swing wildly: Memphis won 118-102 on 2026-11-09, while Toronto won 128-96 on 2026-04-03 in Memphis.",
-   "A belt reign with 0 defenses for Toronto against a Memphis side with 20-11 record at home to protect."
+   "Washington's first belt defense of this reign against a Cleveland team that has won its last 2 games.",
+   "Recent head to head: Cleveland won the last 5 meetings, including 121-111 on 2026-10-28 and 130-117 on 2026-04-12.",
+   "Form check: Washington beat Toronto 109-102 in its latest game, while Cleveland beat New York 107-100 in its latest game."
   ],
-  "betting_angles": "Memphis have the stronger record at 20-11 versus Toronto's 12-16, and our Elo model makes Toronto the underdog. Toronto have won their last 2 games, though, and the all-time head to head is almost level at Toronto Raptors 31, Memphis Grizzlies 30 across 61 games. Memphis's last 5 includes a L 104\u2013131 vs Houston Rockets, so their form is not spotless.",
-  "predicted_winner": "Memphis Grizzlies",
-  "predicted_score": "Toronto Raptors 106, Memphis Grizzlies 112",
-  "prediction_writeup": "We lean Memphis Grizzlies. Their 20-11 record is well clear of Toronto's 12-16, and they won the most recent meeting 118-102 on 2026-11-09. Toronto's two straight wins show they can score and stay close, as in W 108\u2013106 vs Houston Rockets, but their earlier L 93\u2013106 vs San Antonio Spurs and L 99\u2013110 at Charlotte Hornets suggest inconsistency. The Elo model also favors Memphis, so we expect the belt to change hands. This is a for-fun editorial call, not betting advice.",
+  "betting_angles": "Cleveland has the better record this season at 13-17 against Washington's 11-19, and it enters with a 2-game winning streak against Washington's 1. The all-time series favors Cleveland 143 to 127 across 270 games, and Cleveland won each of the last 5 meetings. Our Elo model makes Washington the underdog, which fits the head-to-head and form picture.",
+  "predicted_winner": "Cleveland Cavaliers",
+  "predicted_score": "Washington Wizards 108, Cleveland Cavaliers 115",
+  "prediction_writeup": "We lean Cleveland in this one. The Cavaliers have won their last 2 games, including 107-100 over the Knicks, and they hold a 13-17 to 11-19 edge in records. They have also beaten Washington in each of the last 5 meetings, with margins like 121-111 and 130-117. Washington did win its latest game, 109-102 over Toronto, so a first defense is possible at home. Still, the Elo underdog tag and the head-to-head history point to the belt heading back to Cleveland. This is a for-fun editorial call.",
   "written": "2026-12-23",
   "model": "claude-sonnet-5-5",
   "factcheck": {
-   "attempts": 2,
-   "dropped": [
-    "23"
-   ]
+   "attempts": 1,
+   "dropped": []
   }
  }
 }

@@ -450,5 +450,19 @@
   "score": "Toronto Raptors 106, Memphis Grizzlies 112",
   "made": "2026-12-23",
   "line": null
+ },
+ {
+  "key": "WAS|CLE|2026-12-23",
+  "date": "2026-12-23",
+  "holder": "WAS",
+  "challenger": "CLE",
+  "pick": "CLE",
+  "score": "Washington Wizards 108, Cleveland Cavaliers 115",
+  "made": "2026-12-23",
+  "line": {
+   "details": "CLE -7.5",
+   "over_under": 227.5,
+   "provider": "Draft Kings"
+  }
  }
 ]

@@ -2354,5 +2354,81 @@
   ],
   "written": "2026-12-20",
   "model": "claude-sonnet-5-5"
+ },
+ "TOR|WAS|2026-12-22": {
+  "date": "2026-12-22",
+  "holder": "TOR",
+  "opponent": "WAS",
+  "outcome": "changed",
+  "headline": "Wizards Beat Raptors 109-102 and Take the Belt",
+  "recap": [
+   "Washington claimed the belt at Capital One Arena, beating Toronto 109-102 and taking the title from the Raptors. The Wizards opened strong with a 29-21 first quarter, then had to withstand a Toronto surge in the second.",
+   "The Raptors outscored Washington 35-25 in the second quarter and won the third 27-24, with Immanuel Quickley carrying the offense. He led all scorers with 40 points and added 6 assists. Collin Murray-Boyles pulled down 11 rebounds for Toronto.",
+   "The Wizards won it in the fourth, outscoring the Raptors 31-19 in the final period. AJ Dybantsa scored 23 points, Trae Young handed out 11 assists, and Anthony Davis grabbed 16 rebounds. The belt now goes to Washington, and the next team to beat the Wizards will take it from them."
+  ],
+  "leaders": [
+   {
+    "team": "WAS",
+    "category": "Points",
+    "player": "AJ Dybantsa",
+    "line": "23"
+   },
+   {
+    "team": "WAS",
+    "category": "Assists",
+    "player": "Trae Young",
+    "line": "11"
+   },
+   {
+    "team": "WAS",
+    "category": "Rebounds",
+    "player": "Anthony Davis",
+    "line": "16"
+   },
+   {
+    "team": "TOR",
+    "category": "Points",
+    "player": "Immanuel Quickley",
+    "line": "40"
+   },
+   {
+    "team": "TOR",
+    "category": "Assists",
+    "player": "Immanuel Quickley",
+    "line": "6"
+   },
+   {
+    "team": "TOR",
+    "category": "Rebounds",
+    "player": "Collin Murray-Boyles",
+    "line": "11"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Washington Wizards",
+    "home_away": "home",
+    "periods": [
+     "29",
+     "25",
+     "24",
+     "31"
+    ],
+    "score": "109"
+   },
+   {
+    "team": "Toronto Raptors",
+    "home_away": "away",
+    "periods": [
+     "21",
+     "35",
+     "27",
+     "19"
+    ],
+    "score": "102"
+   }
+  ],
+  "written": "2026-12-23",
+  "model": "claude-sonnet-5-5"
  }
 }
