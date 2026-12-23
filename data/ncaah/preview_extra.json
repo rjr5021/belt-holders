@@ -1,26 +1,26 @@
 {
- "key": "MINN|MICH|2027-01-08",
- "updated": "2026-12-13T06:28Z",
- "start_utc": "2027-01-09T01:00Z",
+ "key": "MINN|BST|2027-01-02",
+ "updated": "2026-12-23T02:23Z",
+ "start_utc": "2027-01-02T20:00Z",
  "espn": null,
  "weather": null,
  "ai": {
-  "overview": "Minnesota hold it despite an 8-7-3 record, and they have defended it 0 times in this reign. Michigan arrive at 13-4 and have held the belt 6 times before, so a win would bring it back to Ann Arbor.",
+  "overview": "Minnesota are the current holder and have defended it 0 times in this reign. Bemidji State have never held the belt and are looking for their first title.",
   "key_matchups": [
-   "Minnesota's recent form: W 5\u20131 at Michigan State in their latest game after L 2\u20133 and L 5\u20137 in the games before it.",
-   "Michigan's bounce-back chances after losing their last 2 games, most recently L 4\u20135 vs Wisconsin, following an 8\u20133 win over Ferris State.",
-   "Recent head to head: Michigan won 4-2 on 2026-02-27, Minnesota won 4-2 on 2026-02-26, and Michigan won 3-2 and 5-1 in the January 2026 meetings."
+   "Minnesota's form: after a stretch of losses, they closed with W 5\u20131 at Michigan State and have won their last 1 game.",
+   "Bemidji State's road resilience: they come in off T 2\u20132 at St. Cloud State, and their last 5 include two wins over Michigan Tech by 3\u20131.",
+   "Head-to-head history: Minnesota lead 7 to 2 across 9 games, but Bemidji State won the most recent meeting, 3-1 on 2024-11-16."
   ],
-  "betting_angles": "Michigan's 13-4 record is well ahead of Minnesota's 8-7-3, and our Elo model makes Minnesota the underdog. Michigan's last 2 games were losses, though, while Minnesota are coming off a 5\u20131 win. The all-time series favors Minnesota at 30 wins to 24 with 6 ties, but Michigan took three of the last four meetings listed.",
-  "predicted_winner": "Michigan",
-  "predicted_score": "Minnesota 2, Michigan 4",
-  "prediction_writeup": "Michigan's 13-4 record and the Elo model's lean toward them make them the pick. Minnesota's 8-7-3 record and the inconsistency in their last 5 games, with losses of 2\u20133, 5\u20137 and 2\u20134 around wins, suggest a team that can be beaten. Michigan have also won three of the last four meetings listed. A rebound after the 4\u20135 loss to Wisconsin looks likely, and the belt heads back to Michigan. This is a for-fun editorial call.",
-  "written": "2026-12-13",
+  "betting_angles": "Minnesota's 8-7-3 record is better than Bemidji State's 5-11-4, and the Elo model makes Minnesota a clear favorite. The all-time series (Minnesota 7, Bemidji State 2) points the same way. The counterpoint is that Minnesota's recent results have been uneven, including L 5\u20137 at Notre Dame, and Bemidji State took the last meeting.",
+  "predicted_winner": "Minnesota",
+  "predicted_score": "Minnesota 4, Bemidji State 2",
+  "prediction_writeup": "Minnesota get the nod because of their stronger record at 8-7-3, the series history of 7 wins to 2, and the Elo model's clear preference. Their latest result, W 5\u20131 at Michigan State, suggests the offense is clicking at the right time, and they are at home. Bemidji State have shown some fight, with a T 2\u20132 at St. Cloud State, and they won the last meeting 3-1, so an upset is plausible. Still, we lean Minnesota to hold the belt in a fun editorial call, not betting advice.",
+  "written": "2026-12-23",
   "model": "claude-sonnet-5-5",
   "factcheck": {
    "attempts": 2,
    "dropped": [
-    "08"
+    "02"
    ]
   }
  }

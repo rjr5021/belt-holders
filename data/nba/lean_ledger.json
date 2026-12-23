@@ -440,5 +440,15 @@
   "score": "Toronto Raptors 110, Washington Wizards 105",
   "made": "2026-12-20",
   "line": null
+ },
+ {
+  "key": "TOR|MEM|2026-12-23",
+  "date": "2026-12-23",
+  "holder": "TOR",
+  "challenger": "MEM",
+  "pick": "MEM",
+  "score": "Toronto Raptors 106, Memphis Grizzlies 112",
+  "made": "2026-12-23",
+  "line": null
  }
 ]

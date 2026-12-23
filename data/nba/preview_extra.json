@@ -1,21 +1,20 @@
 {
- "key": "TOR|WAS|2026-12-22",
- "updated": "2026-12-20T23:36Z",
- "start_utc": "2026-12-23T00:00Z",
+ "key": "TOR|MEM|2026-12-23",
+ "updated": "2026-12-23T02:23Z",
+ "start_utc": "2026-12-24T01:00Z",
  "espn": {
-  "event_id": "401910169",
-  "start_utc": "2026-12-23T00:00Z",
+  "event_id": "401910180",
+  "start_utc": "2026-12-24T01:00Z",
   "state": "pre",
   "tv": [
-   "NBA League Pass",
-   "MNMT"
+   "NBA League Pass"
   ],
   "odds": null,
   "teams": {
-   "WAS": {
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-    "abbr": "WSH",
-    "record": "10-19",
+   "MEM": {
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+    "abbr": "MEM",
+    "record": "20-11",
     "rank": null,
     "home_away": "home"
    },
@@ -28,31 +27,30 @@
    }
   },
   "venue": {
-   "name": "Capital One Arena",
-   "city": "Washington",
-   "state": "DC",
+   "name": "FedExForum",
+   "city": "Memphis",
+   "state": "TN",
    "indoor": true
   }
  },
  "weather": null,
  "ai": {
-  "overview": "Toronto has defended the belt 0 times in this reign, so a win would be its first defense, while a Washington win would send the belt back to the Wizards.",
+  "overview": "Memphis have held the belt 33 times before and would take it back with a win. Toronto are 12-16 on the season, while Memphis sit at 20-11.",
   "key_matchups": [
-   "Toronto's two straight wins, 115\u2013112 over Golden State and 108\u2013106 over Houston, were both close, so late-game execution could decide this one.",
-   "The Wizards beat Toronto 103\u201399 on 2026-11-18 in Toronto, but Toronto won 112\u2013102 on 2026-10-23, so the recent meetings are split.",
-   "Washington has lost 5 of its last 6 outside the New York win, and Toronto's 12-16 record is only modestly better than Washington's 10-19."
+   "Toronto's two straight wins, most recently W 108\u2013106 vs Houston Rockets, against Memphis's latest result, W 102\u201390 at New Orleans Pelicans.",
+   "The recent meetings swing wildly: Memphis won 118-102 on 2026-11-09, while Toronto won 128-96 on 2026-04-03 in Memphis.",
+   "A belt reign with 0 defenses for Toronto against a Memphis side with 20-11 record at home to protect."
   ],
-  "betting_angles": "Toronto has the form edge with 2 straight wins, while Washington lost 102\u2013105 at Brooklyn in its latest game. Toronto leads the all-time series 74 to 50 across 124 games, and our Elo model makes the Raptors the favorite. The most recent meeting went to Washington, which keeps this from being a one-sided read.",
-  "predicted_winner": "Toronto Raptors",
-  "predicted_score": "Toronto Raptors 110, Washington Wizards 105",
-  "prediction_writeup": "We lean Toronto in a close game. Their all-time edge of 74 wins to 50 adds a bit of historical weight. Washington did win the last meeting 103\u201399 and showed fight in a 102\u2013105 loss at Brooklyn, so this should be tight, but Toronto's recent form gets the nod. It is a for-fun editorial call, not betting advice.",
-  "written": "2026-12-20",
+  "betting_angles": "Memphis have the stronger record at 20-11 versus Toronto's 12-16, and our Elo model makes Toronto the underdog. Toronto have won their last 2 games, though, and the all-time head to head is almost level at Toronto Raptors 31, Memphis Grizzlies 30 across 61 games. Memphis's last 5 includes a L 104\u2013131 vs Houston Rockets, so their form is not spotless.",
+  "predicted_winner": "Memphis Grizzlies",
+  "predicted_score": "Toronto Raptors 106, Memphis Grizzlies 112",
+  "prediction_writeup": "We lean Memphis Grizzlies. Their 20-11 record is well clear of Toronto's 12-16, and they won the most recent meeting 118-102 on 2026-11-09. Toronto's two straight wins show they can score and stay close, as in W 108\u2013106 vs Houston Rockets, but their earlier L 93\u2013106 vs San Antonio Spurs and L 99\u2013110 at Charlotte Hornets suggest inconsistency. The Elo model also favors Memphis, so we expect the belt to change hands. This is a for-fun editorial call, not betting advice.",
+  "written": "2026-12-23",
   "model": "claude-sonnet-5-5",
   "factcheck": {
    "attempts": 2,
    "dropped": [
-    "19",
-    "22"
+    "23"
    ]
   }
  }
