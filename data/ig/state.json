@@ -1,6 +1,5 @@
 {
  "log": [
-  "2026-11-22 22:45 result mls|Nashville SC|FC Cincinnati|2026-11-22 https://www.instagram.com/p/DgEctrAoZn_/",
   "2026-11-22 22:45 result ligamx|Necaxa|Quer\u00e9taro|2026-11-22 https://www.instagram.com/p/DgEcw30ISPk/",
   "2026-11-24 02:13 result nfl|Washington Commanders|Cincinnati Bengals|2026-11-23 https://www.instagram.com/p/DgHZNlRm3Th/",
   "2026-11-25 23:09 result nba|Miami Heat|Philadelphia 76ers|2026-11-25 https://www.instagram.com/p/DgMNtrygIww/",
@@ -59,24 +58,10 @@
   "2026-12-22 14:49 preview nba|Toronto Raptors|Washington Wizards|2026-12-22 https://www.instagram.com/p/DhQ14tkIFb1/",
   "2026-12-22 21:57 result nba|Toronto Raptors|Washington Wizards|2026-12-22 https://www.instagram.com/p/DhRm6iIjYoo/",
   "2026-12-23 14:27 preview nba|Washington Wizards|Cleveland Cavaliers|2026-12-23 https://www.instagram.com/p/DhTYO72I_Hg/",
-  "2026-12-23 21:28 result nba|Washington Wizards|Cleveland Cavaliers|2026-12-23 https://www.instagram.com/p/DhUIW4ZjDA5/"
+  "2026-12-23 21:28 result nba|Washington Wizards|Cleveland Cavaliers|2026-12-23 https://www.instagram.com/p/DhUIW4ZjDA5/",
+  "2026-12-23 22:48 result nba|Toronto Raptors|Memphis Grizzlies|2026-12-23 https://www.instagram.com/p/DhURlCUHJ1d/"
  ],
  "pending": {
-  "nba|Toronto Raptors|Memphis Grizzlies|2026-12-23": {
-   "belt_name": "The NBA Belt",
-   "date": "2026-12-23",
-   "defenses": 0,
-   "espn_id": "401910180",
-   "espn_path": "basketball/nba",
-   "game_no": 7561,
-   "holder": "Toronto Raptors",
-   "holder_short": "Raptors",
-   "lg": "nba",
-   "opponent": "Memphis Grizzlies",
-   "opponent_short": "Grizzlies",
-   "reign_no": 28,
-   "since": "2026-12-20"
-  },
   "ncaah|Michigan|Michigan State|2026-11-21": {
    "belt_name": "The College Hockey Belt",
    "date": "2026-11-21",
@@ -171,7 +156,6 @@
   "nba|Washington Wizards|Cleveland Cavaliers|2026-12-23"
  ],
  "results": [
-  "ncaah|Michigan|Michigan State|2026-11-20",
   "epl|Manchester City|Fulham|2026-11-21",
   "seriea|AS Roma|Parma FC|2026-11-21",
   "nwsl|Kansas City Current|Washington Spirit|2026-11-21",
@@ -230,7 +214,8 @@
   "nfl|Detroit Lions|Minnesota Vikings|2026-12-20",
   "nba|Houston Rockets|Toronto Raptors|2026-12-20",
   "nba|Toronto Raptors|Washington Wizards|2026-12-22",
-  "nba|Washington Wizards|Cleveland Cavaliers|2026-12-23"
+  "nba|Washington Wizards|Cleveland Cavaliers|2026-12-23",
+  "nba|Toronto Raptors|Memphis Grizzlies|2026-12-23"
  ],
  "token_expires": "2027-02-20",
  "token_refreshed": "2026-12-22"
