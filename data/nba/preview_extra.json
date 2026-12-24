@@ -1,57 +1,60 @@
 {
- "key": "WAS|POR|2026-12-26",
- "updated": "2026-12-24T00:23Z",
- "start_utc": "2026-12-26T18:00Z",
+ "key": "CLE|WAS|2026-12-27",
+ "updated": "2026-12-24T08:54Z",
+ "start_utc": "2026-12-27T23:00Z",
  "espn": {
-  "event_id": "401910187",
-  "start_utc": "2026-12-26T18:00Z",
+  "event_id": "401910196",
+  "start_utc": "2026-12-27T23:00Z",
   "state": "pre",
   "tv": [
    "NBA League Pass",
-   "KUNP 16",
-   "BlazerVision"
+   "MNMT",
+   "DAZN CLE"
   ],
   "odds": null,
   "teams": {
-   "WAS": {
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-    "abbr": "WSH",
-    "record": "11-19",
+   "CLE": {
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+    "abbr": "CLE",
+    "record": "14-17",
     "rank": null,
     "home_away": "home"
    },
-   "POR": {
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-    "abbr": "POR",
-    "record": "17-12",
+   "WAS": {
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+    "abbr": "WSH",
+    "record": "11-20",
     "rank": null,
     "home_away": "away"
    }
   },
   "venue": {
-   "name": "Capital One Arena",
-   "city": "Washington",
-   "state": "DC",
+   "name": "Rocket Arena",
+   "city": "Cleveland",
+   "state": "OH",
    "indoor": true
   }
  },
  "weather": null,
  "ai": {
-  "overview": "The Washington Wizards hold the belt and host the Portland Trail Blazers on 2026-12-26. Washington took the belt in its most recent game with a 109\u2013102 win over the Toronto Raptors, and it has defended the belt 0 times in this reign. Portland has held the belt 81 times before and can take it back to Oregon with a win.",
+  "overview": "Cleveland took the belt in its last meeting, a 125-112 win in Washington on 2026-12-23, and has defended it 0 times in this reign, so this is the first defense. Washington has held the belt 106 times before and would take it back with a win.",
   "key_matchups": [
-   "Washington's 11-19 record against Portland's 17-12 mark: a gap in the standings for the belt holder to close.",
-   "Form coming in: Washington won 109\u2013102 vs Toronto, while Portland lost 95\u2013112 at Brooklyn, the same Nets team Washington lost to 102\u2013105.",
-   "Recent head to head: Washington won 115-111 on 2026-01-27, but Portland won the most recent meeting 123-88 on 2026-03-29."
+   "A rematch four days after Cleveland's 125-112 win at Washington on 2026-12-23: can the Wizards respond?",
+   "Cleveland's form: wins over Washington, New York Knicks (107-100) and Utah Jazz (119-115) in its last 3 games.",
+   "Two teams under pressure in the standings: Cleveland at 14-17 and Washington at 11-20."
   ],
-  "betting_angles": "Portland has the better record at 17-12 against 11-19, and our Elo model makes Washington a clear underdog. Portland also leads the all-time series 68 to 59 over 127 games. Washington's last 5 include a 103\u2013134 loss at Boston, while Portland's last 5 show a 119\u2013108 win at Charlotte and a 108\u2013100 win at Indiana, so the numbers lean Portland even after its loss at Brooklyn.",
-  "predicted_winner": "Portland Trail Blazers",
-  "predicted_score": "Washington Wizards 107, Portland Trail Blazers 114",
-  "prediction_writeup": "Portland has the stronger season record at 17-12 compared with Washington's 11-19, and the Elo model agrees that the Wizards are a clear underdog. The Trail Blazers also won the last meeting 123-88 and lead the all-time series 68 to 59. Washington showed some fight in beating Toronto 109\u2013102 and has beaten Portland before, 115-111 on 2026-01-27, so it should keep this close at home. Still, we expect Portland to bounce back from the Brooklyn loss and take the belt. This is a for-fun editorial call, not betting advice.",
+  "betting_angles": "Cleveland has won its last 3 games and leads the all-time head to head 144-127 across 271 games. The recent meetings also favor the Cavaliers, including 121-111 on 2026-10-28 and 130-117 on 2026-04-12. Our Elo model makes Cleveland a clear favorite, while Washington has lost its last 1 game and sits at 11-20.",
+  "predicted_winner": "Cleveland Cavaliers",
+  "predicted_score": "Cleveland Cavaliers 118, Washington Wizards 109",
+  "prediction_writeup": "Cleveland has won its last 3 games, and its most recent win was 125-112 at Washington. The Cavaliers have also won the recent meetings, including 130-117 on 2026-04-12 and 138-113 on 2026-02-11. With the Elo model also leaning Cleveland's way and the game at home, we pick the Cavaliers to hold the belt for the first time in this reign. This is a for-fun editorial call, not betting advice.",
   "written": "2026-12-24",
   "model": "claude-sonnet-5-5",
   "factcheck": {
-   "attempts": 1,
-   "dropped": []
+   "attempts": 2,
+   "dropped": [
+    "20",
+    "27"
+   ]
   }
  }
 }

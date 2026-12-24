@@ -2430,5 +2430,81 @@
   ],
   "written": "2026-12-23",
   "model": "claude-sonnet-5-5"
+ },
+ "WAS|CLE|2026-12-23": {
+  "date": "2026-12-23",
+  "holder": "WAS",
+  "opponent": "CLE",
+  "outcome": "changed",
+  "headline": "Cavaliers Beat Wizards 125-112, Take the Belt in Washington",
+  "recap": [
+   "Cleveland went to Capital One Arena with the belt on the line and left holding it. The Cavaliers beat the Wizards 125-112 and took the title from Washington.",
+   "The game was largely decided in the first quarter. Cleveland scored 40 points in the opening period to Washington's 25. The Wizards fought back with a 36-point second quarter and outscored Cleveland in that stretch, but the Cavaliers answered with 29, 27 and 29 in the final three quarters, and the early lead held up. Washington scored 28 in the third and 23 in the fourth and could not close the gap.",
+   "James Harden led Cleveland with 26 points and 11 assists, and Jarrett Allen grabbed 11 rebounds. For Washington, Kyshawn George scored 26, Trae Young had 6 assists, and Bilal Coulibaly pulled down 6 rebounds. The belt now belongs to Cleveland, and the next team to beat the Cavaliers will take it from them."
+  ],
+  "leaders": [
+   {
+    "team": "WAS",
+    "category": "Points",
+    "player": "Kyshawn George",
+    "line": "26"
+   },
+   {
+    "team": "WAS",
+    "category": "Assists",
+    "player": "Trae Young",
+    "line": "6"
+   },
+   {
+    "team": "WAS",
+    "category": "Rebounds",
+    "player": "Bilal Coulibaly",
+    "line": "6"
+   },
+   {
+    "team": "CLE",
+    "category": "Points",
+    "player": "James Harden",
+    "line": "26"
+   },
+   {
+    "team": "CLE",
+    "category": "Assists",
+    "player": "James Harden",
+    "line": "11"
+   },
+   {
+    "team": "CLE",
+    "category": "Rebounds",
+    "player": "Jarrett Allen",
+    "line": "11"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Washington Wizards",
+    "home_away": "home",
+    "periods": [
+     "25",
+     "36",
+     "28",
+     "23"
+    ],
+    "score": "112"
+   },
+   {
+    "team": "Cleveland Cavaliers",
+    "home_away": "away",
+    "periods": [
+     "40",
+     "29",
+     "27",
+     "29"
+    ],
+    "score": "125"
+   }
+  ],
+  "written": "2026-12-24",
+  "model": "claude-sonnet-5-5"
  }
 }
