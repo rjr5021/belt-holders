@@ -1,44 +1,5 @@
 [
  {
-  "id": "espn-401910172",
-  "date": "2026-12-23",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "ATL",
-  "away": "DET",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "19:00",
-  "venue": "State Farm Arena",
-  "spread": 2.5
- },
- {
-  "id": "espn-401910173",
-  "date": "2026-12-23",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "ORL",
-  "away": "CHA",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "19:00",
-  "venue": "Kia Center",
-  "spread": 3.5
- },
- {
-  "id": "espn-401910174",
-  "date": "2026-12-23",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "WSH",
-  "away": "CLE",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "19:00",
-  "venue": "Capital One Arena",
-  "spread": -8.5
- },
- {
   "id": "espn-401910175",
   "date": "2026-12-23",
   "season": 2026,
@@ -75,7 +36,7 @@
   "source": "espn",
   "start_et": "19:30",
   "venue": "Kaseya Center",
-  "spread": 9.5
+  "spread": 8.5
  },
  {
   "id": "espn-401910178",
@@ -88,7 +49,7 @@
   "source": "espn",
   "start_et": "19:30",
   "venue": "Madison Square Garden",
-  "spread": 6.5
+  "spread": 8.5
  },
  {
   "id": "espn-401910179",
@@ -101,7 +62,7 @@
   "source": "espn",
   "start_et": "19:30",
   "venue": "Xfinity Mobile Arena",
-  "spread": -5.5
+  "spread": -6.5
  },
  {
   "id": "espn-401910180",
@@ -114,7 +75,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "FedExForum",
-  "spread": 7.5
+  "spread": 6.5
  },
  {
   "id": "espn-401910181",
@@ -127,7 +88,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "Fiserv Forum",
-  "spread": -10.5
+  "spread": -11.5
  },
  {
   "id": "espn-401910182",
@@ -140,7 +101,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "Smoothie King Center",
-  "spread": -1.5
+  "spread": -2.5
  },
  {
   "id": "espn-401910183",
@@ -153,7 +114,7 @@
   "source": "espn",
   "start_et": "21:00",
   "venue": "Mortgage Matchup Center",
-  "spread": 2.5
+  "spread": 1.5
  },
  {
   "id": "espn-401910184",
@@ -205,7 +166,7 @@
   "source": "espn",
   "start_et": "12:00",
   "venue": "Madison Square Garden",
-  "spread": null
+  "spread": -3.5
  },
  {
   "id": "espn-401909098",
@@ -218,7 +179,7 @@
   "source": "espn",
   "start_et": "14:30",
   "venue": "TD Garden",
-  "spread": null
+  "spread": 6.5
  },
  {
   "id": "espn-401909099",
@@ -231,7 +192,7 @@
   "source": "espn",
   "start_et": "17:00",
   "venue": "crypto.com Arena",
-  "spread": null
+  "spread": 7.5
  },
  {
   "id": "espn-401909100",
@@ -244,7 +205,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "Target Center",
-  "spread": null
+  "spread": 3.5
  },
  {
   "id": "espn-401909101",
@@ -257,7 +218,7 @@
   "source": "espn",
   "start_et": "22:30",
   "venue": "Chase Center",
-  "spread": null
+  "spread": -1.5
  },
  {
   "id": "espn-401910187",
@@ -403,19 +364,6 @@
   "spread": null
  },
  {
-  "id": "espn-401910199",
-  "date": "2026-12-27",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "ORL",
-  "away": "MIL",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "18:00",
-  "venue": "Kia Center",
-  "spread": null
- },
- {
   "id": "espn-401910198",
   "date": "2026-12-27",
   "season": 2026,
@@ -426,6 +374,19 @@
   "source": "espn",
   "start_et": "18:00",
   "venue": "Madison Square Garden",
+  "spread": null
+ },
+ {
+  "id": "espn-401910199",
+  "date": "2026-12-27",
+  "season": 2026,
+  "season_type": "regular",
+  "home": "ORL",
+  "away": "MIL",
+  "neutral": "",
+  "source": "espn",
+  "start_et": "18:00",
+  "venue": "Kia Center",
   "spread": null
  },
  {
@@ -442,19 +403,6 @@
   "spread": null
  },
  {
-  "id": "espn-401910202",
-  "date": "2026-12-27",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "SA",
-  "away": "ATL",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "19:00",
-  "venue": "Frost Bank Center",
-  "spread": null
- },
- {
   "id": "espn-401910201",
   "date": "2026-12-27",
   "season": 2026,
@@ -465,6 +413,19 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Little Caesars Arena",
+  "spread": null
+ },
+ {
+  "id": "espn-401910202",
+  "date": "2026-12-27",
+  "season": 2026,
+  "season_type": "regular",
+  "home": "SA",
+  "away": "ATL",
+  "neutral": "",
+  "source": "espn",
+  "start_et": "19:00",
+  "venue": "Frost Bank Center",
   "spread": null
  },
  {
