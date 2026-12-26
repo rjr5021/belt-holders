@@ -1,6 +1,5 @@
 {
  "log": [
-  "2026-11-24 02:13 result nfl|Washington Commanders|Cincinnati Bengals|2026-11-23 https://www.instagram.com/p/DgHZNlRm3Th/",
   "2026-11-25 23:09 result nba|Miami Heat|Philadelphia 76ers|2026-11-25 https://www.instagram.com/p/DgMNtrygIww/",
   "2026-11-26 00:37 result nhl|Chicago Blackhawks|Seattle Kraken|2026-11-25 https://www.instagram.com/p/DgMXyIFG49d/",
   "2026-11-27 10:33 preview nba|Philadelphia 76ers|Indiana Pacers|2026-11-27 https://www.instagram.com/p/DgQAxnAG713/",
@@ -59,24 +58,10 @@
   "2026-12-23 14:27 preview nba|Washington Wizards|Cleveland Cavaliers|2026-12-23 https://www.instagram.com/p/DhTYO72I_Hg/",
   "2026-12-23 21:28 result nba|Washington Wizards|Cleveland Cavaliers|2026-12-23 https://www.instagram.com/p/DhUIW4ZjDA5/",
   "2026-12-23 22:48 result nba|Toronto Raptors|Memphis Grizzlies|2026-12-23 https://www.instagram.com/p/DhURlCUHJ1d/",
-  "2026-12-26 12:55 preview epl|Manchester City|Newcastle United|2026-12-26 https://www.instagram.com/p/Dha8FJfnJFp/"
+  "2026-12-26 12:55 preview epl|Manchester City|Newcastle United|2026-12-26 https://www.instagram.com/p/Dha8FJfnJFp/",
+  "2026-12-26 16:59 result epl|Manchester City|Newcastle United|2026-12-26 https://www.instagram.com/p/DhbYA_dHwFC/"
  ],
  "pending": {
-  "epl|Manchester City|Newcastle United|2026-12-26": {
-   "belt_name": "The English Football Belt",
-   "date": "2026-12-26",
-   "defenses": 4,
-   "espn_id": "401878732",
-   "espn_path": "soccer/eng.1",
-   "game_no": 4918,
-   "holder": "Manchester City",
-   "holder_short": "Man City",
-   "lg": "epl",
-   "opponent": "Newcastle United",
-   "opponent_short": "Newcastle",
-   "reign_no": 62,
-   "since": "2026-08-23"
-  },
   "ncaah|Michigan|Michigan State|2026-11-21": {
    "belt_name": "The College Hockey Belt",
    "date": "2026-11-21",
@@ -171,7 +156,6 @@
   "epl|Manchester City|Newcastle United|2026-12-26"
  ],
  "results": [
-  "epl|Manchester City|Fulham|2026-11-21",
   "seriea|AS Roma|Parma FC|2026-11-21",
   "nwsl|Kansas City Current|Washington Spirit|2026-11-21",
   "ncaah|Michigan|Michigan State|2026-11-21",
@@ -230,7 +214,8 @@
   "nba|Houston Rockets|Toronto Raptors|2026-12-20",
   "nba|Toronto Raptors|Washington Wizards|2026-12-22",
   "nba|Washington Wizards|Cleveland Cavaliers|2026-12-23",
-  "nba|Toronto Raptors|Memphis Grizzlies|2026-12-23"
+  "nba|Toronto Raptors|Memphis Grizzlies|2026-12-23",
+  "epl|Manchester City|Newcastle United|2026-12-26"
  ],
  "token_expires": "2027-02-20",
  "token_refreshed": "2026-12-22"
