@@ -1,18 +1,5 @@
 [
  {
-  "id": "espn-401909099",
-  "date": "2026-12-25",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "LAL",
-  "away": "PHI",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "17:00",
-  "venue": "crypto.com Arena",
-  "spread": 1.5
- },
- {
   "id": "espn-401909100",
   "date": "2026-12-25",
   "season": 2026,
