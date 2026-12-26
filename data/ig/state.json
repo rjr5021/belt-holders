@@ -1,6 +1,5 @@
 {
  "log": [
-  "2026-11-22 22:45 result ligamx|Necaxa|Quer\u00e9taro|2026-11-22 https://www.instagram.com/p/DgEcw30ISPk/",
   "2026-11-24 02:13 result nfl|Washington Commanders|Cincinnati Bengals|2026-11-23 https://www.instagram.com/p/DgHZNlRm3Th/",
   "2026-11-25 23:09 result nba|Miami Heat|Philadelphia 76ers|2026-11-25 https://www.instagram.com/p/DgMNtrygIww/",
   "2026-11-26 00:37 result nhl|Chicago Blackhawks|Seattle Kraken|2026-11-25 https://www.instagram.com/p/DgMXyIFG49d/",
@@ -59,7 +58,8 @@
   "2026-12-22 21:57 result nba|Toronto Raptors|Washington Wizards|2026-12-22 https://www.instagram.com/p/DhRm6iIjYoo/",
   "2026-12-23 14:27 preview nba|Washington Wizards|Cleveland Cavaliers|2026-12-23 https://www.instagram.com/p/DhTYO72I_Hg/",
   "2026-12-23 21:28 result nba|Washington Wizards|Cleveland Cavaliers|2026-12-23 https://www.instagram.com/p/DhUIW4ZjDA5/",
-  "2026-12-23 22:48 result nba|Toronto Raptors|Memphis Grizzlies|2026-12-23 https://www.instagram.com/p/DhURlCUHJ1d/"
+  "2026-12-23 22:48 result nba|Toronto Raptors|Memphis Grizzlies|2026-12-23 https://www.instagram.com/p/DhURlCUHJ1d/",
+  "2026-12-26 12:55 preview epl|Manchester City|Newcastle United|2026-12-26 https://www.instagram.com/p/Dha8FJfnJFp/"
  ],
  "pending": {
   "epl|Manchester City|Newcastle United|2026-12-26": {
@@ -109,7 +109,6 @@
   }
  },
  "previews": [
-  "nba|Philadelphia 76ers|Detroit Pistons|2026-10-25",
   "laliga|Athletic Bilbao|Getafe CF|2026-10-25",
   "ligamx|Santos Laguna|Tijuana|2026-10-25",
   "nba|Detroit Pistons|New York Knicks|2026-10-27",
@@ -168,7 +167,8 @@
   "nfl|Detroit Lions|Minnesota Vikings|2026-12-20",
   "nba|Houston Rockets|Toronto Raptors|2026-12-20",
   "nba|Toronto Raptors|Washington Wizards|2026-12-22",
-  "nba|Washington Wizards|Cleveland Cavaliers|2026-12-23"
+  "nba|Washington Wizards|Cleveland Cavaliers|2026-12-23",
+  "epl|Manchester City|Newcastle United|2026-12-26"
  ],
  "results": [
   "epl|Manchester City|Fulham|2026-11-21",
