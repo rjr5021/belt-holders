@@ -1,31 +1,5 @@
 [
  {
-  "id": "espn-401909100",
-  "date": "2026-12-25",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "MIN",
-  "away": "OKC",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "20:00",
-  "venue": "Target Center",
-  "spread": 4.5
- },
- {
-  "id": "espn-401909101",
-  "date": "2026-12-25",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "GS",
-  "away": "DEN",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "22:30",
-  "venue": "Chase Center",
-  "spread": -4.5
- },
- {
   "id": "espn-401910187",
   "date": "2026-12-26",
   "season": 2026,
@@ -36,7 +10,7 @@
   "source": "espn",
   "start_et": "13:00",
   "venue": "Capital One Arena",
-  "spread": null
+  "spread": -5.5
  },
  {
   "id": "espn-401910188",
@@ -49,7 +23,7 @@
   "source": "espn",
   "start_et": "15:30",
   "venue": "State Farm Arena",
-  "spread": null
+  "spread": 5.5
  },
  {
   "id": "espn-401910189",
@@ -62,7 +36,7 @@
   "source": "espn",
   "start_et": "17:00",
   "venue": "Delta Center",
-  "spread": null
+  "spread": -3.5
  },
  {
   "id": "espn-401910190",
@@ -75,7 +49,7 @@
   "source": "espn",
   "start_et": "18:00",
   "venue": "Barclays Center",
-  "spread": null
+  "spread": 2.5
  },
  {
   "id": "espn-401910191",
@@ -88,7 +62,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Kia Center",
-  "spread": null
+  "spread": 3.5
  },
  {
   "id": "espn-401910192",
@@ -101,7 +75,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "United Center",
-  "spread": null
+  "spread": -3.5
  },
  {
   "id": "espn-401910193",
@@ -114,7 +88,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "American Airlines Center",
-  "spread": null
+  "spread": 3.5
  },
  {
   "id": "espn-401910194",
@@ -127,7 +101,7 @@
   "source": "espn",
   "start_et": "22:30",
   "venue": "Intuit Dome",
-  "spread": null
+  "spread": -8.5
  },
  {
   "id": "espn-401910195",
