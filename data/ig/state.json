@@ -62,6 +62,21 @@
   "2026-12-23 22:48 result nba|Toronto Raptors|Memphis Grizzlies|2026-12-23 https://www.instagram.com/p/DhURlCUHJ1d/"
  ],
  "pending": {
+  "epl|Manchester City|Newcastle United|2026-12-26": {
+   "belt_name": "The English Football Belt",
+   "date": "2026-12-26",
+   "defenses": 4,
+   "espn_id": "401878732",
+   "espn_path": "soccer/eng.1",
+   "game_no": 4918,
+   "holder": "Manchester City",
+   "holder_short": "Man City",
+   "lg": "epl",
+   "opponent": "Newcastle United",
+   "opponent_short": "Newcastle",
+   "reign_no": 62,
+   "since": "2026-08-23"
+  },
   "ncaah|Michigan|Michigan State|2026-11-21": {
    "belt_name": "The College Hockey Belt",
    "date": "2026-11-21",
