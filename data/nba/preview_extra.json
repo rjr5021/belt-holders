@@ -1,60 +1,55 @@
 {
- "key": "CLE|WAS|2026-12-27",
- "updated": "2026-12-24T08:54Z",
- "start_utc": "2026-12-27T23:00Z",
+ "key": "CLE|BOS|2026-12-28",
+ "updated": "2026-12-27T23:56Z",
+ "start_utc": "2026-12-29T01:00Z",
  "espn": {
-  "event_id": "401910196",
-  "start_utc": "2026-12-27T23:00Z",
+  "event_id": "401910208",
+  "start_utc": "2026-12-29T01:00Z",
   "state": "pre",
   "tv": [
-   "NBA League Pass",
-   "MNMT",
-   "DAZN CLE"
+   "NBC"
   ],
   "odds": null,
   "teams": {
+   "BOS": {
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+    "abbr": "BOS",
+    "record": "23-8",
+    "rank": null,
+    "home_away": "home"
+   },
    "CLE": {
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
     "abbr": "CLE",
     "record": "14-17",
     "rank": null,
-    "home_away": "home"
-   },
-   "WAS": {
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
-    "abbr": "WSH",
-    "record": "11-20",
-    "rank": null,
     "home_away": "away"
    }
   },
   "venue": {
-   "name": "Rocket Arena",
-   "city": "Cleveland",
-   "state": "OH",
+   "name": "TD Garden",
+   "city": "Boston",
+   "state": "MA",
    "indoor": true
   }
  },
  "weather": null,
  "ai": {
-  "overview": "Cleveland took the belt in its last meeting, a 125-112 win in Washington on 2026-12-23, and has defended it 0 times in this reign, so this is the first defense. Washington has held the belt 106 times before and would take it back with a win.",
+  "overview": "The Cleveland Cavaliers carry the belt into Boston on 2026-12-28 to face a Celtics side that has won its last 5 games. Cleveland have defended the belt 0 times in this reign, so this is their first test as holder. Boston have held the belt 295 times before and would take it back with a win.",
   "key_matchups": [
-   "A rematch four days after Cleveland's 125-112 win at Washington on 2026-12-23: can the Wizards respond?",
-   "Cleveland's form: wins over Washington, New York Knicks (107-100) and Utah Jazz (119-115) in its last 3 games.",
-   "Two teams under pressure in the standings: Cleveland at 14-17 and Washington at 11-20."
+   "Cleveland's 3-game winning streak against Boston's 5-game winning streak",
+   "Boston's 131-85 win over Miami against Cleveland's 125-112 win at Washington, the most recent results for each side",
+   "A 14-17 Cleveland team against a 24-8 Boston team, with the belt as the prize"
   ],
-  "betting_angles": "Cleveland has won its last 3 games and leads the all-time head to head 144-127 across 271 games. The recent meetings also favor the Cavaliers, including 121-111 on 2026-10-28 and 130-117 on 2026-04-12. Our Elo model makes Cleveland a clear favorite, while Washington has lost its last 1 game and sits at 11-20.",
-  "predicted_winner": "Cleveland Cavaliers",
-  "predicted_score": "Cleveland Cavaliers 118, Washington Wizards 109",
-  "prediction_writeup": "Cleveland has won its last 3 games, and its most recent win was 125-112 at Washington. The Cavaliers have also won the recent meetings, including 130-117 on 2026-04-12 and 138-113 on 2026-02-11. With the Elo model also leaning Cleveland's way and the game at home, we pick the Cavaliers to hold the belt for the first time in this reign. This is a for-fun editorial call, not betting advice.",
-  "written": "2026-12-24",
+  "betting_angles": "Boston's form and record (24-8 against 14-17) point toward the home side, and our Elo model makes Cleveland a clear underdog. The head to head also leans Boston, who lead 170 to 114 across 284 games and won the last 3 meetings, including 109-118 and 117-115 results on the road side of the ledger as listed. Cleveland's 3-game winning streak is the main argument for a closer game than the Elo gap suggests.",
+  "predicted_winner": "Boston Celtics",
+  "predicted_score": "Cleveland Cavaliers 107, Boston Celtics 118",
+  "prediction_writeup": "Boston come in having won their last 5 games, with a 131-85 win over Miami the latest. Their 24-8 record is far stronger than Cleveland's 14-17, and the Elo model agrees that Cleveland are a clear underdog. Cleveland have won their last 3 and scored 125 at Washington, so they should stay competitive for stretches. Still, Boston won the last meeting 109-98 on 2026-03-08, and the overall head to head favors them 170 to 114. I expect the belt to change hands in Boston. This is a for-fun editorial call, not betting advice.",
+  "written": "2026-12-27",
   "model": "claude-sonnet-5-5",
   "factcheck": {
-   "attempts": 2,
-   "dropped": [
-    "20",
-    "27"
-   ]
+   "attempts": 1,
+   "dropped": []
   }
  }
 }

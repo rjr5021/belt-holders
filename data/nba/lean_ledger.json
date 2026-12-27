@@ -484,5 +484,15 @@
   "score": "Cleveland Cavaliers 118, Washington Wizards 109",
   "made": "2026-12-24",
   "line": null
+ },
+ {
+  "key": "CLE|BOS|2026-12-28",
+  "date": "2026-12-28",
+  "holder": "CLE",
+  "challenger": "BOS",
+  "pick": "BOS",
+  "score": "Cleveland Cavaliers 107, Boston Celtics 118",
+  "made": "2026-12-27",
+  "line": null
  }
 ]
