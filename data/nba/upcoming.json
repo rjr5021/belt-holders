@@ -1,57 +1,5 @@
 [
  {
-  "id": "espn-401910191",
-  "date": "2026-12-26",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "ORL",
-  "away": "TOR",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "19:00",
-  "venue": "Kia Center",
-  "spread": 4.5
- },
- {
-  "id": "espn-401910192",
-  "date": "2026-12-26",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "CHI",
-  "away": "DET",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "20:00",
-  "venue": "United Center",
-  "spread": -4.5
- },
- {
-  "id": "espn-401910193",
-  "date": "2026-12-26",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "DAL",
-  "away": "PHX",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "20:00",
-  "venue": "American Airlines Center",
-  "spread": 2.5
- },
- {
-  "id": "espn-401910194",
-  "date": "2026-12-26",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "LAC",
-  "away": "MEM",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "22:30",
-  "venue": "Intuit Dome",
-  "spread": -9.5
- },
- {
   "id": "espn-401910195",
   "date": "2026-12-27",
   "season": 2026,
@@ -62,7 +10,7 @@
   "source": "espn",
   "start_et": "15:30",
   "venue": "Toyota Center (Houston)",
-  "spread": 13.5
+  "spread": 15.5
  },
  {
   "id": "espn-401910196",
@@ -75,7 +23,7 @@
   "source": "espn",
   "start_et": "18:00",
   "venue": "Rocket Arena",
-  "spread": null
+  "spread": 11.5
  },
  {
   "id": "espn-401910197",
@@ -88,7 +36,7 @@
   "source": "espn",
   "start_et": "18:00",
   "venue": "Kaseya Center",
-  "spread": null
+  "spread": 9.5
  },
  {
   "id": "espn-401910198",
@@ -101,7 +49,7 @@
   "source": "espn",
   "start_et": "18:00",
   "venue": "Madison Square Garden",
-  "spread": null
+  "spread": 11.5
  },
  {
   "id": "espn-401910199",
@@ -114,7 +62,7 @@
   "source": "espn",
   "start_et": "18:00",
   "venue": "Kia Center",
-  "spread": null
+  "spread": 7.5
  },
  {
   "id": "espn-401910200",
@@ -127,7 +75,7 @@
   "source": "espn",
   "start_et": "18:00",
   "venue": "Golden 1 Center",
-  "spread": null
+  "spread": -2.5
  },
  {
   "id": "espn-401910201",
@@ -140,7 +88,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Little Caesars Arena",
-  "spread": null
+  "spread": 3.5
  },
  {
   "id": "espn-401910202",
@@ -153,7 +101,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Frost Bank Center",
-  "spread": null
+  "spread": 5.5
  },
  {
   "id": "espn-401910203",
@@ -166,7 +114,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "Ball Arena",
-  "spread": null
+  "spread": 9.5
  },
  {
   "id": "espn-401910204",
@@ -179,7 +127,7 @@
   "source": "espn",
   "start_et": "20:30",
   "venue": "Chase Center",
-  "spread": null
+  "spread": -2.5
  },
  {
   "id": "espn-401910205",
@@ -192,7 +140,7 @@
   "source": "espn",
   "start_et": "21:00",
   "venue": "Intuit Dome",
-  "spread": null
+  "spread": -8.5
  },
  {
   "id": "espn-401910206",
@@ -205,7 +153,7 @@
   "source": "espn",
   "start_et": "21:00",
   "venue": "crypto.com Arena",
-  "spread": null
+  "spread": 2.5
  },
  {
   "id": "espn-401910207",
@@ -273,19 +221,6 @@
   "spread": null
  },
  {
-  "id": "espn-401910213",
-  "date": "2026-12-29",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "IND",
-  "away": "LAC",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "19:00",
-  "venue": "Gainbridge Fieldhouse",
-  "spread": null
- },
- {
   "id": "espn-401910212",
   "date": "2026-12-29",
   "season": 2026,
@@ -296,6 +231,19 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Spectrum Center",
+  "spread": null
+ },
+ {
+  "id": "espn-401910213",
+  "date": "2026-12-29",
+  "season": 2026,
+  "season_type": "regular",
+  "home": "IND",
+  "away": "LAC",
+  "neutral": "",
+  "source": "espn",
+  "start_et": "19:00",
+  "venue": "Gainbridge Fieldhouse",
   "spread": null
  },
  {
@@ -312,19 +260,6 @@
   "spread": null
  },
  {
-  "id": "espn-401910216",
-  "date": "2026-12-29",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "OKC",
-  "away": "MIL",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "20:00",
-  "venue": "Paycom Center",
-  "spread": null
- },
- {
   "id": "espn-401910215",
   "date": "2026-12-29",
   "season": 2026,
@@ -335,6 +270,19 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "FedExForum",
+  "spread": null
+ },
+ {
+  "id": "espn-401910216",
+  "date": "2026-12-29",
+  "season": 2026,
+  "season_type": "regular",
+  "home": "OKC",
+  "away": "MIL",
+  "neutral": "",
+  "source": "espn",
+  "start_et": "20:00",
+  "venue": "Paycom Center",
   "spread": null
  },
  {
