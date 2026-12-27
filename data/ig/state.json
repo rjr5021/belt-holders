@@ -62,6 +62,21 @@
   "2026-12-26 16:59 result epl|Manchester City|Newcastle United|2026-12-26 https://www.instagram.com/p/DhbYA_dHwFC/"
  ],
  "pending": {
+  "nba|Cleveland Cavaliers|Washington Wizards|2026-12-27": {
+   "belt_name": "The NBA Belt",
+   "date": "2026-12-27",
+   "defenses": 0,
+   "espn_id": "401910196",
+   "espn_path": "basketball/nba",
+   "game_no": 7563,
+   "holder": "Cleveland Cavaliers",
+   "holder_short": "Cavaliers",
+   "lg": "nba",
+   "opponent": "Washington Wizards",
+   "opponent_short": "Wizards",
+   "reign_no": 87,
+   "since": "2026-12-23"
+  },
   "ncaah|Michigan|Michigan State|2026-11-21": {
    "belt_name": "The College Hockey Belt",
    "date": "2026-11-21",
