@@ -10,7 +10,7 @@
   "source": "espn",
   "start_et": "15:30",
   "venue": "Toyota Center (Houston)",
-  "spread": 16.5
+  "spread": 17.5
  },
  {
   "id": "espn-401910196",
@@ -23,7 +23,7 @@
   "source": "espn",
   "start_et": "18:00",
   "venue": "Rocket Arena",
-  "spread": 11.5
+  "spread": 9.5
  },
  {
   "id": "espn-401910197",
@@ -36,7 +36,7 @@
   "source": "espn",
   "start_et": "18:00",
   "venue": "Kaseya Center",
-  "spread": 9.5
+  "spread": 10.5
  },
  {
   "id": "espn-401910198",
@@ -49,7 +49,7 @@
   "source": "espn",
   "start_et": "18:00",
   "venue": "Madison Square Garden",
-  "spread": 11.5
+  "spread": 10.5
  },
  {
   "id": "espn-401910199",
@@ -62,7 +62,7 @@
   "source": "espn",
   "start_et": "18:00",
   "venue": "Kia Center",
-  "spread": 7.5
+  "spread": 8.5
  },
  {
   "id": "espn-401910200",
@@ -88,7 +88,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Little Caesars Arena",
-  "spread": 3.5
+  "spread": 1.5
  },
  {
   "id": "espn-401910202",
@@ -101,7 +101,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Frost Bank Center",
-  "spread": 5.5
+  "spread": 4.5
  },
  {
   "id": "espn-401910203",
@@ -114,7 +114,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "Ball Arena",
-  "spread": 9.5
+  "spread": 10.5
  },
  {
   "id": "espn-401910204",
@@ -140,7 +140,7 @@
   "source": "espn",
   "start_et": "21:00",
   "venue": "Intuit Dome",
-  "spread": -8.5
+  "spread": -9.5
  },
  {
   "id": "espn-401910206",
