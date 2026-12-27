@@ -148,5 +148,19 @@
    "over_under": 3.5,
    "provider": "DraftKings"
   }
+ },
+ {
+  "key": "Manchester City|Everton|2026-12-29",
+  "date": "2026-12-29",
+  "holder": "Manchester City",
+  "challenger": "Everton",
+  "pick": "Manchester City",
+  "score": "Manchester City 2, Everton 1",
+  "made": "2026-12-27",
+  "line": {
+   "details": "MNC -150",
+   "over_under": 2.5,
+   "provider": "DraftKings"
+  }
  }
 ]
