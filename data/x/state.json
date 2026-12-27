@@ -1,5 +1,5 @@
 {
- "digest": "2026-12-26",
+ "digest": "2026-12-27",
  "games": {
   "bundesliga|2026-10-10|bayernmunich|augsburg": {
    "danger": "2026-10-10T10:15-04:00",
@@ -393,13 +393,6 @@
  },
  "log": [
   [
-   "2026-10-25T14:44-04:00",
-   "bundesliga",
-   "defense",
-   3,
-   1
-  ],
-  [
    "2026-10-25T16:22-04:00",
    "nfl",
    "change",
@@ -787,33 +780,61 @@
    "defense",
    2,
    1
+  ],
+  [
+   "2026-12-27T13:21-05:00",
+   "digest",
+   2
   ]
  ],
  "today": {
-  "day": "2026-12-26",
+  "day": "2026-12-27",
   "games": [
    {
-    "belt": "Premier League",
+    "belt": "NBA",
     "colors": [
-     "#6cabdd",
-     "#1c2c5b"
+     "#860038",
+     "#fdbb30"
+    ],
+    "defenses": 0,
+    "holder": "Cleveland Cavaliers",
+    "holder_short": "Cavaliers",
+    "home": true,
+    "lg": "nba",
+    "name": "The NBA Belt",
+    "neutral": false,
+    "next_url": "https://beltholders.com/nba/next/",
+    "opponent": "Washington Wizards",
+    "opponent_short": "Wizards",
+    "reign_no": 87,
+    "since": "2026-12-23",
+    "time_et": "18:00",
+    "tv": "NBA League Pass \u00b7 MNMT \u00b7 DAZN CLE",
+    "url": "https://beltholders.com/nba/",
+    "win_prob": 0.782
+   },
+   {
+    "belt": "NHL",
+    "colors": [
+     "#cf0a2c",
+     "#111111"
     ],
     "defenses": 4,
-    "holder": "Manchester City",
-    "holder_short": "Man City",
-    "home": false,
-    "lg": "epl",
-    "name": "The English Football Belt",
+    "holder": "Chicago Blackhawks",
+    "holder_short": "Blackhawks",
+    "home": true,
+    "lg": "nhl",
+    "name": "The NHL Belt",
     "neutral": false,
-    "next_url": "https://beltholders.com/epl/next/",
-    "opponent": "Newcastle United",
-    "opponent_short": "Newcastle",
-    "reign_no": 62,
-    "since": "2026-08-23",
+    "next_url": "https://beltholders.com/nhl/next/",
+    "opponent": "Philadelphia Flyers",
+    "opponent_short": "Flyers",
+    "reign_no": 242,
+    "since": "2026-11-22",
     "time_et": "15:00",
-    "tv": "NBC \u00b7 Tele \u00b7 Universo",
-    "url": "https://beltholders.com/epl/",
-    "win_prob": 0.619
+    "tv": "ESPN+ \u00b7 NBC Sports Phil \u00b7 CHSN",
+    "url": "https://beltholders.com/nhl/",
+    "win_prob": 0.505
    }
   ]
  }
