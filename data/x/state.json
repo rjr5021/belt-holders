@@ -238,6 +238,7 @@
    "danger": "2026-12-23T21:16-05:00",
    "end": "2026-12-23T21:28-05:00"
   },
+  "nba|2026-12-27|clevelandcavaliers|washingtonwizards": {},
   "ncaah|2026-10-16|denver|michigan": {
    "danger": "2026-10-16T23:22-04:00",
    "end": "2026-10-17T00:13-04:00"
@@ -354,6 +355,9 @@
   "nhl|2026-12-20|chicagoblackhawks|ottawasenators": {
    "end": "2026-12-20T12:36-05:00"
   },
+  "nhl|2026-12-27|chicagoblackhawks|philadelphiaflyers": {
+   "end": "2026-12-27T17:39-05:00"
+  },
   "nrl|2026-10-04|sydneyroosters|newcastleknights": {
    "end": "2026-10-04T16:25-04:00"
   },
@@ -392,13 +396,6 @@
   }
  },
  "log": [
-  [
-   "2026-10-25T16:22-04:00",
-   "nfl",
-   "change",
-   21,
-   27
-  ],
   [
    "2026-10-25T17:09-04:00",
    "eredivisie",
@@ -785,6 +782,13 @@
    "2026-12-27T13:21-05:00",
    "digest",
    2
+  ],
+  [
+   "2026-12-27T17:39-05:00",
+   "nhl",
+   "defense",
+   3,
+   1
   ]
  ],
  "today": {
