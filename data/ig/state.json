@@ -1,6 +1,5 @@
 {
  "log": [
-  "2026-11-27 10:33 preview nhl|Chicago Blackhawks|New York Rangers|2026-11-27 https://www.instagram.com/p/DgQA0sem6Ds/",
   "2026-11-27 10:33 preview ligue1|Paris FC|Stade Brest|2026-11-27 https://www.instagram.com/p/DgQA3l3myCG/",
   "2026-11-27 16:49 result ligue1|Paris FC|Stade Brest|2026-11-27 https://www.instagram.com/p/DgQrxgGj-2i/",
   "2026-11-27 22:43 result nba|Philadelphia 76ers|Indiana Pacers|2026-11-27 https://www.instagram.com/p/DgRUTMPjbpZ/",
@@ -59,24 +58,10 @@
   "2026-12-26 16:59 result epl|Manchester City|Newcastle United|2026-12-26 https://www.instagram.com/p/DhbYA_dHwFC/",
   "2026-12-27 13:21 preview nba|Cleveland Cavaliers|Washington Wizards|2026-12-27 https://www.instagram.com/p/DhdjznYFOs3/",
   "2026-12-27 13:21 preview nhl|Chicago Blackhawks|Philadelphia Flyers|2026-12-27 https://www.instagram.com/p/Dhdj2G3lC44/",
-  "2026-12-27 17:39 result nhl|Chicago Blackhawks|Philadelphia Flyers|2026-12-27 https://www.instagram.com/p/DheBXf5Fbyr/"
+  "2026-12-27 17:39 result nhl|Chicago Blackhawks|Philadelphia Flyers|2026-12-27 https://www.instagram.com/p/DheBXf5Fbyr/",
+  "2026-12-27 21:24 result nba|Cleveland Cavaliers|Washington Wizards|2026-12-27 https://www.instagram.com/p/DhebEWImhAT/"
  ],
  "pending": {
-  "nba|Cleveland Cavaliers|Washington Wizards|2026-12-27": {
-   "belt_name": "The NBA Belt",
-   "date": "2026-12-27",
-   "defenses": 0,
-   "espn_id": "401910196",
-   "espn_path": "basketball/nba",
-   "game_no": 7563,
-   "holder": "Cleveland Cavaliers",
-   "holder_short": "Cavaliers",
-   "lg": "nba",
-   "opponent": "Washington Wizards",
-   "opponent_short": "Wizards",
-   "reign_no": 87,
-   "since": "2026-12-23"
-  },
   "ncaah|Michigan|Michigan State|2026-11-21": {
    "belt_name": "The College Hockey Belt",
    "date": "2026-11-21",
@@ -171,7 +156,6 @@
   "nhl|Chicago Blackhawks|Philadelphia Flyers|2026-12-27"
  ],
  "results": [
-  "nwsl|Kansas City Current|Washington Spirit|2026-11-21",
   "ncaah|Michigan|Michigan State|2026-11-21",
   "ligamx|Santos Laguna|Tijuana|2026-10-25",
   "seriea|AS Roma|Cagliari Calcio|2026-10-27",
@@ -230,7 +214,8 @@
   "nba|Washington Wizards|Cleveland Cavaliers|2026-12-23",
   "nba|Toronto Raptors|Memphis Grizzlies|2026-12-23",
   "epl|Manchester City|Newcastle United|2026-12-26",
-  "nhl|Chicago Blackhawks|Philadelphia Flyers|2026-12-27"
+  "nhl|Chicago Blackhawks|Philadelphia Flyers|2026-12-27",
+  "nba|Cleveland Cavaliers|Washington Wizards|2026-12-27"
  ],
  "token_expires": "2027-02-20",
  "token_refreshed": "2026-12-22"
