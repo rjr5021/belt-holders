@@ -62,6 +62,21 @@
   "2026-12-27 21:24 result nba|Cleveland Cavaliers|Washington Wizards|2026-12-27 https://www.instagram.com/p/DhebEWImhAT/"
  ],
  "pending": {
+  "nba|Cleveland Cavaliers|Boston Celtics|2026-12-28": {
+   "belt_name": "The NBA Belt",
+   "date": "2026-12-28",
+   "defenses": 1,
+   "espn_id": "401910208",
+   "espn_path": "basketball/nba",
+   "game_no": 7564,
+   "holder": "Cleveland Cavaliers",
+   "holder_short": "Cavaliers",
+   "lg": "nba",
+   "opponent": "Boston Celtics",
+   "opponent_short": "Celtics",
+   "reign_no": 87,
+   "since": "2026-12-23"
+  },
   "ncaah|Michigan|Michigan State|2026-11-21": {
    "belt_name": "The College Hockey Belt",
    "date": "2026-11-21",
