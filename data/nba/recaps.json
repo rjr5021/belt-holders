@@ -2506,5 +2506,81 @@
   ],
   "written": "2026-12-24",
   "model": "claude-sonnet-5-5"
+ },
+ "CLE|WAS|2026-12-27": {
+  "date": "2026-12-27",
+  "holder": "CLE",
+  "opponent": "WAS",
+  "outcome": "retained",
+  "headline": "Cavaliers Beat Wizards 123-104, Keep the Belt at Rocket Arena",
+  "recap": [
+   "The Cleveland Cavaliers held onto the belt with a 123-104 win over the Washington Wizards at Rocket Arena. Cleveland was the champion coming in, and it defended the title by beating the challenger by 19 points.",
+   "The game was close early. Cleveland led 30-29 after the first quarter, and the two teams tied the second quarter 23-23, so the Cavaliers took a 53-52 lead into halftime. The third quarter decided it. Cleveland scored 39 points to Washington's 20 and turned a one-point lead into a 92-72 advantage. Washington won the fourth quarter 32-31, but it was too late to matter.",
+   "Donovan Mitchell led Cleveland with 34 points. James Harden added 7 assists and Jarrett Allen grabbed 10 rebounds. For Washington, Trae Young had 24 points and 13 assists, and Anthony Davis pulled down 10 rebounds. The belt stays in Cleveland, and the Cavaliers will look to defend it again in their next game."
+  ],
+  "leaders": [
+   {
+    "team": "CLE",
+    "category": "Points",
+    "player": "Donovan Mitchell",
+    "line": "34"
+   },
+   {
+    "team": "CLE",
+    "category": "Assists",
+    "player": "James Harden",
+    "line": "7"
+   },
+   {
+    "team": "CLE",
+    "category": "Rebounds",
+    "player": "Jarrett Allen",
+    "line": "10"
+   },
+   {
+    "team": "WAS",
+    "category": "Points",
+    "player": "Trae Young",
+    "line": "24"
+   },
+   {
+    "team": "WAS",
+    "category": "Assists",
+    "player": "Trae Young",
+    "line": "13"
+   },
+   {
+    "team": "WAS",
+    "category": "Rebounds",
+    "player": "Anthony Davis",
+    "line": "10"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Cleveland Cavaliers",
+    "home_away": "home",
+    "periods": [
+     "30",
+     "23",
+     "39",
+     "31"
+    ],
+    "score": "123"
+   },
+   {
+    "team": "Washington Wizards",
+    "home_away": "away",
+    "periods": [
+     "29",
+     "23",
+     "20",
+     "32"
+    ],
+    "score": "104"
+   }
+  ],
+  "written": "2026-12-28",
+  "model": "claude-sonnet-5-5"
  }
 }

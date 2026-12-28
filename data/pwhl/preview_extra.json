@@ -1,27 +1,25 @@
 {
- "key": "MIN|SEA|2026-12-27",
- "updated": "2026-12-20T23:36Z",
- "start_utc": "2026-12-28T00:00Z",
+ "key": "MIN|HAM|2026-12-31",
+ "updated": "2026-12-28T06:38Z",
+ "start_utc": "2027-01-01T01:00Z",
  "espn": null,
  "weather": null,
  "ai": {
-  "overview": "The two teams have never met with the belt on the line, so this is the first time it is at stake between them. Minnesota have defended the belt 1 times in this reign, and a Seattle win would hand the Torrent their first lineal title.",
+  "overview": "The Minnesota Frost hold the belt and host PWHL Hamilton on 2026-12-31. Minnesota have defended the belt 1 times in this reign, while Hamilton have never held it and are looking for their first. The two teams have never met with the belt on the line, so this is a fresh chapter in the lineage.",
   "key_matchups": [
-   "Seattle's 5\u20131 win at Minnesota on 2026-12-13 against the Frost's bounce-back form, including their 5\u20133 win over Montr\u00e9al Victoire",
-   "Both teams have won their last 2 games, so something has to give",
-   "Minnesota's 3-2 record against Seattle's 2-1 record, with the Frost holding a 3-2 edge in the all-time head to head"
+   "Minnesota's recent form: W 5\u20133 vs Montr\u00e9al Victoire and W 2\u20130 vs Vancouver Goldeneyes, a pair of wins that has them on a 2-game streak.",
+   "Hamilton's defense: they allowed 10 in a L 2\u201310 at Toronto Sceptres, but have since lost 2\u20133 twice, so the one-goal games matter.",
+   "Hamilton's scoring has been shaky: 0\u20131 at Montr\u00e9al Victoire, but they put up 3\u20132 vs PWHL San Jose, the lone win of the stretch."
   ],
-  "betting_angles": "The numbers point to a close game: our Elo model makes it a toss-up, and both teams arrive on 2-game winning streaks. Minnesota lead the all-time head to head 3 to 2, but Seattle took the last meeting 5\u20131 and also won 5\u20134 on 2026-04-22. Seattle's recent results are mixed, with 2 losses in the stretch before their current run, so neither side has a clear form advantage.",
-  "predicted_winner": "Seattle Torrent",
-  "predicted_score": "Minnesota Frost 2, Seattle Torrent 3",
-  "prediction_writeup": "This is a coin-flip game on paper, and I lean slightly toward Seattle. The Torrent have won the last 2 meetings, including 5\u20131 at Minnesota on 2026-12-13, and they also won 5\u20134 on 2026-04-22. Their 5\u20131 win at PWHL San Jose shows the offense is working, and they are riding a 2-game winning streak as well. Minnesota's 3-2 all-time edge and their recent wins keep this close, but I give Seattle the narrow upset and the first belt in team history. It's a for-fun call, not betting advice.",
-  "written": "2026-12-20",
+  "betting_angles": "Minnesota are 3-2 this season against Hamilton's 1-4, and Minnesota arrive with 2 straight wins while Hamilton have lost their last 1 game. There is no head-to-head history with the belt at stake to lean on. Our Elo model makes Minnesota the favorite, which fits the form lines, though Minnesota's L 1\u20135 vs Seattle Torrent shows they can be beaten.",
+  "predicted_winner": "Minnesota Frost",
+  "predicted_score": "Minnesota Frost 3, PWHL Hamilton 2",
+  "prediction_writeup": "Minnesota look like the stronger side, with a 3-2 record against Hamilton's 1-4 and a 2-game win streak that includes a 5\u20133 win over Montr\u00e9al Victoire. Hamilton have been competitive in close losses, including 2\u20133 vs Toronto Sceptres and 2\u20133 vs Ottawa Charge, so this should not be a blowout. The Elo model also favors Minnesota, and home ice adds to the case. We lean toward the Frost grinding out a one-goal win and keeping the belt. This is a for-fun editorial call, not betting advice.",
+  "written": "2026-12-28",
   "model": "claude-sonnet-5-5",
   "factcheck": {
-   "attempts": 2,
-   "dropped": [
-    "27"
-   ]
+   "attempts": 1,
+   "dropped": []
   }
  }
 }

@@ -1,29 +1,29 @@
 {
- "key": "CHI|PHI|2026-12-27",
- "updated": "2026-12-21T05:43Z",
- "start_utc": "2026-12-27T20:00Z",
+ "key": "CHI|VGK|2026-12-29",
+ "updated": "2026-12-28T06:38Z",
+ "start_utc": "2026-12-30T01:00Z",
  "espn": {
-  "event_id": "401893005",
-  "start_utc": "2026-12-27T20:00Z",
+  "event_id": "401893024",
+  "start_utc": "2026-12-30T01:00Z",
   "state": "pre",
   "tv": [
    "ESPN+",
-   "NBC Sports Phil",
-   "CHSN"
+   "CHSN",
+   "Scripps Sports"
   ],
   "odds": null,
   "teams": {
    "CHI": {
     "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
     "abbr": "CHI",
-    "record": "13-21-2",
+    "record": "14-21-2",
     "rank": null,
     "home_away": "home"
    },
-   "PHI": {
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/phi.png",
-    "abbr": "PHI",
-    "record": "15-17-6",
+   "VGK": {
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/vgk.png",
+    "abbr": "VGK",
+    "record": "20-9-10",
     "rank": null,
     "home_away": "away"
    }
@@ -37,19 +37,20 @@
  },
  "weather": null,
  "ai": {
-  "overview": "The Chicago Blackhawks hold the belt and host the Philadelphia Flyers on 2026-12-27. Chicago arrives having won their last 5 games, most recently 3\u20132 at the Winnipeg Jets. Philadelphia has lost their last 2 games and is looking to take the belt, which would add to the 131 times they have held it before.",
+  "overview": "The Chicago Blackhawks put the belt on the line at home against the Vegas Golden Knights on 2026-12-29. Chicago has defended the belt 4 times in this reign and arrives having won its last 5 games. Vegas has held the belt 24 times before and would take it back with a win.",
   "key_matchups": [
-   "Chicago's 5-game winning streak against Philadelphia's 2 straight losses, the latest a 2\u20133 defeat at Toronto.",
-   "Recent head to head favors Philadelphia, who won 5-1 on 2026-03-26 and 3-1 on 2025-12-23 against Chicago."
+   "Chicago's 5-game win streak against Vegas's record of 16-12, compared with Chicago's 12-16.",
+   "Vegas has dominated the series 22 to 8 across 30 games, including a 5-2 win on 2026-09-29 and a 4-0 win on 2026-03-14.",
+   "Chicago has won its last 5 by narrow margins (3-2, 3-2, 2-1), while Vegas just beat Montr\u00e9al 6-2 after a 1-4 loss at San Jose."
   ],
-  "betting_angles": "Our Elo model sees this as a toss-up, so the numbers do not separate the teams on rating alone. Chicago has the stronger recent form, while Philadelphia leads the all-time series 73 to 59 with 30 ties and won the last two meetings. Chicago's last 5 wins include several one-goal games, such as 3\u20132 and 2\u20131, which suggests tight margins.",
-  "predicted_winner": "Chicago Blackhawks",
-  "predicted_score": "Chicago Blackhawks 3, Philadelphia Flyers 2",
-  "prediction_writeup": "Chicago is winning right now, with 5 straight wins, while Philadelphia has dropped their last 2, including a 1\u20132 loss to the New York Islanders and a 2\u20133 loss at Toronto. Chicago also has the better record this season, 12-16 against 10-20. The Flyers have won the recent meetings, and the Elo model calls this even, so it should be close. We lean toward Chicago keeping the belt at home by a single goal. This is just a for-fun editorial call.",
-  "written": "2026-12-21",
+  "betting_angles": "Chicago's form is strong, with 5 straight wins, but 3 of them were one-goal games. Vegas has the better record at 16-12 and a big head-to-head edge of 22 wins to 8. Our Elo model makes Chicago the underdog despite the streak, which suggests the numbers still favor Vegas's season-long quality over Chicago's recent run.",
+  "predicted_winner": "Vegas Golden Knights",
+  "predicted_score": "Chicago Blackhawks 2, Vegas Golden Knights 3",
+  "prediction_writeup": "Chicago is playing its best hockey of the season, with 5 straight wins, and the home ice could make this close. Still, Vegas holds the better record at 16-12 against Chicago's 12-16, and it has won the last 2 meetings, 5-2 and 4-0. The Elo model also leans Vegas. Chicago's recent wins have mostly been tight, so I expect another one-goal game that tips Vegas's way and takes the belt. This is just a for-fun editorial call.",
+  "written": "2026-12-28",
   "model": "claude-sonnet-5-5",
   "factcheck": {
-   "attempts": 2,
+   "attempts": 1,
    "dropped": []
   }
  }
