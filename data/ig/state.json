@@ -76,6 +76,21 @@
    "opponent_short": "Michigan State",
    "reign_no": 6,
    "since": "2026-11-01"
+  },
+  "nfl|Detroit Lions|New York Giants|2026-12-28": {
+   "belt_name": "The NFL Belt",
+   "date": "2026-12-28",
+   "defenses": 1,
+   "espn_id": "401873155",
+   "espn_path": "football/nfl",
+   "game_no": 1657,
+   "holder": "Detroit Lions",
+   "holder_short": "Lions",
+   "lg": "nfl",
+   "opponent": "New York Giants",
+   "opponent_short": "Giants",
+   "reign_no": 22,
+   "since": "2026-12-13"
   }
  },
  "previews": [
