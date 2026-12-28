@@ -943,5 +943,26 @@
   "season": 2026,
   "home_name": "Le\u00f3n",
   "away_name": "Pumas UNAM"
+ },
+ {
+  "id": "espn-401944080",
+  "date": "2027-02-11",
+  "season_type": "regular",
+  "home": "Tijuana",
+  "away": "Necaxa",
+  "home_id": "10125",
+  "away_id": "229",
+  "home_abbr": "TIJ",
+  "away_abbr": "NCX",
+  "home_loc": "Tijuana",
+  "away_loc": "Necaxa",
+  "neutral": "",
+  "source": "espn",
+  "season_year": 2026,
+  "stype": 14270,
+  "start_et": "22:00",
+  "season": 2026,
+  "home_name": "Tijuana",
+  "away_name": "Necaxa"
  }
 ]
