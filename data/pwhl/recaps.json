@@ -62,5 +62,21 @@
   "linescore": [],
   "written": "2026-12-20",
   "model": "claude-sonnet-5-5"
+ },
+ "MIN|SEA|2026-12-27": {
+  "date": "2026-12-27",
+  "holder": "MIN",
+  "opponent": "SEA",
+  "outcome": "retained",
+  "headline": "Frost Beat Torrent 4-2 in Seattle, Keep the Belt",
+  "recap": [
+   "The Minnesota Frost went on the road and beat the Seattle Torrent 4-2, and the lineal championship belt stays with them.",
+   "Minnesota came in as the holder and left as the holder. Seattle had the chance to take the belt by beating the Frost at home, but two goals were not enough against Minnesota's four.",
+   "The Frost now carry the belt into their next game, and the next team to beat them will take it. For now, the title still belongs to Minnesota."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2026-12-28",
+  "model": "claude-sonnet-5-5"
  }
 }
