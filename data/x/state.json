@@ -238,7 +238,9 @@
    "danger": "2026-12-23T21:16-05:00",
    "end": "2026-12-23T21:28-05:00"
   },
-  "nba|2026-12-27|clevelandcavaliers|washingtonwizards": {},
+  "nba|2026-12-27|clevelandcavaliers|washingtonwizards": {
+   "end": "2026-12-27T21:24-05:00"
+  },
   "ncaah|2026-10-16|denver|michigan": {
    "danger": "2026-10-16T23:22-04:00",
    "end": "2026-10-17T00:13-04:00"
@@ -396,13 +398,6 @@
   }
  },
  "log": [
-  [
-   "2026-10-25T17:09-04:00",
-   "eredivisie",
-   "change",
-   0,
-   2
-  ],
   [
    "2026-10-25T18:40-04:00",
    "laliga",
@@ -789,6 +784,13 @@
    "defense",
    3,
    1
+  ],
+  [
+   "2026-12-27T21:24-05:00",
+   "nba",
+   "defense",
+   123,
+   104
   ]
  ],
  "today": {
