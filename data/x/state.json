@@ -1,5 +1,5 @@
 {
- "digest": "2026-12-27",
+ "digest": "2026-12-28",
  "games": {
   "bundesliga|2026-10-10|bayernmunich|augsburg": {
    "danger": "2026-10-10T10:15-04:00",
@@ -399,13 +399,6 @@
  },
  "log": [
   [
-   "2026-10-25T18:40-04:00",
-   "laliga",
-   "defense",
-   4,
-   0
-  ],
-  [
    "2026-10-25T19:07-04:00",
    "nwsl",
    "defense",
@@ -791,56 +784,61 @@
    "defense",
    123,
    104
+  ],
+  [
+   "2026-12-28T18:12-05:00",
+   "digest",
+   2
   ]
  ],
  "today": {
-  "day": "2026-12-27",
+  "day": "2026-12-28",
   "games": [
+   {
+    "belt": "NFL",
+    "colors": [
+     "#0076b6",
+     "#b0b7bc"
+    ],
+    "defenses": 1,
+    "holder": "Detroit Lions",
+    "holder_short": "Lions",
+    "home": true,
+    "lg": "nfl",
+    "name": "The NFL Belt",
+    "neutral": false,
+    "next_url": "https://beltholders.com/nfl/next/",
+    "opponent": "New York Giants",
+    "opponent_short": "Giants",
+    "reign_no": 22,
+    "since": "2026-12-13",
+    "time_et": "20:15",
+    "tv": "ESPN \u00b7 ABC",
+    "url": "https://beltholders.com/nfl/",
+    "win_prob": 0.759
+   },
    {
     "belt": "NBA",
     "colors": [
      "#860038",
      "#fdbb30"
     ],
-    "defenses": 0,
+    "defenses": 1,
     "holder": "Cleveland Cavaliers",
     "holder_short": "Cavaliers",
-    "home": true,
+    "home": false,
     "lg": "nba",
     "name": "The NBA Belt",
     "neutral": false,
     "next_url": "https://beltholders.com/nba/next/",
-    "opponent": "Washington Wizards",
-    "opponent_short": "Wizards",
+    "opponent": "Boston Celtics",
+    "opponent_short": "Celtics",
     "reign_no": 87,
     "since": "2026-12-23",
-    "time_et": "18:00",
-    "tv": "NBA League Pass \u00b7 MNMT \u00b7 DAZN CLE",
+    "time_et": "20:00",
+    "tv": "NBC",
     "url": "https://beltholders.com/nba/",
-    "win_prob": 0.782
-   },
-   {
-    "belt": "NHL",
-    "colors": [
-     "#cf0a2c",
-     "#111111"
-    ],
-    "defenses": 4,
-    "holder": "Chicago Blackhawks",
-    "holder_short": "Blackhawks",
-    "home": true,
-    "lg": "nhl",
-    "name": "The NHL Belt",
-    "neutral": false,
-    "next_url": "https://beltholders.com/nhl/next/",
-    "opponent": "Philadelphia Flyers",
-    "opponent_short": "Flyers",
-    "reign_no": 242,
-    "since": "2026-11-22",
-    "time_et": "15:00",
-    "tv": "ESPN+ \u00b7 NBC Sports Phil \u00b7 CHSN",
-    "url": "https://beltholders.com/nhl/",
-    "win_prob": 0.505
+    "win_prob": 0.219
    }
   ]
  }
