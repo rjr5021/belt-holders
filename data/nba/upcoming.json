@@ -1,83 +1,5 @@
 [
  {
-  "id": "espn-401910201",
-  "date": "2026-12-27",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "DET",
-  "away": "POR",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "19:00",
-  "venue": "Little Caesars Arena",
-  "spread": 1.5
- },
- {
-  "id": "espn-401910202",
-  "date": "2026-12-27",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "SA",
-  "away": "ATL",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "19:00",
-  "venue": "Frost Bank Center",
-  "spread": 5.5
- },
- {
-  "id": "espn-401910203",
-  "date": "2026-12-27",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "DEN",
-  "away": "IND",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "20:00",
-  "venue": "Ball Arena",
-  "spread": 12.5
- },
- {
-  "id": "espn-401910204",
-  "date": "2026-12-27",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "GS",
-  "away": "MIN",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "20:30",
-  "venue": "Chase Center",
-  "spread": 1.5
- },
- {
-  "id": "espn-401910205",
-  "date": "2026-12-27",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "LAC",
-  "away": "PHI",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "21:00",
-  "venue": "Intuit Dome",
-  "spread": -9.5
- },
- {
-  "id": "espn-401910206",
-  "date": "2026-12-27",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "LAL",
-  "away": "MEM",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "21:00",
-  "venue": "crypto.com Arena",
-  "spread": 2.5
- },
- {
   "id": "espn-401910207",
   "date": "2026-12-28",
   "season": 2026,
@@ -88,7 +10,7 @@
   "source": "espn",
   "start_et": "19:30",
   "venue": "Scotiabank Arena",
-  "spread": null
+  "spread": 4.5
  },
  {
   "id": "espn-401910208",
@@ -101,7 +23,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "TD Garden",
-  "spread": null
+  "spread": 10.5
  },
  {
   "id": "espn-401910209",
@@ -114,7 +36,7 @@
   "source": "espn",
   "start_et": "21:00",
   "venue": "Mortgage Matchup Center",
-  "spread": null
+  "spread": 9.5
  },
  {
   "id": "espn-401910210",
@@ -127,7 +49,7 @@
   "source": "espn",
   "start_et": "22:30",
   "venue": "Ball Arena",
-  "spread": null
+  "spread": 4.5
  },
  {
   "id": "espn-401910211",
