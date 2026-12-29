@@ -17,5 +17,24 @@
   "stype": 14740,
   "start_et": "22:00",
   "season": 2027
+ },
+ {
+  "id": "espn-401943799",
+  "date": "2027-02-12",
+  "season_type": "regular",
+  "home": "San Diego Wave FC",
+  "away": "Gotham FC",
+  "home_id": "21423",
+  "away_id": "15364",
+  "home_abbr": "SD",
+  "away_abbr": "GFC",
+  "home_loc": "San Diego Wave FC",
+  "away_loc": "Gotham FC",
+  "neutral": "",
+  "source": "espn",
+  "season_year": 2027,
+  "stype": 14740,
+  "start_et": "22:00",
+  "season": 2027
  }
 ]

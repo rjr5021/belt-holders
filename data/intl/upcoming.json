@@ -31,5 +31,16 @@
   "neutral": "",
   "start_et": "09:30",
   "tournament": "Friendly"
+ },
+ {
+  "id": "int-espn-401948549",
+  "date": "2027-01-28",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "Mexico",
+  "away": "Uruguay",
+  "neutral": "",
+  "start_et": "21:00",
+  "tournament": "Friendly"
  }
 ]
