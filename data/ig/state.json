@@ -61,23 +61,7 @@
   "2026-12-28 23:39 result nfl|Detroit Lions|New York Giants|2026-12-28 https://www.instagram.com/p/DhhPYXWDr2P/",
   "2026-12-28 23:39 result nba|Cleveland Cavaliers|Boston Celtics|2026-12-28 https://www.instagram.com/p/DhhPbWFDhtg/"
  ],
- "pending": {
-  "ncaah|Michigan|Michigan State|2026-11-21": {
-   "belt_name": "The College Hockey Belt",
-   "date": "2026-11-21",
-   "defenses": 3,
-   "espn_id": "401923162",
-   "espn_path": "hockey/mens-college-hockey",
-   "game_no": 501,
-   "holder": "Michigan",
-   "holder_short": "Michigan",
-   "lg": "ncaah",
-   "opponent": "Michigan State",
-   "opponent_short": "Michigan State",
-   "reign_no": 6,
-   "since": "2026-11-01"
-  }
- },
+ "pending": {},
  "previews": [
   "seriea|AS Roma|Cagliari Calcio|2026-10-27",
   "nba|New York Knicks|Chicago Bulls|2026-10-28",
