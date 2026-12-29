@@ -1,6 +1,5 @@
 {
  "log": [
-  "2026-11-28 15:45 preview mls|FC Cincinnati|Nashville SC|2026-11-28 https://www.instagram.com/p/DgTJU62nZtR/",
   "2026-11-28 15:45 result bundesliga|Bayern Munich|Hamburger SV|2026-11-28 https://www.instagram.com/p/DgTJX74nZn7/",
   "2026-11-28 22:43 result nba|Philadelphia 76ers|Houston Rockets|2026-11-28 https://www.instagram.com/p/DgT5EMXEctR/",
   "2026-11-28 22:43 result mls|FC Cincinnati|Nashville SC|2026-11-28 https://www.instagram.com/p/DgT5HCQESNN/",
@@ -59,24 +58,10 @@
   "2026-12-28 18:12 preview nba|Cleveland Cavaliers|Boston Celtics|2026-12-28 https://www.instagram.com/p/Dhgp85tlnJe/",
   "2026-12-28 23:39 result nfl|Detroit Lions|New York Giants|2026-12-28 https://www.instagram.com/p/DhhPYXWDr2P/",
   "2026-12-28 23:39 result nba|Cleveland Cavaliers|Boston Celtics|2026-12-28 https://www.instagram.com/p/DhhPbWFDhtg/",
-  "2026-12-29 17:09 preview nhl|Chicago Blackhawks|Vegas Golden Knights|2026-12-29 https://www.instagram.com/p/DhjHhdAiSDC/"
+  "2026-12-29 17:09 preview nhl|Chicago Blackhawks|Vegas Golden Knights|2026-12-29 https://www.instagram.com/p/DhjHhdAiSDC/",
+  "2026-12-29 17:09 result epl|Manchester City|Everton|2026-12-29 https://www.instagram.com/p/DhjHkB0CTxZ/"
  ],
  "pending": {
-  "epl|Manchester City|Everton|2026-12-29": {
-   "belt_name": "The English Football Belt",
-   "date": "2026-12-29",
-   "defenses": 4,
-   "espn_id": "401879192",
-   "espn_path": "soccer/eng.1",
-   "game_no": 4918,
-   "holder": "Manchester City",
-   "holder_short": "Man City",
-   "lg": "epl",
-   "opponent": "Everton",
-   "opponent_short": "Everton",
-   "reign_no": 62,
-   "since": "2026-08-23"
-  },
   "nhl|Chicago Blackhawks|Vegas Golden Knights|2026-12-29": {
    "belt_name": "The NHL Belt",
    "date": "2026-12-29",
@@ -156,7 +141,6 @@
   "nhl|Chicago Blackhawks|Vegas Golden Knights|2026-12-29"
  ],
  "results": [
-  "seriea|AS Roma|Cagliari Calcio|2026-10-27",
   "nhl|Minnesota Wild|Vancouver Canucks|2026-11-21",
   "ligue1|Paris FC|Angers SCO|2026-11-22",
   "eredivisie|AZ Alkmaar|Sparta Rotterdam|2026-11-22",
@@ -215,7 +199,8 @@
   "nhl|Chicago Blackhawks|Philadelphia Flyers|2026-12-27",
   "nba|Cleveland Cavaliers|Washington Wizards|2026-12-27",
   "nfl|Detroit Lions|New York Giants|2026-12-28",
-  "nba|Cleveland Cavaliers|Boston Celtics|2026-12-28"
+  "nba|Cleveland Cavaliers|Boston Celtics|2026-12-28",
+  "epl|Manchester City|Everton|2026-12-29"
  ],
  "token_expires": "2027-02-27",
  "token_refreshed": "2026-12-29"
