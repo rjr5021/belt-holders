@@ -56,6 +56,9 @@
   "epl|2026-12-26|manchestercity|newcastleunited": {
    "end": "2026-12-26T16:59-05:00"
   },
+  "epl|2026-12-29|manchestercity|everton": {
+   "end": "2026-12-29T17:09-05:00"
+  },
   "eredivisie|2026-10-10|azalkmaar|feyenoord": {
    "danger": "2026-10-10T13:33-04:00",
    "end": "2026-10-10T14:42-04:00"
@@ -366,6 +369,7 @@
   "nhl|2026-12-27|chicagoblackhawks|philadelphiaflyers": {
    "end": "2026-12-27T17:39-05:00"
   },
+  "nhl|2026-12-29|chicagoblackhawks|vegasgoldenknights": {},
   "nrl|2026-10-04|sydneyroosters|newcastleknights": {
    "end": "2026-10-04T16:25-04:00"
   },
@@ -404,13 +408,6 @@
   }
  },
  "log": [
-  [
-   "2026-10-25T22:13-04:00",
-   "nba",
-   "change",
-   93,
-   106
-  ],
   [
    "2026-10-26T03:09-04:00",
    "ligamx",
@@ -795,56 +792,63 @@
    "change",
    120,
    134
+  ],
+  [
+   "2026-12-29T17:09-05:00",
+   "epl",
+   "defense",
+   0,
+   0
   ]
  ],
  "today": {
-  "day": "2026-12-28",
+  "day": "2026-12-29",
   "games": [
    {
-    "belt": "NFL",
+    "belt": "NHL",
     "colors": [
-     "#0076b6",
-     "#b0b7bc"
+     "#cf0a2c",
+     "#111111"
     ],
-    "defenses": 1,
-    "holder": "Detroit Lions",
-    "holder_short": "Lions",
+    "defenses": 4,
+    "holder": "Chicago Blackhawks",
+    "holder_short": "Blackhawks",
     "home": true,
-    "lg": "nfl",
-    "name": "The NFL Belt",
+    "lg": "nhl",
+    "name": "The NHL Belt",
     "neutral": false,
-    "next_url": "https://beltholders.com/nfl/next/",
-    "opponent": "New York Giants",
-    "opponent_short": "Giants",
-    "reign_no": 22,
-    "since": "2026-12-13",
-    "time_et": "20:15",
-    "tv": "ESPN \u00b7 ABC",
-    "url": "https://beltholders.com/nfl/",
-    "win_prob": 0.759
+    "next_url": "https://beltholders.com/nhl/next/",
+    "opponent": "Vegas Golden Knights",
+    "opponent_short": "Golden Knights",
+    "reign_no": 242,
+    "since": "2026-11-22",
+    "time_et": "20:00",
+    "tv": "ESPN+ \u00b7 CHSN \u00b7 Scripps Sports",
+    "url": "https://beltholders.com/nhl/",
+    "win_prob": 0.425
    },
    {
-    "belt": "NBA",
+    "belt": "Premier League",
     "colors": [
-     "#860038",
-     "#fdbb30"
+     "#6cabdd",
+     "#1c2c5b"
     ],
-    "defenses": 1,
-    "holder": "Cleveland Cavaliers",
-    "holder_short": "Cavaliers",
+    "defenses": 4,
+    "holder": "Manchester City",
+    "holder_short": "Man City",
     "home": false,
-    "lg": "nba",
-    "name": "The NBA Belt",
+    "lg": "epl",
+    "name": "The English Football Belt",
     "neutral": false,
-    "next_url": "https://beltholders.com/nba/next/",
-    "opponent": "Boston Celtics",
-    "opponent_short": "Celtics",
-    "reign_no": 87,
-    "since": "2026-12-23",
-    "time_et": "20:00",
-    "tv": "NBC",
-    "url": "https://beltholders.com/nba/",
-    "win_prob": 0.219
+    "next_url": "https://beltholders.com/epl/next/",
+    "opponent": "Everton",
+    "opponent_short": "Everton",
+    "reign_no": 62,
+    "since": "2026-08-23",
+    "time_et": "15:15",
+    "tv": "USA Net \u00b7 Universo",
+    "url": "https://beltholders.com/epl/",
+    "win_prob": 0.618
    }
   ]
  }
