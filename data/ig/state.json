@@ -1,6 +1,5 @@
 {
  "log": [
-  "2026-11-27 22:43 result nba|Philadelphia 76ers|Indiana Pacers|2026-11-27 https://www.instagram.com/p/DgRUTMPjbpZ/",
   "2026-11-27 22:43 result nhl|Chicago Blackhawks|New York Rangers|2026-11-27 https://www.instagram.com/p/DgRUWTYjZdx/",
   "2026-11-28 15:45 preview nba|Philadelphia 76ers|Houston Rockets|2026-11-28 https://www.instagram.com/p/DgTJRulnVJS/",
   "2026-11-28 15:45 preview mls|FC Cincinnati|Nashville SC|2026-11-28 https://www.instagram.com/p/DgTJU62nZtR/",
@@ -59,7 +58,8 @@
   "2026-12-27 17:39 result nhl|Chicago Blackhawks|Philadelphia Flyers|2026-12-27 https://www.instagram.com/p/DheBXf5Fbyr/",
   "2026-12-27 21:24 result nba|Cleveland Cavaliers|Washington Wizards|2026-12-27 https://www.instagram.com/p/DhebEWImhAT/",
   "2026-12-28 18:12 preview nfl|Detroit Lions|New York Giants|2026-12-28 https://www.instagram.com/p/Dhgp58-lgsh/",
-  "2026-12-28 18:12 preview nba|Cleveland Cavaliers|Boston Celtics|2026-12-28 https://www.instagram.com/p/Dhgp85tlnJe/"
+  "2026-12-28 18:12 preview nba|Cleveland Cavaliers|Boston Celtics|2026-12-28 https://www.instagram.com/p/Dhgp85tlnJe/",
+  "2026-12-28 23:39 result nfl|Detroit Lions|New York Giants|2026-12-28 https://www.instagram.com/p/DhhPYXWDr2P/"
  ],
  "pending": {
   "nba|Cleveland Cavaliers|Boston Celtics|2026-12-28": {
@@ -91,21 +91,6 @@
    "opponent_short": "Michigan State",
    "reign_no": 6,
    "since": "2026-11-01"
-  },
-  "nfl|Detroit Lions|New York Giants|2026-12-28": {
-   "belt_name": "The NFL Belt",
-   "date": "2026-12-28",
-   "defenses": 1,
-   "espn_id": "401873155",
-   "espn_path": "football/nfl",
-   "game_no": 1657,
-   "holder": "Detroit Lions",
-   "holder_short": "Lions",
-   "lg": "nfl",
-   "opponent": "New York Giants",
-   "opponent_short": "Giants",
-   "reign_no": 22,
-   "since": "2026-12-13"
   }
  },
  "previews": [
@@ -171,7 +156,6 @@
   "nba|Cleveland Cavaliers|Boston Celtics|2026-12-28"
  ],
  "results": [
-  "ncaah|Michigan|Michigan State|2026-11-21",
   "ligamx|Santos Laguna|Tijuana|2026-10-25",
   "seriea|AS Roma|Cagliari Calcio|2026-10-27",
   "nhl|Minnesota Wild|Vancouver Canucks|2026-11-21",
@@ -230,7 +214,8 @@
   "nba|Toronto Raptors|Memphis Grizzlies|2026-12-23",
   "epl|Manchester City|Newcastle United|2026-12-26",
   "nhl|Chicago Blackhawks|Philadelphia Flyers|2026-12-27",
-  "nba|Cleveland Cavaliers|Washington Wizards|2026-12-27"
+  "nba|Cleveland Cavaliers|Washington Wizards|2026-12-27",
+  "nfl|Detroit Lions|New York Giants|2026-12-28"
  ],
  "token_expires": "2027-02-27",
  "token_refreshed": "2026-12-29"
