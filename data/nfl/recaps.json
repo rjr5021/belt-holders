@@ -1288,5 +1288,105 @@
   ],
   "written": "2026-12-21",
   "model": "claude-sonnet-5-5"
+ },
+ "DET|NYG|2026-12-28": {
+  "date": "2026-12-28",
+  "holder": "DET",
+  "opponent": "NYG",
+  "outcome": "retained",
+  "headline": "Lions Beat Giants 17-10 at Ford Field, Keep the Belt",
+  "recap": [
+   "Detroit kept the belt at Ford Field with a 17-10 win over New York. The Lions took control in the second quarter, and Jahmyr Gibbs did most of the damage. He caught a 4-yard touchdown pass from Jared Goff with 11:19 left in the half, then ran in from 20 yards out with 1:10 to go before halftime. Jake Bates kicked both extra points, and Detroit led 14-0 at the break.",
+   "The Giants didn't score until the fourth quarter. J.J. McCarthy hit Isaiah Likely on a 40-yard touchdown pass at 14:53, and Ben Sauls added a 44-yard field goal at 9:58 to tie the game at 17-... no, to cut it to 14-10 and then make it a one-score game. Likely finished with 7 catches for 96 yards. Goff went 24 of 32 for 275 yards, and Amon-Ra St. Brown had 5 catches for 104 yards. Gibbs added 94 yards on 25 carries.",
+   "Bates sealed it with a 37-yard field goal at 3:10 to put Detroit up 17-10, and the Lions held on. The belt stays with Detroit, and New York's bid to take it fell short."
+  ],
+  "leaders": [
+   {
+    "team": "DET",
+    "category": "Passing Yards",
+    "player": "Jared Goff",
+    "line": "24/32, 275 YDS, 1 TD"
+   },
+   {
+    "team": "DET",
+    "category": "Rushing Yards",
+    "player": "Jahmyr Gibbs",
+    "line": "25 CAR, 94 YDS, 1 TD"
+   },
+   {
+    "team": "DET",
+    "category": "Receiving Yards",
+    "player": "Amon-Ra St. Brown",
+    "line": "5 REC, 104 YDS"
+   },
+   {
+    "team": "DET",
+    "category": "Sacks",
+    "player": "Alim McNeill",
+    "line": "1"
+   },
+   {
+    "team": "DET",
+    "category": "Tackles",
+    "player": "Devin White",
+    "line": "8"
+   },
+   {
+    "team": "NYG",
+    "category": "Passing Yards",
+    "player": "J.J. McCarthy",
+    "line": "16/29, 182 YDS, 1 TD"
+   },
+   {
+    "team": "NYG",
+    "category": "Rushing Yards",
+    "player": "Tyrone Tracy Jr.",
+    "line": "10 CAR, 34 YDS"
+   },
+   {
+    "team": "NYG",
+    "category": "Receiving Yards",
+    "player": "Isaiah Likely",
+    "line": "7 REC, 96 YDS, 1 TD"
+   },
+   {
+    "team": "NYG",
+    "category": "Sacks",
+    "player": "Jevon Holland",
+    "line": "1"
+   },
+   {
+    "team": "NYG",
+    "category": "Tackles",
+    "player": "Arvell Reese",
+    "line": "11"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Detroit Lions",
+    "home_away": "home",
+    "periods": [
+     "0",
+     "14",
+     "0",
+     "3"
+    ],
+    "score": "17"
+   },
+   {
+    "team": "New York Giants",
+    "home_away": "away",
+    "periods": [
+     "0",
+     "0",
+     "0",
+     "10"
+    ],
+    "score": "10"
+   }
+  ],
+  "written": "2026-12-29",
+  "model": "claude-sonnet-5-5"
  }
 }

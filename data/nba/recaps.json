@@ -2582,5 +2582,81 @@
   ],
   "written": "2026-12-28",
   "model": "claude-sonnet-5-5"
+ },
+ "CLE|BOS|2026-12-28": {
+  "date": "2026-12-28",
+  "holder": "CLE",
+  "opponent": "BOS",
+  "outcome": "changed",
+  "headline": "Celtics Beat Cavaliers 134-120 and Take the Belt at TD Garden",
+  "recap": [
+   "Boston took the belt from Cleveland with a 134-120 win at TD Garden. The Celtics opened with 31 points in the first quarter and never trailed by much after that, though the Cavaliers stayed in the game through the middle of it.",
+   "Cleveland won the third quarter 37-35 and had cut things close after a 30-29 second. Boston pulled away in the fourth, scoring 39 to Cleveland's 27. Payton Pritchard led the Celtics with 28 points, Jayson Tatum had 7 assists, and Paul George grabbed 8 rebounds. For Cleveland, James Harden scored 24, Donovan Mitchell had 5 assists, and Evan Mobley pulled down 8 rebounds.",
+   "The belt now belongs to Boston, which will carry it into its next game as the holder. Cleveland loses the title and will have to win it back."
+  ],
+  "leaders": [
+   {
+    "team": "BOS",
+    "category": "Points",
+    "player": "Payton Pritchard",
+    "line": "28"
+   },
+   {
+    "team": "BOS",
+    "category": "Assists",
+    "player": "Jayson Tatum",
+    "line": "7"
+   },
+   {
+    "team": "BOS",
+    "category": "Rebounds",
+    "player": "Paul George",
+    "line": "8"
+   },
+   {
+    "team": "CLE",
+    "category": "Points",
+    "player": "James Harden",
+    "line": "24"
+   },
+   {
+    "team": "CLE",
+    "category": "Assists",
+    "player": "Donovan Mitchell",
+    "line": "5"
+   },
+   {
+    "team": "CLE",
+    "category": "Rebounds",
+    "player": "Evan Mobley",
+    "line": "8"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Boston Celtics",
+    "home_away": "home",
+    "periods": [
+     "31",
+     "29",
+     "35",
+     "39"
+    ],
+    "score": "134"
+   },
+   {
+    "team": "Cleveland Cavaliers",
+    "home_away": "away",
+    "periods": [
+     "26",
+     "30",
+     "37",
+     "27"
+    ],
+    "score": "120"
+   }
+  ],
+  "written": "2026-12-29",
+  "model": "claude-sonnet-5-5"
  }
 }

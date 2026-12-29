@@ -1,57 +1,57 @@
 {
- "key": "CLE|LAC|2026-12-31",
- "updated": "2026-12-29T02:59Z",
- "start_utc": "2026-12-31T20:00Z",
+ "key": "BOS|CHI|2026-12-30",
+ "updated": "2026-12-29T12:35Z",
+ "start_utc": "2026-12-31T01:00Z",
  "espn": {
-  "event_id": "401910228",
-  "start_utc": "2026-12-31T20:00Z",
+  "event_id": "401910222",
+  "start_utc": "2026-12-31T01:00Z",
   "state": "pre",
   "tv": [
-   "NBA League Pass",
-   "ClipperVision",
-   "DAZN CLE"
+   "NBA League Pass"
   ],
   "odds": null,
   "teams": {
-   "CLE": {
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
-    "abbr": "CLE",
-    "record": "15-17",
+   "CHI": {
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
+    "abbr": "CHI",
+    "record": "13-18",
     "rank": null,
     "home_away": "home"
    },
-   "LAC": {
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
-    "abbr": "LAC",
-    "record": "6-25",
+   "BOS": {
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+    "abbr": "BOS",
+    "record": "24-8",
     "rank": null,
     "home_away": "away"
    }
   },
   "venue": {
-   "name": "Rocket Arena",
-   "city": "Cleveland",
-   "state": "OH",
+   "name": "United Center",
+   "city": "Chicago",
+   "state": "IL",
    "indoor": true
   }
  },
  "weather": null,
  "ai": {
-  "overview": "The Cleveland Cavaliers put the belt on the line at home on New Year's Eve against the Los Angeles Clippers. Cleveland has defended the belt 1 times in this reign and will try to make it 2. The Clippers have held the belt 65 times before and would add to that count by winning in Cleveland.",
+  "overview": "The Boston Celtics bring the belt to Chicago on 2026-12-30 after winning their last 5 games. Boston is 25-8 this season, and the belt changes hands if Chicago wins.",
   "key_matchups": [
-   "Cleveland's 4-game winning streak against the Clippers' 2-game losing streak",
-   "Cleveland's recent scoring (W 123\u2013104 vs Washington Wizards, W 125\u2013112 at Washington Wizards) against a Clippers team that allowed 126 to Denver and 122 to Memphis",
-   "Records this season: Cleveland at 15-17 against the Clippers at 6-25, with the belt as the prize"
+   "Boston's form against Chicago's slump: the Celtics won their last 5, while the Bulls lost their last 1 game, 106\u2013115 to the Detroit Pistons.",
+   "Boston's scoring: the Celtics put up 134\u2013120 against Cleveland and 131\u201385 against Miami in their two most recent games, while Chicago allowed 128 at Dallas and 128 at Miami.",
+   "Head to head: Boston won both October meetings (125-111 on 2026-10-30 and 134-99 on 2026-10-26), but Chicago won 114-111 on 2026-01-24, which shows the Bulls can take one."
   ],
-  "betting_angles": "Cleveland arrives in clearly better form, with 4 straight wins to the Clippers' 2 straight losses. Cleveland also leads the all-time head to head 81 to 61 and won the last two meetings, including 124-91 on 2026-02-04. Our Elo model makes Cleveland a clear favorite, which fits the season records of 15-17 and 6-25.",
-  "predicted_winner": "Cleveland Cavaliers",
-  "predicted_score": "Cleveland Cavaliers 121, Los Angeles Clippers 109",
-  "prediction_writeup": "Cleveland is the pick to keep the belt. The Cavaliers have won their last 4 games and scored 123 and 125 in their last two outings. The Clippers are 6-25 and have lost their last 2, though they came close in a 117\u2013119 loss to Philadelphia. Cleveland also won the last two meetings, 124-91 and 120-105, and the Elo model agrees. Expect the home side to pull away for a comfortable win in this for-fun call.",
+  "betting_angles": "Boston leads the all-time series 159 to 116 and has won four of the last five meetings listed. Chicago's 143\u2013110 win at Miami shows its offense can break out, but its recent results have been uneven.",
+  "predicted_winner": "Boston Celtics",
+  "predicted_score": "Boston Celtics 123, Chicago Bulls 109",
+  "prediction_writeup": "We are picking Boston to keep the belt. The Celtics are 25-8, have won their last 5, and have scored 107 or more in each of those games. Boston also won both October meetings, 125-111 and 134-99. Chicago has the occasional big night, such as 143\u2013110 at Miami, but the Celtics look like the steadier side. This is a for-fun editorial call, not betting advice.",
   "written": "2026-12-29",
   "model": "claude-sonnet-5-5",
   "factcheck": {
-   "attempts": 1,
-   "dropped": []
+   "attempts": 2,
+   "dropped": [
+    "18"
+   ]
   }
  }
 }
