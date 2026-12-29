@@ -1,56 +1,63 @@
 {
- "key": "DET|NYG|2026-12-28",
- "updated": "2026-12-21T05:43Z",
- "start_utc": "2026-12-29T01:15Z",
+ "key": "DET|CHI|2027-01-03",
+ "updated": "2026-12-29T02:59Z",
+ "start_utc": "2027-01-03T21:25Z",
  "espn": {
-  "event_id": "401873155",
-  "start_utc": "2026-12-29T01:15Z",
+  "event_id": "401873169",
+  "start_utc": "2027-01-03T21:25Z",
   "state": "pre",
   "tv": [
-   "ESPN",
-   "ABC"
+   "Fox"
   ],
   "odds": {
-   "details": "DET -6.5",
-   "over_under": 49.5,
-   "provider": "DraftKings"
+   "details": "CHI -4.5",
+   "over_under": 51.5,
+   "provider": "Draft Kings"
   },
   "teams": {
+   "CHI": {
+    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+    "abbr": "CHI",
+    "record": "12-3",
+    "rank": null,
+    "home_away": "home"
+   },
    "DET": {
     "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
     "abbr": "DET",
     "record": "11-3",
     "rank": null,
-    "home_away": "home"
-   },
-   "NYG": {
-    "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
-    "abbr": "NYG",
-    "record": "8-5-1",
-    "rank": null,
     "home_away": "away"
    }
   },
   "venue": {
-   "name": "Ford Field",
-   "city": "Detroit",
-   "state": "MI",
-   "indoor": true
+   "name": "Soldier Field",
+   "city": "Chicago",
+   "state": "IL",
+   "indoor": false
   }
  },
- "weather": null,
+ "weather": {
+  "temp_f": 50,
+  "feels_like_f": 44,
+  "precip_chance": 7,
+  "wind_mph": 13,
+  "condition": "Overcast",
+  "as_of": "2026-12-29",
+  "venue": "Soldier Field"
+ },
  "ai": {
-  "overview": "The Detroit Lions put the belt on the line at home against the New York Giants on December 28, 2026. Detroit comes in at 11-3 and has defended the belt 1 times in this reign. The Giants, at 8-5-1, have held the belt 28 times before and would be picking it up again with a win.",
+  "overview": "The Detroit Lions hold the belt and travel to Chicago to face the Bears on 2027-01-03. Detroit has defended the belt 1 times in this reign, and the Bears have held it 36 times before. If Chicago wins, the belt goes back to the Bears.",
   "key_matchups": [
-   "Detroit's 3-game winning streak against a Giants team that has won its last 1 game",
-   "Detroit's recent scoring (W 27\u201324 at Minnesota Vikings, W 31\u201324 vs Tennessee Titans) against a Giants side that allowed 38 at Seattle Seahawks",
-   "A rematch of the 2025-11-23 meeting, won 34-27 by Detroit, with the Lions leading the all-time series 26-21-1"
+   "Revenge for the belt: the Bears took it with a 39-35 win at Detroit on 2026-11-26, and now the Lions get a rematch in Chicago.",
+   "Detroit's form against Chicago's record: the Lions have won their last 3 games, while the Bears are 12-3 this season compared with Detroit's 11-3.",
+   "Scoring in this series: the last meeting finished 35-39, and the Lions won 52-21 on 2025-09-14, so both offenses have put up points."
   ],
-  "betting_angles": "Detroit's 11-3 record and 3 straight wins point to the stronger form, and our Elo model makes the Lions a clear favorite. The head-to-head also leans Detroit, with wins in each of the last 4 meetings after a 17-6 Giants win on 2016-12-18. The Giants' last 5 are mixed, including a 10\u201338 loss at Seattle Seahawks and a 21\u201313 win vs Cleveland Browns, so the upset case rests on that recent win.",
-  "predicted_winner": "Detroit Lions",
-  "predicted_score": "Detroit Lions 27, New York Giants 20",
-  "prediction_writeup": "Detroit has the better record at 11-3 and has won its last 3 games, including 27\u201324 at Minnesota Vikings. The Lions also beat the Giants 34-27 in their most recent meeting on 2025-11-23. New York showed it can score with a 34\u201330 win at Indianapolis Colts, and it won its last game 21\u201313 vs Cleveland Browns, so this should not be a blowout. Still, the Elo model's clear lean toward Detroit and the home-field setting tip the call toward the Lions holding the belt. This is a for-fun editorial pick, not betting advice.",
-  "written": "2026-12-21",
+  "betting_angles": "Detroit comes in on a 3-game winning streak, while Chicago has won its last 1 game, 21-19 vs Green Bay. The Bears' 12-3 record is better than Detroit's 11-3, and our Elo model makes the Lions the underdog. The all-time head to head favors Chicago, 106 wins to 82 with 5 ties, but Detroit won 3 of the last 5 meetings.",
+  "predicted_winner": "Chicago Bears",
+  "predicted_score": "Detroit Lions 24, Chicago Bears 27",
+  "prediction_writeup": "This is a close call. Detroit has won 3 straight, including 27-24 at Minnesota, and has taken 3 of the last 5 meetings with Chicago. The Bears have the better record at 12-3, though, and they beat the Lions 39-35 on 2026-11-26. Their last outing was a narrow 21-19 win over Green Bay, and they also have home field and the Elo edge. We lean Chicago by a field goal and expect the belt to change hands, but it's a for-fun pick.",
+  "written": "2026-12-29",
   "model": "claude-sonnet-5-5",
   "factcheck": {
    "attempts": 1,

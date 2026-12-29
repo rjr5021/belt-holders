@@ -494,5 +494,15 @@
   "score": "Cleveland Cavaliers 107, Boston Celtics 118",
   "made": "2026-12-27",
   "line": null
+ },
+ {
+  "key": "CLE|LAC|2026-12-31",
+  "date": "2026-12-31",
+  "holder": "CLE",
+  "challenger": "LAC",
+  "pick": "CLE",
+  "score": "Cleveland Cavaliers 121, Los Angeles Clippers 109",
+  "made": "2026-12-29",
+  "line": null
  }
 ]
