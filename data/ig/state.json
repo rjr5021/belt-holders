@@ -1,6 +1,5 @@
 {
  "log": [
-  "2026-11-28 15:45 preview nba|Philadelphia 76ers|Houston Rockets|2026-11-28 https://www.instagram.com/p/DgTJRulnVJS/",
   "2026-11-28 15:45 preview mls|FC Cincinnati|Nashville SC|2026-11-28 https://www.instagram.com/p/DgTJU62nZtR/",
   "2026-11-28 15:45 result bundesliga|Bayern Munich|Hamburger SV|2026-11-28 https://www.instagram.com/p/DgTJX74nZn7/",
   "2026-11-28 22:43 result nba|Philadelphia 76ers|Houston Rockets|2026-11-28 https://www.instagram.com/p/DgT5EMXEctR/",
@@ -59,7 +58,8 @@
   "2026-12-28 18:12 preview nfl|Detroit Lions|New York Giants|2026-12-28 https://www.instagram.com/p/Dhgp58-lgsh/",
   "2026-12-28 18:12 preview nba|Cleveland Cavaliers|Boston Celtics|2026-12-28 https://www.instagram.com/p/Dhgp85tlnJe/",
   "2026-12-28 23:39 result nfl|Detroit Lions|New York Giants|2026-12-28 https://www.instagram.com/p/DhhPYXWDr2P/",
-  "2026-12-28 23:39 result nba|Cleveland Cavaliers|Boston Celtics|2026-12-28 https://www.instagram.com/p/DhhPbWFDhtg/"
+  "2026-12-28 23:39 result nba|Cleveland Cavaliers|Boston Celtics|2026-12-28 https://www.instagram.com/p/DhhPbWFDhtg/",
+  "2026-12-29 17:09 preview nhl|Chicago Blackhawks|Vegas Golden Knights|2026-12-29 https://www.instagram.com/p/DhjHhdAiSDC/"
  ],
  "pending": {
   "epl|Manchester City|Everton|2026-12-29": {
@@ -94,7 +94,6 @@
   }
  },
  "previews": [
-  "seriea|AS Roma|Cagliari Calcio|2026-10-27",
   "nba|New York Knicks|Chicago Bulls|2026-10-28",
   "nhl|New Jersey Devils|Colorado Avalanche|2026-10-28",
   "mls|Nashville SC|Philadelphia Union|2026-10-28",
@@ -153,7 +152,8 @@
   "nba|Cleveland Cavaliers|Washington Wizards|2026-12-27",
   "nhl|Chicago Blackhawks|Philadelphia Flyers|2026-12-27",
   "nfl|Detroit Lions|New York Giants|2026-12-28",
-  "nba|Cleveland Cavaliers|Boston Celtics|2026-12-28"
+  "nba|Cleveland Cavaliers|Boston Celtics|2026-12-28",
+  "nhl|Chicago Blackhawks|Vegas Golden Knights|2026-12-29"
  ],
  "results": [
   "seriea|AS Roma|Cagliari Calcio|2026-10-27",
