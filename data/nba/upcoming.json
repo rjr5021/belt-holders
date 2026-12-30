@@ -1,83 +1,5 @@
 [
  {
-  "id": "espn-401910211",
-  "date": "2026-12-29",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "ATL",
-  "away": "CHI",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "19:00",
-  "venue": "State Farm Arena",
-  "spread": 5.5
- },
- {
-  "id": "espn-401910212",
-  "date": "2026-12-29",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "CHA",
-  "away": "ORL",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "19:00",
-  "venue": "Spectrum Center",
-  "spread": 1.5
- },
- {
-  "id": "espn-401910213",
-  "date": "2026-12-29",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "IND",
-  "away": "LAC",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "19:00",
-  "venue": "Gainbridge Fieldhouse",
-  "spread": 8.5
- },
- {
-  "id": "espn-401910214",
-  "date": "2026-12-29",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "DAL",
-  "away": "MIA",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "20:00",
-  "venue": "American Airlines Center",
-  "spread": -1.5
- },
- {
-  "id": "espn-401910215",
-  "date": "2026-12-29",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "MEM",
-  "away": "SA",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "20:00",
-  "venue": "FedExForum",
-  "spread": -3.5
- },
- {
-  "id": "espn-401910216",
-  "date": "2026-12-29",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "OKC",
-  "away": "MIL",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "20:00",
-  "venue": "Paycom Center",
-  "spread": 12.5
- },
- {
   "id": "espn-401910217",
   "date": "2026-12-29",
   "season": 2026,
@@ -101,7 +23,7 @@
   "source": "espn",
   "start_et": "22:00",
   "venue": "Golden 1 Center",
-  "spread": -8.5
+  "spread": -10.5
  },
  {
   "id": "espn-401910219",
@@ -114,7 +36,7 @@
   "source": "espn",
   "start_et": "22:30",
   "venue": "crypto.com Arena",
-  "spread": -1.5
+  "spread": 1.5
  },
  {
   "id": "espn-401910220",
@@ -127,7 +49,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Little Caesars Arena",
-  "spread": null
+  "spread": 9.5
  },
  {
   "id": "espn-401910221",
@@ -140,7 +62,7 @@
   "source": "espn",
   "start_et": "19:30",
   "venue": "Scotiabank Arena",
-  "spread": null
+  "spread": 8.5
  },
  {
   "id": "espn-401910222",
@@ -416,19 +338,6 @@
   "spread": null
  },
  {
-  "id": "espn-401910244",
-  "date": "2027-01-02",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "NO",
-  "away": "MIA",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "19:00",
-  "venue": "Smoothie King Center",
-  "spread": null
- },
- {
   "id": "espn-401910243",
   "date": "2027-01-02",
   "season": 2026,
@@ -439,6 +348,19 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Gainbridge Fieldhouse",
+  "spread": null
+ },
+ {
+  "id": "espn-401910244",
+  "date": "2027-01-02",
+  "season": 2026,
+  "season_type": "regular",
+  "home": "NO",
+  "away": "MIA",
+  "neutral": "",
+  "source": "espn",
+  "start_et": "19:00",
+  "venue": "Smoothie King Center",
   "spread": null
  },
  {
@@ -559,16 +481,16 @@
   "spread": null
  },
  {
-  "id": "espn-401910256",
+  "id": "espn-401910254",
   "date": "2027-01-03",
   "season": 2026,
   "season_type": "regular",
-  "home": "HOU",
-  "away": "CLE",
+  "home": "TOR",
+  "away": "LAL",
   "neutral": "",
   "source": "espn",
   "start_et": "19:00",
-  "venue": "Toyota Center (Houston)",
+  "venue": "Scotiabank Arena",
   "spread": null
  },
  {
@@ -585,16 +507,16 @@
   "spread": null
  },
  {
-  "id": "espn-401910254",
+  "id": "espn-401910256",
   "date": "2027-01-03",
   "season": 2026,
   "season_type": "regular",
-  "home": "TOR",
-  "away": "LAL",
+  "home": "HOU",
+  "away": "CLE",
   "neutral": "",
   "source": "espn",
   "start_et": "19:00",
-  "venue": "Scotiabank Arena",
+  "venue": "Toyota Center (Houston)",
   "spread": null
  },
  {
