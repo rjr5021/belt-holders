@@ -1,62 +1,57 @@
 {
- "key": "Manchester City|Everton|2026-12-29",
- "updated": "2026-12-27T05:48Z",
- "start_utc": "2026-12-29T20:15Z",
+ "key": "Manchester City|Tottenham Hotspur|2027-01-03",
+ "updated": "2026-12-30T02:43Z",
+ "start_utc": "2027-01-03T16:30Z",
  "espn": {
-  "event_id": "401879192",
-  "start_utc": "2026-12-29T20:15Z",
+  "event_id": "401879180",
+  "start_utc": "2027-01-03T16:30Z",
   "state": "pre",
-  "tv": [
-   "USA Net",
-   "Universo"
-  ],
+  "tv": [],
   "odds": {
    "details": "MNC -150",
-   "over_under": 2.5,
+   "over_under": 3.5,
    "provider": "DraftKings"
   },
   "teams": {
-   "Everton": {
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
-    "abbr": "EVE",
-    "record": "4-6-7",
-    "rank": null,
-    "home_away": "home"
-   },
    "Manchester City": {
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "abbr": "MNC",
-    "record": "10-4-3",
+    "record": "10-5-3",
+    "rank": null,
+    "home_away": "home"
+   },
+   "Tottenham Hotspur": {
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+    "abbr": "TOT",
+    "record": "6-6-6",
     "rank": null,
     "home_away": "away"
    }
   },
   "venue": {
-   "name": "Hill Dickinson Stadium",
-   "city": "Liverpool",
+   "name": "Etihad Stadium",
+   "city": "Manchester",
    "state": null,
    "indoor": null
   }
  },
  "weather": null,
  "ai": {
-  "overview": "Everton have held the belt 94 times before and would take it back by winning at home. The belt has been on the line in 18 of their meetings.",
+  "overview": "Manchester City put the belt on the line at home against Tottenham Hotspur on 2027-01-03. City have defended it 4 times in this reign, while Tottenham have held the belt 59 times before and would love to add a 60th stint. The all-time head to head is perfectly level at 57 wins apiece with 34 ties across 148 games.",
   "key_matchups": [
-   "City's perfect run (won their last 5 games, 5-0 this season) against an Everton side that has drawn three of its last five.",
-   "Everton's recent defensive resilience, with a 0\u20130 at Tottenham Hotspur and a 1\u20130 win vs Ipswich Town, against a City attack that just scored in a 5\u20133 win vs Sunderland.",
-   "The last meeting, a 3-3 draw on 2026-05-04, shows Everton can match City in a high-scoring game."
+   "City's winning run against Tottenham's slump: City have won their last 5 games, most recently 5-3 vs Sunderland, while Tottenham lost 2-3 to Aston Villa last time out.",
+   "Tottenham's defence against City's attack: Spurs have conceded in several recent games, including 0-3 at Brentford and 2-3 vs Aston Villa, and City scored 4-1 at Crystal Palace and 5-3 vs Sunderland.",
+   "A balanced rivalry: the head to head is 57-57 with 34 ties, and Tottenham won 0-2 at City in 2025-08-23 before a 2-2 draw on 2026-02-01."
   ],
-  "betting_angles": "Manchester City's form is the stronger of the two, with wins in all of their last 5 games, and our Elo model makes them the favorite. The all-time head to head also leans City, 76 wins to Everton's 62 with 46 ties across 184 games. Everton's recent results include three ties, and they were level with City 3-3 in the most recent meeting, so the gap may be narrower than the record suggests.",
+  "betting_angles": "Form points strongly to City, who are 5-0 this season and have won their last 5 games, while Tottenham sit at 0-3-2 with two losses and two 0-0 draws in their last 5. The head to head is dead even at 57 wins each, and Tottenham took the 2025-08-23 meeting 2-0 at City, so history offers the visitors some encouragement. Our Elo model makes Manchester City a clear favorite.",
   "predicted_winner": "Manchester City",
-  "predicted_score": "Manchester City 2, Everton 1",
-  "prediction_writeup": "Manchester City come in unbeaten this season at 5-0 and have won their last 5 games, including a 1\u20130 win at Manchester United and a 5\u20133 win vs Sunderland. Everton are 2-0-3 this season and have been hard to beat lately, but they have just one win in their last five games. The head to head favors City, who won 2-0 in 2025-10-18 and 2-0 at Everton on 2025-04-19. Everton drew 3-3 in the latest meeting, so expect them to score, but City should do enough to keep the belt. This is a for-fun editorial call, not betting advice.",
-  "written": "2026-12-27",
+  "predicted_score": "Manchester City 2, Tottenham Hotspur 1",
+  "prediction_writeup": "Manchester City arrive with a 5-0 record this season and have won their last 5 games, including a 5-3 result vs Sunderland. Tottenham are 0-3-2 and have not won in their last 5, losing 2-3 to Aston Villa most recently. The rivalry has been level historically at 57 wins each, and Spurs have shown they can beat City, so I expect them to score. Still, the form gap and the Elo model's clear lean toward City make the hosts the pick to defend the belt for a fifth time. This is a for-fun editorial call, not betting advice.",
+  "written": "2026-12-30",
   "model": "claude-sonnet-5-5",
   "factcheck": {
-   "attempts": 2,
-   "dropped": [
-    "29"
-   ]
+   "attempts": 1,
+   "dropped": []
   }
  }
 }

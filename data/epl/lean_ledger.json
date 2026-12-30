@@ -162,5 +162,19 @@
    "over_under": 2.5,
    "provider": "DraftKings"
   }
+ },
+ {
+  "key": "Manchester City|Tottenham Hotspur|2027-01-03",
+  "date": "2027-01-03",
+  "holder": "Manchester City",
+  "challenger": "Tottenham Hotspur",
+  "pick": "Manchester City",
+  "score": "Manchester City 2, Tottenham Hotspur 1",
+  "made": "2026-12-30",
+  "line": {
+   "details": "MNC -150",
+   "over_under": 3.5,
+   "provider": "DraftKings"
+  }
  }
 ]

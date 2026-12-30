@@ -518,5 +518,15 @@
   "score": "Chicago Blackhawks 2, Vegas Golden Knights 3",
   "made": "2026-12-28",
   "line": null
+ },
+ {
+  "key": "CHI|BOS|2027-01-01",
+  "date": "2027-01-01",
+  "holder": "CHI",
+  "challenger": "BOS",
+  "pick": "CHI",
+  "score": "Chicago Blackhawks 4, Boston Bruins 3",
+  "made": "2026-12-30",
+  "line": null
  }
 ]
