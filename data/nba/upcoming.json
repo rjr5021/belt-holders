@@ -10,7 +10,7 @@
   "source": "espn",
   "start_et": "19:00",
   "venue": "Little Caesars Arena",
-  "spread": 8.5
+  "spread": 9.5
  },
  {
   "id": "espn-401910221",
@@ -36,7 +36,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "United Center",
-  "spread": -11.5
+  "spread": -12.5
  },
  {
   "id": "espn-401910223",
@@ -75,7 +75,7 @@
   "source": "espn",
   "start_et": "22:00",
   "venue": "Chase Center",
-  "spread": -7.5
+  "spread": -8.5
  },
  {
   "id": "espn-401910226",
