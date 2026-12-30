@@ -369,7 +369,9 @@
   "nhl|2026-12-27|chicagoblackhawks|philadelphiaflyers": {
    "end": "2026-12-27T17:39-05:00"
   },
-  "nhl|2026-12-29|chicagoblackhawks|vegasgoldenknights": {},
+  "nhl|2026-12-29|chicagoblackhawks|vegasgoldenknights": {
+   "danger": "2026-12-29T22:24-05:00"
+  },
   "nrl|2026-10-04|sydneyroosters|newcastleknights": {
    "end": "2026-10-04T16:25-04:00"
   },
