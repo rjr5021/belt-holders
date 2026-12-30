@@ -61,7 +61,23 @@
   "2026-12-29 17:09 result epl|Manchester City|Everton|2026-12-29 https://www.instagram.com/p/DhjHkB0CTxZ/",
   "2026-12-29 22:33 result nhl|Chicago Blackhawks|Vegas Golden Knights|2026-12-29 https://www.instagram.com/p/Dhjsk3dDZNe/"
  ],
- "pending": {},
+ "pending": {
+  "nba|Boston Celtics|Chicago Bulls|2026-12-30": {
+   "belt_name": "The NBA Belt",
+   "date": "2026-12-30",
+   "defenses": 0,
+   "espn_id": "401910222",
+   "espn_path": "basketball/nba",
+   "game_no": 7565,
+   "holder": "Boston Celtics",
+   "holder_short": "Celtics",
+   "lg": "nba",
+   "opponent": "Chicago Bulls",
+   "opponent_short": "Bulls",
+   "reign_no": 296,
+   "since": "2026-12-28"
+  }
+ },
  "previews": [
   "nba|New York Knicks|Chicago Bulls|2026-10-28",
   "nhl|New Jersey Devils|Colorado Avalanche|2026-10-28",
