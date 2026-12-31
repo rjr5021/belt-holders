@@ -514,5 +514,15 @@
   "score": "Boston Celtics 123, Chicago Bulls 109",
   "made": "2026-12-29",
   "line": null
+ },
+ {
+  "key": "BOS|UTA|2027-01-01",
+  "date": "2027-01-01",
+  "holder": "BOS",
+  "challenger": "UTA",
+  "pick": "BOS",
+  "score": "Boston Celtics 125, Utah Jazz 112",
+  "made": "2026-12-31",
+  "line": null
  }
 ]
