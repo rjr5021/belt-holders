@@ -1,83 +1,5 @@
 [
  {
-  "id": "espn-401910226",
-  "date": "2026-12-31",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "CHA",
-  "away": "SA",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "13:00",
-  "venue": "Spectrum Center",
-  "spread": -8.5
- },
- {
-  "id": "espn-401910227",
-  "date": "2026-12-31",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "ATL",
-  "away": "MIL",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "15:00",
-  "venue": "State Farm Arena",
-  "spread": 10.5
- },
- {
-  "id": "espn-401910228",
-  "date": "2026-12-31",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "CLE",
-  "away": "LAC",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "15:00",
-  "venue": "Rocket Arena",
-  "spread": 11.5
- },
- {
-  "id": "espn-401910229",
-  "date": "2026-12-31",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "IND",
-  "away": "ORL",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "15:00",
-  "venue": "Gainbridge Fieldhouse",
-  "spread": 2.5
- },
- {
-  "id": "espn-401910230",
-  "date": "2026-12-31",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "MIN",
-  "away": "DEN",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "16:00",
-  "venue": "Target Center",
-  "spread": -1.5
- },
- {
-  "id": "espn-401910231",
-  "date": "2026-12-31",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "SAC",
-  "away": "BKN",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "18:00",
-  "venue": "Golden 1 Center",
-  "spread": -4.5
- },
- {
   "id": "espn-401910232",
   "date": "2026-12-31",
   "season": 2026,
@@ -114,7 +36,7 @@
   "source": "espn",
   "start_et": "21:00",
   "venue": "Mortgage Matchup Center",
-  "spread": -2.5
+  "spread": 1.5
  },
  {
   "id": "espn-401910235",
