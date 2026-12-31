@@ -2658,5 +2658,81 @@
   ],
   "written": "2026-12-29",
   "model": "claude-sonnet-5-5"
+ },
+ "BOS|CHI|2026-12-30": {
+  "date": "2026-12-30",
+  "holder": "BOS",
+  "opponent": "CHI",
+  "outcome": "retained",
+  "headline": "Celtics Beat Bulls 115-100 in Chicago, Keep the Belt",
+  "recap": [
+   "The Boston Celtics went into the United Center with the belt on the line and left still holding it, beating the Chicago Bulls 115-100. Boston led in every quarter, taking the first 28-26 and the second 29-25.",
+   "The third quarter decided it. Boston scored 38 to Chicago's 32 and pulled further ahead. The Celtics closed the fourth 20-17 to finish the job. Payton Pritchard led Boston with 27 points, Jayson Tatum had 10 assists, and Baylor Scheierman grabbed 8 rebounds.",
+   "Chicago got 17 points from Norman Powell, 6 assists from Josh Giddey and 12 rebounds from Nic Claxton, but it was not enough to take the belt. The Celtics stay champions in the lineal chain, and the Bulls will have to try again."
+  ],
+  "leaders": [
+   {
+    "team": "CHI",
+    "category": "Points",
+    "player": "Norman Powell",
+    "line": "17"
+   },
+   {
+    "team": "CHI",
+    "category": "Assists",
+    "player": "Josh Giddey",
+    "line": "6"
+   },
+   {
+    "team": "CHI",
+    "category": "Rebounds",
+    "player": "Nic Claxton",
+    "line": "12"
+   },
+   {
+    "team": "BOS",
+    "category": "Points",
+    "player": "Payton Pritchard",
+    "line": "27"
+   },
+   {
+    "team": "BOS",
+    "category": "Assists",
+    "player": "Jayson Tatum",
+    "line": "10"
+   },
+   {
+    "team": "BOS",
+    "category": "Rebounds",
+    "player": "Baylor Scheierman",
+    "line": "8"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Chicago Bulls",
+    "home_away": "home",
+    "periods": [
+     "26",
+     "25",
+     "32",
+     "17"
+    ],
+    "score": "100"
+   },
+   {
+    "team": "Boston Celtics",
+    "home_away": "away",
+    "periods": [
+     "28",
+     "29",
+     "38",
+     "20"
+    ],
+    "score": "115"
+   }
+  ],
+  "written": "2026-12-31",
+  "model": "claude-sonnet-5-5"
  }
 }
