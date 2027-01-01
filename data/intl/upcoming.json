@@ -42,5 +42,16 @@
   "neutral": "",
   "start_et": "21:00",
   "tournament": "Friendly"
+ },
+ {
+  "id": "int-espn-401937785",
+  "date": "2027-01-31",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "Mexico",
+  "away": "Guatemala",
+  "neutral": "",
+  "start_et": null,
+  "tournament": "Friendly"
  }
 ]

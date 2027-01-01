@@ -1,1 +1,832 @@
-[]
+[
+ {
+  "id": "cfl-2027-05-20-EDM-WPG",
+  "date": "2027-05-20",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "EDM",
+  "away": "WPG",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-05-21-SSK-CGY",
+  "date": "2027-05-21",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "SSK",
+  "away": "CGY",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-05-22-BC-MTL",
+  "date": "2027-05-22",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "BC",
+  "away": "MTL",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-05-23-TOR-HAM",
+  "date": "2027-05-23",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "TOR",
+  "away": "HAM",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-05-27-OTT-EDM",
+  "date": "2027-05-27",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "OTT",
+  "away": "EDM",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-05-28-CGY-HAM",
+  "date": "2027-05-28",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "CGY",
+  "away": "HAM",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-05-29-WPG-BC",
+  "date": "2027-05-29",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "WPG",
+  "away": "BC",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-05-30-MTL-SSK",
+  "date": "2027-05-30",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "MTL",
+  "away": "SSK",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-06-03-HAM-EDM",
+  "date": "2027-06-03",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "HAM",
+  "away": "EDM",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-06-04-TOR-WPG",
+  "date": "2027-06-04",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "TOR",
+  "away": "WPG",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-06-05-OTT-MTL",
+  "date": "2027-06-05",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "OTT",
+  "away": "MTL",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-06-10-SSK-TOR",
+  "date": "2027-06-10",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "SSK",
+  "away": "TOR",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-06-11-WPG-HAM",
+  "date": "2027-06-11",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "WPG",
+  "away": "HAM",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-06-12-BC-CGY",
+  "date": "2027-06-12",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "BC",
+  "away": "CGY",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-06-12-MTL-OTT",
+  "date": "2027-06-12",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "MTL",
+  "away": "OTT",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-06-17-TOR-OTT",
+  "date": "2027-06-17",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "TOR",
+  "away": "OTT",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-06-18-CGY-SSK",
+  "date": "2027-06-18",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "CGY",
+  "away": "SSK",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-06-19-HAM-WPG",
+  "date": "2027-06-19",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "HAM",
+  "away": "WPG",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-06-20-EDM-BC",
+  "date": "2027-06-20",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "EDM",
+  "away": "BC",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-06-24-WPG-CGY",
+  "date": "2027-06-24",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "WPG",
+  "away": "CGY",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-06-25-SSK-MTL",
+  "date": "2027-06-25",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "SSK",
+  "away": "MTL",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-06-26-BC-TOR",
+  "date": "2027-06-26",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "BC",
+  "away": "TOR",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-06-26-EDM-OTT",
+  "date": "2027-06-26",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "EDM",
+  "away": "OTT",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-07-01-OTT-BC",
+  "date": "2027-07-01",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "OTT",
+  "away": "BC",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-07-02-SSK-HAM",
+  "date": "2027-07-02",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "SSK",
+  "away": "HAM",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-07-03-TOR-EDM",
+  "date": "2027-07-03",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "TOR",
+  "away": "EDM",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-07-04-CGY-MTL",
+  "date": "2027-07-04",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "CGY",
+  "away": "MTL",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-07-08-WPG-TOR",
+  "date": "2027-07-08",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "WPG",
+  "away": "TOR",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-07-09-EDM-MTL",
+  "date": "2027-07-09",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "EDM",
+  "away": "MTL",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-07-10-HAM-OTT",
+  "date": "2027-07-10",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "HAM",
+  "away": "OTT",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-07-15-MTL-HAM",
+  "date": "2027-07-15",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "MTL",
+  "away": "HAM",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-07-16-SSK-EDM",
+  "date": "2027-07-16",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "SSK",
+  "away": "EDM",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-07-17-OTT-CGY",
+  "date": "2027-07-17",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "OTT",
+  "away": "CGY",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-07-17-CGY-WPG",
+  "date": "2027-07-17",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "CGY",
+  "away": "WPG",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-07-18-BC-OTT",
+  "date": "2027-07-18",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "BC",
+  "away": "OTT",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-07-22-HAM-CGY",
+  "date": "2027-07-22",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "HAM",
+  "away": "CGY",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-07-23-EDM-BC",
+  "date": "2027-07-23",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "EDM",
+  "away": "BC",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-07-24-CGY-WPG",
+  "date": "2027-07-24",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "CGY",
+  "away": "WPG",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-07-24-OTT-WPG",
+  "date": "2027-07-24",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "OTT",
+  "away": "WPG",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-07-24-TOR-SSK",
+  "date": "2027-07-24",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "TOR",
+  "away": "SSK",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-07-30-HAM-TOR",
+  "date": "2027-07-30",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "HAM",
+  "away": "TOR",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-07-31-SSK-BC",
+  "date": "2027-07-31",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "SSK",
+  "away": "BC",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-07-31-MTL-CGY",
+  "date": "2027-07-31",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "MTL",
+  "away": "CGY",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-08-05-EDM-HAM",
+  "date": "2027-08-05",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "EDM",
+  "away": "HAM",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-08-06-WPG-MTL",
+  "date": "2027-08-06",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "WPG",
+  "away": "MTL",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-08-07-BC-SSK",
+  "date": "2027-08-07",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "BC",
+  "away": "SSK",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-08-07-OTT-TOR",
+  "date": "2027-08-07",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "OTT",
+  "away": "TOR",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-08-12-MTL-WPG",
+  "date": "2027-08-12",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "MTL",
+  "away": "WPG",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-08-13-BC-EDM",
+  "date": "2027-08-13",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "BC",
+  "away": "EDM",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-08-14-CGY-TOR",
+  "date": "2027-08-14",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "CGY",
+  "away": "TOR",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-08-14-SSK-OTT",
+  "date": "2027-08-14",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "SSK",
+  "away": "OTT",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-08-19-WPG-EDM",
+  "date": "2027-08-19",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "WPG",
+  "away": "EDM",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-08-20-OTT-CGY",
+  "date": "2027-08-20",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "OTT",
+  "away": "CGY",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-08-21-HAM-BC",
+  "date": "2027-08-21",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "HAM",
+  "away": "BC",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-08-21-TOR-MTL",
+  "date": "2027-08-21",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "TOR",
+  "away": "MTL",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-08-26-CGY-OTT",
+  "date": "2027-08-26",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "CGY",
+  "away": "OTT",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-08-27-MTL-HAM",
+  "date": "2027-08-27",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "MTL",
+  "away": "HAM",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-08-28-EDM-SSK",
+  "date": "2027-08-28",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "EDM",
+  "away": "SSK",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-08-29-BC-WPG",
+  "date": "2027-08-29",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "BC",
+  "away": "WPG",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-09-04-MTL-BC",
+  "date": "2027-09-04",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "MTL",
+  "away": "BC",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-09-05-SSK-WPG",
+  "date": "2027-09-05",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "SSK",
+  "away": "WPG",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-09-06-CGY-EDM",
+  "date": "2027-09-06",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "CGY",
+  "away": "EDM",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-09-06-HAM-TOR",
+  "date": "2027-09-06",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "HAM",
+  "away": "TOR",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-09-10-OTT-MTL",
+  "date": "2027-09-10",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "OTT",
+  "away": "MTL",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-09-11-TOR-BC",
+  "date": "2027-09-11",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "TOR",
+  "away": "BC",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-09-11-EDM-CGY",
+  "date": "2027-09-11",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "EDM",
+  "away": "CGY",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-09-11-WPG-SSK",
+  "date": "2027-09-11",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "WPG",
+  "away": "SSK",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-09-17-CGY-BC",
+  "date": "2027-09-17",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "CGY",
+  "away": "BC",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-09-17-MTL-EDM",
+  "date": "2027-09-17",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "MTL",
+  "away": "EDM",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-09-18-HAM-SSK",
+  "date": "2027-09-18",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "HAM",
+  "away": "SSK",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-09-18-TOR-OTT",
+  "date": "2027-09-18",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "TOR",
+  "away": "OTT",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-09-24-BC-HAM",
+  "date": "2027-09-24",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "BC",
+  "away": "HAM",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-09-24-WPG-CGY",
+  "date": "2027-09-24",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "WPG",
+  "away": "CGY",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-09-25-EDM-TOR",
+  "date": "2027-09-25",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "EDM",
+  "away": "TOR",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-09-25-OTT-SSK",
+  "date": "2027-09-25",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "OTT",
+  "away": "SSK",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-10-01-SSK-EDM",
+  "date": "2027-10-01",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "SSK",
+  "away": "EDM",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-10-01-HAM-MTL",
+  "date": "2027-10-01",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "HAM",
+  "away": "MTL",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-10-02-TOR-CGY",
+  "date": "2027-10-02",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "TOR",
+  "away": "CGY",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-10-02-WPG-OTT",
+  "date": "2027-10-02",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "WPG",
+  "away": "OTT",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-10-08-BC-WPG",
+  "date": "2027-10-08",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "BC",
+  "away": "WPG",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-10-08-OTT-HAM",
+  "date": "2027-10-08",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "OTT",
+  "away": "HAM",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-10-09-CGY-SSK",
+  "date": "2027-10-09",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "CGY",
+  "away": "SSK",
+  "neutral": "",
+  "start_et": null
+ },
+ {
+  "id": "cfl-2027-10-09-MTL-TOR",
+  "date": "2027-10-09",
+  "season": 2027,
+  "season_type": "regular",
+  "home": "MTL",
+  "away": "TOR",
+  "neutral": "",
+  "start_et": null
+ }
+]
