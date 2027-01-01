@@ -1,18 +1,5 @@
 [
  {
-  "id": "espn-401910235",
-  "date": "2027-01-01",
-  "season": 2026,
-  "season_type": "regular",
-  "home": "WSH",
-  "away": "SA",
-  "neutral": "",
-  "source": "espn",
-  "start_et": "17:00",
-  "venue": "Capital One Arena",
-  "spread": -12.5
- },
- {
   "id": "espn-401910236",
   "date": "2027-01-01",
   "season": 2026,
@@ -49,7 +36,7 @@
   "source": "espn",
   "start_et": "20:00",
   "venue": "Fiserv Forum",
-  "spread": -13.5
+  "spread": -11.5
  },
  {
   "id": "espn-401910239",
