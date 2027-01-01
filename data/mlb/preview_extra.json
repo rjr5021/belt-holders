@@ -1,3 +1,57 @@
 {
- "key": null
+ "key": "MIN|KC|2027-03-25",
+ "updated": "2027-01-01T06:58Z",
+ "start_utc": "2027-03-25T20:10Z",
+ "espn": {
+  "event_id": "401893774",
+  "start_utc": "2027-03-25T20:10Z",
+  "state": "pre",
+  "tv": [
+   "MLB.TV"
+  ],
+  "odds": null,
+  "teams": {
+   "KC": {
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/kc.png",
+    "abbr": "KC",
+    "record": null,
+    "rank": null,
+    "home_away": "home"
+   },
+   "MIN": {
+    "logo": "https://a.espncdn.com/i/teamlogos/mlb/500/scoreboard/min.png",
+    "abbr": "MIN",
+    "record": null,
+    "rank": null,
+    "home_away": "away"
+   }
+  },
+  "venue": {
+   "name": "Kauffman Stadium",
+   "city": "Kansas City",
+   "state": "Missouri",
+   "indoor": false
+  }
+ },
+ "weather": null,
+ "ai": {
+  "overview": "The Minnesota Twins carry the belt into Kansas City to face the Royals on 2027-03-25. The Twins have defended the belt 0 times in this reign, so this is their first test as holder. The Royals have held the belt 106 times before and would add another reign with a win.",
+  "key_matchups": [
+   "Fresh belt reign: the Twins are looking for their first defense after 0 so far, against a Royals side that knows the belt well.",
+   "Recent form: the Twins won 6-4 vs Texas Rangers in their latest game, while the Royals edged Cleveland Guardians 3-2.",
+   "Head to head: Kansas City beat Minnesota 2-1 on 2026-08-05, and Minnesota answered with a 4-3 win on 2026-08-06."
+  ],
+  "betting_angles": "Our Elo model sees this as a toss-up, which fits two teams that each won their most recent game. The recent meetings were split and close, so the numbers point to a tight contest.",
+  "predicted_winner": "Minnesota Twins",
+  "predicted_score": "Minnesota Twins 5, Kansas City Royals 4",
+  "prediction_writeup": "This is a close call, but I lean toward the Twins. Kansas City conceded 12 and 11 in two of its last three games against Cleveland Guardians, which is a concern for its pitching. The Royals did win 3-2 most recently, and the last Minnesota-Kansas City game was decided by one run, so I expect another narrow finish with the Twins holding on to the belt. This is a for-fun editorial pick.",
+  "written": "2027-01-01",
+  "model": "claude-sonnet-5-5",
+  "factcheck": {
+   "attempts": 2,
+   "dropped": [
+    "93"
+   ]
+  }
+ }
 }

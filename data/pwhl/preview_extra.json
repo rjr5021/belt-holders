@@ -1,25 +1,27 @@
 {
- "key": "MIN|HAM|2026-12-31",
- "updated": "2026-12-28T06:38Z",
- "start_utc": "2027-01-01T01:00Z",
+ "key": "MIN|SJ|2027-01-03",
+ "updated": "2027-01-01T06:58Z",
+ "start_utc": "2027-01-03T19:00Z",
  "espn": null,
  "weather": null,
  "ai": {
-  "overview": "The Minnesota Frost hold the belt and host PWHL Hamilton on 2026-12-31. Minnesota have defended the belt 1 times in this reign, while Hamilton have never held it and are looking for their first. The two teams have never met with the belt on the line, so this is a fresh chapter in the lineage.",
+  "overview": "Minnesota have defended it 2 times in this reign, while San Jose have never held the belt. A San Jose win would put the belt in a new city for the first time in the franchise's history.",
   "key_matchups": [
-   "Minnesota's recent form: W 5\u20133 vs Montr\u00e9al Victoire and W 2\u20130 vs Vancouver Goldeneyes, a pair of wins that has them on a 2-game streak.",
-   "Hamilton's defense: they allowed 10 in a L 2\u201310 at Toronto Sceptres, but have since lost 2\u20133 twice, so the one-goal games matter.",
-   "Hamilton's scoring has been shaky: 0\u20131 at Montr\u00e9al Victoire, but they put up 3\u20132 vs PWHL San Jose, the lone win of the stretch."
+   "Two teams on winning runs: Minnesota Frost have won their last 3 games and so have PWHL San Jose, so one streak ends here.",
+   "Minnesota's 4\u20132 win at Seattle Torrent against San Jose's 3\u20132 win vs Boston Fleet: both teams arrive in form and scoring.",
+   "San Jose are chasing a first belt, and their only previous meeting with Minnesota ended 1-3 on 2026-12-05."
   ],
-  "betting_angles": "Minnesota are 3-2 this season against Hamilton's 1-4, and Minnesota arrive with 2 straight wins while Hamilton have lost their last 1 game. There is no head-to-head history with the belt at stake to lean on. Our Elo model makes Minnesota the favorite, which fits the form lines, though Minnesota's L 1\u20135 vs Seattle Torrent shows they can be beaten.",
+  "betting_angles": "Minnesota Frost are 4-2 on the season against San Jose's 3-5, and both sides are riding 3-game winning streaks, so recent form is close. Minnesota won the only previous meeting 3-1 as the visitors' opponent on 2026-12-05, a small head-to-head edge. Our Elo model also makes Minnesota the favorite, and they have home ice.",
   "predicted_winner": "Minnesota Frost",
-  "predicted_score": "Minnesota Frost 3, PWHL Hamilton 2",
-  "prediction_writeup": "Minnesota look like the stronger side, with a 3-2 record against Hamilton's 1-4 and a 2-game win streak that includes a 5\u20133 win over Montr\u00e9al Victoire. Hamilton have been competitive in close losses, including 2\u20133 vs Toronto Sceptres and 2\u20133 vs Ottawa Charge, so this should not be a blowout. The Elo model also favors Minnesota, and home ice adds to the case. We lean toward the Frost grinding out a one-goal win and keeping the belt. This is a for-fun editorial call, not betting advice.",
-  "written": "2026-12-28",
+  "predicted_score": "Minnesota Frost 3, PWHL San Jose 2",
+  "prediction_writeup": "Minnesota Frost get the nod because they have the better record at 4-2 compared with San Jose's 3-5. They also won the only earlier meeting, 3-1 on 2026-12-05, and our Elo model favors them. San Jose have found their form with a 3-game winning streak, so this should not be easy. Playing at home with the belt on the line should be enough for Minnesota to edge a close one.",
+  "written": "2027-01-01",
   "model": "claude-sonnet-5-5",
   "factcheck": {
-   "attempts": 1,
-   "dropped": []
+   "attempts": 2,
+   "dropped": [
+    "03"
+   ]
   }
  }
 }
