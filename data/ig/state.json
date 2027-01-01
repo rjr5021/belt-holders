@@ -1,6 +1,5 @@
 {
  "log": [
-  "2026-11-29 21:39 result nhl|Chicago Blackhawks|Minnesota Wild|2026-11-29 https://www.instagram.com/p/DgWWpSnlET0/",
   "2026-11-29 21:39 result seriea|AS Roma|AC Monza|2026-11-29 https://www.instagram.com/p/DgWWr3_FBmN/",
   "2026-11-29 21:39 result eredivisie|AZ Alkmaar|PEC Zwolle|2026-11-29 https://www.instagram.com/p/DgWWueJFHVD/",
   "2026-12-07 21:47 result nfl|Washington Commanders|Tennessee Titans|2026-12-06 https://www.instagram.com/p/Dgq95qNDGjW/",
@@ -59,7 +58,8 @@
   "2026-12-29 22:33 result nhl|Chicago Blackhawks|Vegas Golden Knights|2026-12-29 https://www.instagram.com/p/Dhjsk3dDZNe/",
   "2026-12-30 15:04 preview nba|Boston Celtics|Chicago Bulls|2026-12-30 https://www.instagram.com/p/Dhld_OkAWfA/",
   "2026-12-30 22:58 result nba|Boston Celtics|Chicago Bulls|2026-12-30 https://www.instagram.com/p/DhmUPIsCFwi/",
-  "2027-01-01 17:44 preview nba|Boston Celtics|Utah Jazz|2027-01-01 https://www.instagram.com/p/Dhq536Mmfzs/"
+  "2027-01-01 17:44 preview nba|Boston Celtics|Utah Jazz|2027-01-01 https://www.instagram.com/p/Dhq536Mmfzs/",
+  "2027-01-01 17:44 result nhl|Chicago Blackhawks|Boston Bruins|2027-01-01 https://www.instagram.com/p/Dhq56uSmUlK/"
  ],
  "pending": {
   "nba|Boston Celtics|Utah Jazz|2027-01-01": {
@@ -76,21 +76,6 @@
    "opponent_short": "Jazz",
    "reign_no": 296,
    "since": "2026-12-28"
-  },
-  "nhl|Chicago Blackhawks|Boston Bruins|2027-01-01": {
-   "belt_name": "The NHL Belt",
-   "date": "2027-01-01",
-   "defenses": 4,
-   "espn_id": "401893043",
-   "espn_path": "hockey/nhl",
-   "game_no": 8464,
-   "holder": "Chicago Blackhawks",
-   "holder_short": "Blackhawks",
-   "lg": "nhl",
-   "opponent": "Boston Bruins",
-   "opponent_short": "Bruins",
-   "reign_no": 242,
-   "since": "2026-11-22"
   }
  },
  "previews": [
@@ -156,7 +141,6 @@
   "nba|Boston Celtics|Utah Jazz|2027-01-01"
  ],
  "results": [
-  "eredivisie|AZ Alkmaar|Sparta Rotterdam|2026-11-22",
   "nba|Miami Heat|Oklahoma City Thunder|2026-11-22",
   "nhl|Vancouver Canucks|Chicago Blackhawks|2026-11-22",
   "mls|Nashville SC|FC Cincinnati|2026-11-22",
@@ -215,7 +199,8 @@
   "nba|Cleveland Cavaliers|Boston Celtics|2026-12-28",
   "epl|Manchester City|Everton|2026-12-29",
   "nhl|Chicago Blackhawks|Vegas Golden Knights|2026-12-29",
-  "nba|Boston Celtics|Chicago Bulls|2026-12-30"
+  "nba|Boston Celtics|Chicago Bulls|2026-12-30",
+  "nhl|Chicago Blackhawks|Boston Bruins|2027-01-01"
  ],
  "token_expires": "2027-02-27",
  "token_refreshed": "2026-12-29"
