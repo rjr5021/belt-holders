@@ -61,7 +61,23 @@
   "2026-12-30 15:04 preview nba|Boston Celtics|Chicago Bulls|2026-12-30 https://www.instagram.com/p/Dhld_OkAWfA/",
   "2026-12-30 22:58 result nba|Boston Celtics|Chicago Bulls|2026-12-30 https://www.instagram.com/p/DhmUPIsCFwi/"
  ],
- "pending": {},
+ "pending": {
+  "nba|Boston Celtics|Utah Jazz|2027-01-01": {
+   "belt_name": "The NBA Belt",
+   "date": "2027-01-01",
+   "defenses": 1,
+   "espn_id": "401910240",
+   "espn_path": "basketball/nba",
+   "game_no": 7566,
+   "holder": "Boston Celtics",
+   "holder_short": "Celtics",
+   "lg": "nba",
+   "opponent": "Utah Jazz",
+   "opponent_short": "Jazz",
+   "reign_no": 296,
+   "since": "2026-12-28"
+  }
+ },
  "previews": [
   "nhl|New Jersey Devils|Colorado Avalanche|2026-10-28",
   "mls|Nashville SC|Philadelphia Union|2026-10-28",
