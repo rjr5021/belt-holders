@@ -78,5 +78,21 @@
   "linescore": [],
   "written": "2026-12-28",
   "model": "claude-sonnet-5-5"
+ },
+ "MIN|HAM|2026-12-31": {
+  "date": "2026-12-31",
+  "holder": "MIN",
+  "opponent": "HAM",
+  "outcome": "retained",
+  "headline": "Minnesota Frost Edge Hamilton 2-1, Keep the Belt",
+  "recap": [
+   "The Minnesota Frost held onto the PWHL lineal championship belt with a 2-1 win over PWHL Hamilton. Playing at home, the Frost did just enough to get past a Hamilton team that came looking to take the belt.",
+   "Hamilton managed only one goal in the loss, and Minnesota's two were enough to turn away the challenger. It was a tight game that came down to a single goal.",
+   "For the belt, nothing changes hands. Minnesota remains the holder in the lineal chain and now has another defense to its name, while Hamilton goes home without the title."
+  ],
+  "leaders": [],
+  "linescore": [],
+  "written": "2027-01-01",
+  "model": "claude-sonnet-5-5"
  }
 }

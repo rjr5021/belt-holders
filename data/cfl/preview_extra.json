@@ -1,3 +1,27 @@
 {
- "key": null
+ "key": "CGY|SSK|2027-05-21",
+ "updated": "2027-01-01T16:44Z",
+ "start_utc": null,
+ "espn": null,
+ "weather": null,
+ "ai": {
+  "overview": "Calgary have defended the belt 0 times in this reign, so this is the first test of the current run. Saskatchewan have held the belt 30 times before and would gain it back by winning at home.",
+  "key_matchups": [
+   "Calgary's offense, which scored 37 at Saskatchewan and 32 against BC in its last two wins, against a Roughriders defense that allowed 33 in its latest loss.",
+   "Saskatchewan's recent defensive form (16-9 vs Edmonton, 16-12 vs Montreal) against a Calgary attack that has topped 30 in four of its last 5.",
+   "Belt history: Calgary have won the last meeting 37-31 but lost 37-40 in the meeting before that, and the belt has been on the line 26 times between them."
+  ],
+  "betting_angles": "Our Elo model makes Calgary the underdog despite the Stampeders' 50-29 edge with 2 ties in the all-time head to head. Calgary are 9-9 this season while Saskatchewan are 10-9, and the Roughriders' two 16-point wins show a tighter defensive profile. Calgary's last result was a 32-13 win over BC, while Saskatchewan's latest was a 26-33 playoff loss at BC.",
+  "predicted_winner": "Saskatchewan Roughriders",
+  "predicted_score": "Calgary Stampeders 27, Saskatchewan Roughriders 30",
+  "prediction_writeup": "This looks like a close one, and the pick is Saskatchewan at home. The Elo model leans their way, and their 10-9 record is a shade better than Calgary's 9-9. The Roughriders' defense held Edmonton to 9 and Montreal to 12 in recent wins, which gives them a path to a low-scoring grind. Calgary's offense has been productive, including 37 in their last visit here, so the Stampeders can certainly hold the belt. Still, the call is a narrow Saskatchewan win, just a for-fun editorial lean.",
+  "written": "2027-01-01",
+  "model": "claude-sonnet-5-5",
+  "factcheck": {
+   "attempts": 2,
+   "dropped": [
+    "21"
+   ]
+  }
+ }
 }
