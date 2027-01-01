@@ -1,6 +1,5 @@
 {
  "log": [
-  "2026-11-29 21:39 result nfl|Washington Commanders|Arizona Cardinals|2026-11-29 https://www.instagram.com/p/DgWWmTJFJnO/",
   "2026-11-29 21:39 result nhl|Chicago Blackhawks|Minnesota Wild|2026-11-29 https://www.instagram.com/p/DgWWpSnlET0/",
   "2026-11-29 21:39 result seriea|AS Roma|AC Monza|2026-11-29 https://www.instagram.com/p/DgWWr3_FBmN/",
   "2026-11-29 21:39 result eredivisie|AZ Alkmaar|PEC Zwolle|2026-11-29 https://www.instagram.com/p/DgWWueJFHVD/",
@@ -59,7 +58,8 @@
   "2026-12-29 17:09 result epl|Manchester City|Everton|2026-12-29 https://www.instagram.com/p/DhjHkB0CTxZ/",
   "2026-12-29 22:33 result nhl|Chicago Blackhawks|Vegas Golden Knights|2026-12-29 https://www.instagram.com/p/Dhjsk3dDZNe/",
   "2026-12-30 15:04 preview nba|Boston Celtics|Chicago Bulls|2026-12-30 https://www.instagram.com/p/Dhld_OkAWfA/",
-  "2026-12-30 22:58 result nba|Boston Celtics|Chicago Bulls|2026-12-30 https://www.instagram.com/p/DhmUPIsCFwi/"
+  "2026-12-30 22:58 result nba|Boston Celtics|Chicago Bulls|2026-12-30 https://www.instagram.com/p/DhmUPIsCFwi/",
+  "2027-01-01 17:44 preview nba|Boston Celtics|Utah Jazz|2027-01-01 https://www.instagram.com/p/Dhq536Mmfzs/"
  ],
  "pending": {
   "nba|Boston Celtics|Utah Jazz|2027-01-01": {
@@ -94,7 +94,6 @@
   }
  },
  "previews": [
-  "nhl|New Jersey Devils|Colorado Avalanche|2026-10-28",
   "mls|Nashville SC|Philadelphia Union|2026-10-28",
   "ligamx|Tijuana|Club Am\u00e9rica|2026-10-28",
   "nba|New York Knicks|Philadelphia 76ers|2026-10-30",
@@ -153,7 +152,8 @@
   "nfl|Detroit Lions|New York Giants|2026-12-28",
   "nba|Cleveland Cavaliers|Boston Celtics|2026-12-28",
   "nhl|Chicago Blackhawks|Vegas Golden Knights|2026-12-29",
-  "nba|Boston Celtics|Chicago Bulls|2026-12-30"
+  "nba|Boston Celtics|Chicago Bulls|2026-12-30",
+  "nba|Boston Celtics|Utah Jazz|2027-01-01"
  ],
  "results": [
   "eredivisie|AZ Alkmaar|Sparta Rotterdam|2026-11-22",
