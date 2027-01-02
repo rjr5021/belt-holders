@@ -1,16 +1,5 @@
 [
  {
-  "id": "int-espn-401931515",
-  "date": "2027-01-02",
-  "season": 2027,
-  "season_type": "regular",
-  "home": "Saudi Arabia",
-  "away": "Jordan",
-  "neutral": "",
-  "start_et": "10:00",
-  "tournament": "Friendly"
- },
- {
   "id": "int-espn-401943601",
   "date": "2027-01-09",
   "season": 2027,
