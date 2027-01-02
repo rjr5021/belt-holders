@@ -76,6 +76,21 @@
    "opponent_short": "Trail Blazers",
    "reign_no": 296,
    "since": "2026-12-28"
+  },
+  "nhl|Chicago Blackhawks|Dallas Stars|2027-01-02": {
+   "belt_name": "The NHL Belt",
+   "date": "2027-01-02",
+   "defenses": 4,
+   "espn_id": "401893056",
+   "espn_path": "hockey/nhl",
+   "game_no": 8464,
+   "holder": "Chicago Blackhawks",
+   "holder_short": "Blackhawks",
+   "lg": "nhl",
+   "opponent": "Dallas Stars",
+   "opponent_short": "Stars",
+   "reign_no": 242,
+   "since": "2026-11-22"
   }
  },
  "previews": [
