@@ -77,6 +77,21 @@
    "reign_no": 296,
    "since": "2026-12-28"
   },
+  "ncaah|Minnesota|Bemidji State|2027-01-02": {
+   "belt_name": "The College Hockey Belt",
+   "date": "2027-01-02",
+   "defenses": 0,
+   "espn_id": "401950099",
+   "espn_path": "hockey/mens-college-hockey",
+   "game_no": 506,
+   "holder": "Minnesota",
+   "holder_short": "Minnesota",
+   "lg": "ncaah",
+   "opponent": "Bemidji State",
+   "opponent_short": "Bemidji State",
+   "reign_no": 8,
+   "since": "2026-12-12"
+  },
   "nhl|Chicago Blackhawks|Dallas Stars|2027-01-02": {
    "belt_name": "The NHL Belt",
    "date": "2027-01-02",
