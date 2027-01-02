@@ -61,7 +61,23 @@
   "2027-01-01 17:44 result nhl|Chicago Blackhawks|Boston Bruins|2027-01-01 https://www.instagram.com/p/Dhq56uSmUlK/",
   "2027-01-01 23:54 result nba|Boston Celtics|Utah Jazz|2027-01-01 https://www.instagram.com/p/DhrkR0QkV2y/"
  ],
- "pending": {},
+ "pending": {
+  "nba|Boston Celtics|Portland Trail Blazers|2027-01-02": {
+   "belt_name": "The NBA Belt",
+   "date": "2027-01-02",
+   "defenses": 2,
+   "espn_id": "401910250",
+   "espn_path": "basketball/nba",
+   "game_no": 7567,
+   "holder": "Boston Celtics",
+   "holder_short": "Celtics",
+   "lg": "nba",
+   "opponent": "Portland Trail Blazers",
+   "opponent_short": "Trail Blazers",
+   "reign_no": 296,
+   "since": "2026-12-28"
+  }
+ },
  "previews": [
   "mls|Nashville SC|Philadelphia Union|2026-10-28",
   "ligamx|Tijuana|Club Am\u00e9rica|2026-10-28",
