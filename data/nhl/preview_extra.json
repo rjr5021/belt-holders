@@ -1,56 +1,60 @@
 {
- "key": "CHI|BOS|2027-01-01",
- "updated": "2026-12-30T02:43Z",
- "start_utc": "2027-01-01T20:00Z",
+ "key": "CHI|DAL|2027-01-02",
+ "updated": "2027-01-02T06:20Z",
+ "start_utc": "2027-01-03T01:00Z",
  "espn": {
-  "event_id": "401893043",
-  "start_utc": "2027-01-01T20:00Z",
+  "event_id": "401893056",
+  "start_utc": "2027-01-03T01:00Z",
   "state": "pre",
   "tv": [
    "ESPN+",
    "CHSN",
-   "NESN"
+   "Prime Video (Local)"
   ],
-  "odds": null,
+  "odds": {
+   "details": "DAL -298",
+   "over_under": 5.5,
+   "provider": "DraftKings"
+  },
   "teams": {
-   "CHI": {
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
-    "abbr": "CHI",
-    "record": "14-21-2",
+   "DAL": {
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/dal.png",
+    "abbr": "DAL",
+    "record": "22-14-3",
     "rank": null,
     "home_away": "home"
    },
-   "BOS": {
-    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/bos.png",
-    "abbr": "BOS",
-    "record": "21-17-1",
+   "CHI": {
+    "logo": "https://a.espncdn.com/i/teamlogos/nhl/500/scoreboard/chi.png",
+    "abbr": "CHI",
+    "record": "15-22-2",
     "rank": null,
     "home_away": "away"
    }
   },
   "venue": {
-   "name": "United Center",
-   "city": "Chicago",
-   "state": "IL",
+   "name": "American Airlines Center",
+   "city": "Dallas",
+   "state": "TX",
    "indoor": true
   }
  },
  "weather": null,
  "ai": {
-  "overview": "The Chicago Blackhawks put the belt on the line at home against the Boston Bruins on 2027-01-01. Chicago have defended the belt 4 times in this reign, while Boston have held the belt 281 times before and would be looking to take it back. Chicago are 12-16 this season and Boston are 16-10, but Chicago arrive having won their last 5 games.",
+  "overview": "Chicago arrives in Dallas as the belt holder on a 5-game winning streak, but the Blackhawks are 12-16 on the season while the Stars are 16-10. Dallas has held the belt 106 times before, and Chicago has defended it 4 times in this reign. A win for the Stars takes the belt back; a win for Chicago extends the reign.",
   "key_matchups": [
-   "Chicago's 5-game win streak against Boston's 16-10 record: can hot form outweigh the better season mark?",
-   "Boston have won the last 5 meetings, including 5-4 on 2026-10-31, and Chicago will want to change that story at home.",
-   "Late-game resilience: Chicago won their last two games 3-2, and Boston just edged Vancouver 4-3 after losses to Toronto and Winnipeg."
+   "Chicago's 5-game win streak against Dallas's record of 16-10, which is the stronger of the two season marks",
+   "Dallas's 7-4 win over Utah against the 5-3 loss at St. Louis and 3-1 loss to Nashville just before it, which show how uneven the Stars' recent form has been",
+   "Chicago's narrow wins of 3-2 at Winnipeg and 3-2 vs Minnesota, and whether they can keep closing out tight games"
   ],
-  "betting_angles": "Chicago's form is the strongest argument for them: they have won their last 5 games, while Boston have won just their last 1 after losing 1-3 to Toronto and 2-4 to Winnipeg. Boston lead the all-time head to head 296 to 255 with 80 ties, and won the last 5 meetings. Our Elo model still makes Chicago the underdog, so the numbers are split between recent form and the longer record.",
-  "predicted_winner": "Chicago Blackhawks",
-  "predicted_score": "Chicago Blackhawks 4, Boston Bruins 3",
-  "prediction_writeup": "This is a close call, and Elo and the season records both lean toward Boston. Still, Chicago have won their last 5 games, including 3-2 at Winnipeg and 3-2 vs Minnesota, and they are at home. Boston's recent run is shakier, with losses of 1-3 to Toronto and 2-4 to Winnipeg before the 4-3 win over Vancouver. Boston's recent edge in this series, including the 5-4 win on 2026-10-31, keeps it tight, but we give Chicago a narrow win to extend their belt reign. It's a for-fun editorial pick, not betting advice.",
-  "written": "2026-12-30",
+  "betting_angles": "Chicago's form is strong, with 5 straight wins, but the season records of 12-16 and 16-10 favor Dallas, and our Elo model makes Chicago a clear underdog. Head to head, Chicago leads the all-time series 170 to 143 with 31 ties in 344 games, yet Dallas won the most recent meeting 4-0 on 2026-10-17. The recent meetings are otherwise split, so the numbers lean Dallas without being decisive.",
+  "predicted_winner": "Dallas Stars",
+  "predicted_score": "Chicago Blackhawks 2, Dallas Stars 3",
+  "prediction_writeup": "Chicago has won its last 5 games, which makes this a real test, and several of those wins were tight, such as 3-2 over Minnesota and 2-1 over the Rangers. Still, Dallas is 16-10 against Chicago's 12-16, and the Stars won the most recent meeting 4-0 on 2026-10-17. Our Elo model also sees Chicago as a clear underdog. I expect the Blackhawks to keep it close, but Dallas takes the belt at home. This is a for-fun editorial call, not betting advice.",
+  "written": "2027-01-02",
   "model": "claude-sonnet-5-5",
   "factcheck": {
-   "attempts": 1,
+   "attempts": 2,
    "dropped": []
   }
  }

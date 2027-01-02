@@ -528,5 +528,19 @@
   "score": "Chicago Blackhawks 4, Boston Bruins 3",
   "made": "2026-12-30",
   "line": null
+ },
+ {
+  "key": "CHI|DAL|2027-01-02",
+  "date": "2027-01-02",
+  "holder": "CHI",
+  "challenger": "DAL",
+  "pick": "DAL",
+  "score": "Chicago Blackhawks 2, Dallas Stars 3",
+  "made": "2027-01-02",
+  "line": {
+   "details": "DAL -298",
+   "over_under": 5.5,
+   "provider": "DraftKings"
+  }
  }
 ]

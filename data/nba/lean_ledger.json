@@ -524,5 +524,19 @@
   "score": "Boston Celtics 125, Utah Jazz 112",
   "made": "2026-12-31",
   "line": null
+ },
+ {
+  "key": "BOS|POR|2027-01-02",
+  "date": "2027-01-02",
+  "holder": "BOS",
+  "challenger": "POR",
+  "pick": "BOS",
+  "score": "Boston Celtics 115, Portland Trail Blazers 107",
+  "made": "2027-01-02",
+  "line": {
+   "details": "BOS -1.5",
+   "over_under": 220.5,
+   "provider": "DraftKings"
+  }
  }
 ]

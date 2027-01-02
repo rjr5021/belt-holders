@@ -2734,5 +2734,81 @@
   ],
   "written": "2026-12-31",
   "model": "claude-sonnet-5-5"
+ },
+ "BOS|UTA|2027-01-01": {
+  "date": "2027-01-01",
+  "holder": "BOS",
+  "opponent": "UTA",
+  "outcome": "retained",
+  "headline": "Celtics Beat Jazz 121-107 in Utah, Keep the Belt",
+  "recap": [
+   "The Boston Celtics arrived at the Delta Center as belt holders and left the same way, beating the Utah Jazz 121-107. Boston set the tone early with a 35-28 first quarter and stretched the lead with a 39-36 second, so it was in control by halftime.",
+   "Paul George led the way with 33 points for Boston. Derrick White filled the box score with 7 assists and 9 rebounds. Utah got 17 points from Cam Thomas, 6 assists from Isaiah Collier and 9 rebounds from Mo Bamba. The Jazz stayed close for a while, but they scored only 24 in the third and 19 in the fourth, while Boston kept pace with 23 and 24.",
+   "The belt stays with the Celtics, who add another defense to their reign. The Jazz took their shot at the champions on their home floor and could not take the title."
+  ],
+  "leaders": [
+   {
+    "team": "UTA",
+    "category": "Points",
+    "player": "Cam Thomas",
+    "line": "17"
+   },
+   {
+    "team": "UTA",
+    "category": "Assists",
+    "player": "Isaiah Collier",
+    "line": "6"
+   },
+   {
+    "team": "UTA",
+    "category": "Rebounds",
+    "player": "Mo Bamba",
+    "line": "9"
+   },
+   {
+    "team": "BOS",
+    "category": "Points",
+    "player": "Paul George",
+    "line": "33"
+   },
+   {
+    "team": "BOS",
+    "category": "Assists",
+    "player": "Derrick White",
+    "line": "7"
+   },
+   {
+    "team": "BOS",
+    "category": "Rebounds",
+    "player": "Derrick White",
+    "line": "9"
+   }
+  ],
+  "linescore": [
+   {
+    "team": "Utah Jazz",
+    "home_away": "home",
+    "periods": [
+     "28",
+     "36",
+     "24",
+     "19"
+    ],
+    "score": "107"
+   },
+   {
+    "team": "Boston Celtics",
+    "home_away": "away",
+    "periods": [
+     "35",
+     "39",
+     "23",
+     "24"
+    ],
+    "score": "121"
+   }
+  ],
+  "written": "2027-01-02",
+  "model": "claude-sonnet-5-5"
  }
 }

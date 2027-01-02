@@ -1,58 +1,63 @@
 {
- "key": "BOS|UTA|2027-01-01",
- "updated": "2026-12-31T01:04Z",
- "start_utc": "2027-01-02T02:30Z",
+ "key": "BOS|POR|2027-01-02",
+ "updated": "2027-01-02T06:20Z",
+ "start_utc": "2027-01-03T03:00Z",
  "espn": {
-  "event_id": "401910240",
-  "start_utc": "2027-01-02T02:30Z",
+  "event_id": "401910250",
+  "start_utc": "2027-01-03T03:00Z",
   "state": "pre",
   "tv": [
-   "NBA League Pass",
-   "KJZZ-TV",
-   "Jazz+"
+   "NBA TV",
+   "KUNP 16",
+   "BlazerVision"
   ],
-  "odds": null,
+  "odds": {
+   "details": "BOS -1.5",
+   "over_under": 220.5,
+   "provider": "DraftKings"
+  },
   "teams": {
-   "UTA": {
-    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
-    "abbr": "UTAH",
-    "record": "9-24",
+   "POR": {
+    "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
+    "abbr": "POR",
+    "record": "18-15",
     "rank": null,
     "home_away": "home"
    },
    "BOS": {
     "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
     "abbr": "BOS",
-    "record": "24-8",
+    "record": "26-8",
     "rank": null,
     "home_away": "away"
    }
   },
   "venue": {
-   "name": "Delta Center",
-   "city": "Salt Lake City",
-   "state": "UT",
+   "name": "Moda Center",
+   "city": "Portland",
+   "state": "OR",
    "indoor": true
   }
  },
  "weather": null,
  "ai": {
-  "overview": "The Boston Celtics bring the belt to Utah on 2027-01-01 as the holder, carrying a 25-8 record against a Utah Jazz team at 9-24. Boston has won its last 5 games, while Utah is coming off a 122\u2013117 win at Sacramento. If Utah wins, the belt changes hands, and the Jazz have held it 82 times before.",
+  "overview": "Boston has defended the belt 2 times in this reign, and Portland is looking to take it back. The Trail Blazers have held the belt 81 times before.",
   "key_matchups": [
-   "Boston's 5-game winning streak against a Utah team that has won only its last 1 game",
-   "A rematch of 2026-12-18, when Boston won 144-129 and Utah allowed 144 points",
-   "Utah's 82 previous belt reigns against Boston's 0 defenses in this reign so far"
+   "Boston's form: the Celtics have won their last 5 games, including W 121\u2013107 at Utah Jazz and W 131\u201385 vs Miami Heat, against a Portland side that has won its last 1 game.",
+   "A close rematch: Boston won 107-104 on 2026-12-23, so Portland has a recent blueprint for keeping it tight.",
+   "Portland's bounce-back: after losing at Detroit 97\u2013104 and at Washington 113\u2013123, the Trail Blazers scored 132\u2013118 vs Brooklyn Nets and will want to keep that offense going at home."
   ],
-  "betting_angles": "Boston's form is strong, with 5 straight wins including 134\u2013120 vs Cleveland Cavaliers and 131\u201385 vs Miami Heat. The all-time head to head favors Boston 66 to 47 over 113 games, and Boston won the last meeting 144-129. Our Elo model makes Boston a clear favorite, though the 2025-11-03 loss 103-105 shows Utah can win this matchup.",
+  "betting_angles": "Boston's last 5 results are all wins, while Portland has mostly been losing outside its latest result. Our Elo model makes Boston the favorite, though the 107-104 score from their last meeting shows Portland can stay close.",
   "predicted_winner": "Boston Celtics",
-  "predicted_score": "Boston Celtics 125, Utah Jazz 112",
-  "prediction_writeup": "The Celtics also beat Utah 144-129 on 2026-12-18, and they lead the all-time series 66-47. Utah did win 122\u2013117 at Sacramento in its latest game, and it has beaten Boston before, such as 105-103 on 2025-11-03. Still, the Elo model and the recent results point toward Boston keeping the belt. This is a for-fun editorial call, not betting advice.",
-  "written": "2026-12-31",
+  "predicted_score": "Boston Celtics 115, Portland Trail Blazers 107",
+  "prediction_writeup": "Boston arrives at 27-8 with five straight wins, and several of those came by wide margins, such as W 131\u201385 vs Miami Heat. The Celtics also took the last meeting 107-104 and lead the all-time series 79-50. Home court and the recent 104-107 closeness suggest Portland will make it a game, but Boston's form and the Elo edge point to the Celtics keeping the belt. This is a for-fun editorial call, not betting advice.",
+  "written": "2027-01-02",
   "model": "claude-sonnet-5-5",
   "factcheck": {
    "attempts": 2,
    "dropped": [
-    "24"
+    "02",
+    "15"
    ]
   }
  }
